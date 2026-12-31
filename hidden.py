@@ -24,7 +24,7 @@ def split(n,rows,j):
     half=(1<<(1<<(n-1)))-1
     branches=[[],[]]
     changed=direct=0
-    unate=False
+    directions=[]
     count=0
     for y in rows:
         diff=(y^(y>>k))&lanes
@@ -38,10 +38,19 @@ def split(n,rows,j):
         changed |= u^v
         if u in (0,half) or v in (0,half):
             direct |= u^v
-        if u&v in (u,v):
-            unate=True
+        directions.append((u & ~v, v & ~u))
     mandatory=int(bool(changed & ~direct))
-    extra=int(bool(changed) and not unate)
+    # Keep only pairs on which every changing output changes both ways
+    # across the retained set. Unchanged columns impose no constraint.
+    live=changed
+    while live:
+        before=live
+        for down,up in directions:
+            if not (down & live and up & live):
+                live &= ~(down | up)
+        if live==before:
+            break
+    extra=int(bool(live))
     return [normalize(n-1,b) for b in branches],mandatory,extra,count
 
 
@@ -99,24 +108,19 @@ if __name__=="__main__":
         print(data,flush=True)
 
 
-def adaptive(n,rows):
+def adaptive(n,rows,levels=5):
     """Require both cofactor certificates when the controlling polarity is unknown."""
-    path=search(n,rows)
-    best=len(path)
-    proof={"path":path}
-    if n<=2:
-        return best,proof
-    for j in reversed(range(n)):
+    # Commit to the highest eligible axis to keep the proof search bounded.
+    # When the rule stops applying, finish with the original one-gate beam.
+    for j in reversed(range(n if levels else 0)):
         branches,forced,extra,_=split(n,rows,j)
-        if not extra:
-            continue
-        assert forced
-        children=[adaptive(n-1,branch) for branch in branches]
-        bound=2+min(x[0] for x in children)
-        if bound>best:
-            best=bound
-            proof={"variable":j,"children":[x[1] for x in children]}
-    return best,proof
+        if extra:
+            assert forced
+            children=[adaptive(n-1,branch,levels-1) for branch in branches]
+            bound=2+min(x[0] for x in children)
+            return bound,{"variable":j,"children":[x[1] for x in children]}
+    path=search(n,rows,width=64)
+    return len(path),{"path":path}
 
 
 if __name__=="__main__":

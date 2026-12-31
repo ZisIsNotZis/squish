@@ -34,32 +34,57 @@ def inspect(rows,j):
         raise ValueError("no nonfree outputs")
     a,b=restrict(list(zip(*subset)),j)
     possible=set()
-    all_binate=True
     for k in range(len(subset)):
         comparison={(r[k],s[k]) for r,s in zip(a,b)}
         if not ((True,False) in comparison or (False,True) in comparison):
             continue
-        if not {(True,False),(False,True)}<=comparison:
-            all_binate=False
         if len({u for u,v in comparison})==1 or len({v for u,v in comparison})==1:
             possible.add(k)
     if not any(r!=s and all(r[k]==s[k] for k in possible) for r,s in zip(a,b)):
         raise ValueError("direct target gates might suffice")
-    return all_binate
+    # To justify two gates, remove paired rows on which a currently unate
+    # target changes.  Recompute unateness after each removal: removing rows
+    # can make a formerly binate column one-way-changing.
+    pairs=list(zip(a,b))
+    while pairs:
+        changing=[]
+        for k in range(len(subset)):
+            directions={(r[k],s[k]) for r,s in pairs if r[k]!=s[k]}
+            if len(directions)==1:
+                changing.append(k)
+        if not changing:
+            break
+        kept=[(r,s) for r,s in pairs if all(r[k]==s[k] for k in changing)]
+        if len(kept)==len(pairs):
+            break
+        pairs=kept
+    two_gate=any(r!=s for r,s in pairs)
+    return two_gate
 
 
 def validate(rows,node):
-    if "path" in node:
-        for j,b in node["path"]:
-            if b not in (0,1):
+    if not isinstance(node,dict):
+        raise ValueError("invalid proof node")
+    if set(node)=={"path"}:
+        if not isinstance(node["path"],list):
+            raise ValueError("invalid path")
+        for step in node["path"]:
+            if not isinstance(step,list) or len(step)!=2:
+                raise ValueError("invalid restriction")
+            j,b=step
+            if type(j) is not int or type(b) is not int or b not in (0,1):
                 raise ValueError("invalid restriction")
             inspect(rows,j)
             rows=restrict(rows,j)[b]
         return len(node["path"])
-    j=node["variable"]
-    if not inspect(rows,j) or len(node["children"])!=2:
-        raise ValueError("two-gate step not justified")
-    return 2+min(validate(c,t) for c,t in zip(restrict(rows,j),node["children"]))
+    if set(node)=={"variable","children"}:
+        j=node["variable"]
+        if type(j) is not int or not inspect(rows,j):
+            raise ValueError("two-gate step not justified")
+        if not isinstance(node["children"],list) or len(node["children"])!=2:
+            raise ValueError("two-gate step not justified")
+        return 2+min(validate(c,t) for c,t in zip(restrict(rows,j),node["children"]))
+    raise ValueError("invalid proof node")
 
 
 def verified_bound(n):
