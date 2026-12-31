@@ -1,0 +1,11 @@
+# ABC optimization
+# executable: synthesis/bin/abc
+# source: exact8/prefix.aag
+======== ABC command line "read_aiger <tmp>/original.aig; print_stats; strash; rewrite; refactor; balance; rewrite; refactor; balance; resub; rewrite; balance; dch; ifraig; print_stats; write_aiger -s <tmp>/optimized.aig"
+[1;37m<tmp>/original:[0m i/o =    7/   14  lat =    0  and =     18  lev = 11
+Warning: The choice nodes in the initial AIG are removed by strashing.
+[1;37m<tmp>/original:[0m i/o =    7/   14  lat =    0  and =     20  lev =  8
+
+# ABC CEC
+======== ABC command line "cec <tmp>/original.aig <tmp>/optimized.aig"
+Networks are equivalent.  Time =     0.01 sec

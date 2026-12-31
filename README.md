@@ -6,7 +6,15 @@ Squish 把冻结的离散 Transformer 展开成组合电路，测量在完整输
 
 ![16 token 门数对照](results/dyck16/comparison.png)
 
-页面中的首个例子可以切换括号，比较模型、电路和理想括号规则。输入 `888` 的末位预测为 F，输入 `120` 的末位预测为 P。电路保留模型行为，即使它与理想规则不同。16 token 的 32,768 种输入均通过逐位验证，最小实测为 [933 门、深度 45](results/dyck16/regroup.aag)，[934 门方案](results/dyck16/shallow.aag)的深度只有 37，已证下界为 39 门。8 token 的已证范围为 16–18 门。
+页面中的首个例子可以切换括号，比较模型、电路和理想括号规则。输入 `888` 的末位预测为 F，输入 `120` 的末位预测为 P。电路保留模型行为，即使它与理想规则不同。16 token 的 32,768 种输入均通过逐位验证，最小实测为 [933 门、深度 45](results/dyck16/regroup.aag)，[934 门方案](results/dyck16/shallow.aag)的深度只有 37，已证下界为 40 门。8 token 的[全局最优值为 18 门](PREFIX.md)。
+
+## 从 8 到 16,384 个位置
+
+[全局最优性证明](PREFIX.md)给出了原模型 3 到 8 token 的精确最小值。[长上下文实验](LONG.md)固定循环位置编码，保留全前缀注意力。16K 是独立的扩展模型。它有 16,383 个自由输入，全部 32,766 位输出已展开为一个组合电路。
+
+![逐级放大与优化对照](results/long/scale.svg)
+
+下载二进制 AIGER，解压后可直接读取。[32 token](results/long/32.aig.xz) · [64 token](results/long/64.aig.xz) · [16K](results/long/16384.aig.xz)。运行 `uv run --no-project long_release.py` 可检查三个压缩包、证明记录和远距离反例。
 
 ## 哪些实验改变了判断？
 

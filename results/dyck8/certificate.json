@@ -346,10 +346,10 @@
       "sha256": "1a7bc3c7675603d654c699d4ca33c7aa6189c869ebccab9b0970e7b068f62d40"
     }
   },
-  "lower": 16,
+  "lower": 18,
   "elimination_bound": 13,
   "nontrivial_outputs": 9,
-  "hidden_bound": 4,
+  "hidden_bound": 9,
   "best": "prefix",
   "task_errors": 0,
   "first_errors": []

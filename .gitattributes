@@ -5,3 +5,4 @@ results/**/*.svg -diff
 results/**/*.control -diff
 models/dyck/oracle*.txt -diff
 index.html -diff
+*.aig binary

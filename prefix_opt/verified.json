@@ -1,0 +1,37 @@
+[
+  {
+    "tokens": 3,
+    "direct_lower": 2,
+    "upper": 2,
+    "depth": 1,
+    "assignments": 4
+  },
+  {
+    "tokens": 4,
+    "direct_lower": 4,
+    "upper": 4,
+    "depth": 2,
+    "assignments": 8
+  },
+  {
+    "tokens": 5,
+    "direct_lower": 8,
+    "upper": 8,
+    "depth": 4,
+    "assignments": 16
+  },
+  {
+    "tokens": 6,
+    "direct_lower": 10,
+    "upper": 10,
+    "depth": 6,
+    "assignments": 32
+  },
+  {
+    "tokens": 7,
+    "direct_lower": 14,
+    "upper": 16,
+    "depth": 10,
+    "assignments": 64
+  }
+]

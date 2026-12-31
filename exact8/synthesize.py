@@ -22,7 +22,7 @@ def oracle():
     return truth(N,lambda xs:[int(c==s) for c in rows[sum(v<<i for i,v in enumerate(xs))] for s in "PT"])
 
 
-def solve(k,limit,backend,witness=None,cuts=False,proof=False):
+def solve(k,limit,backend,witness=None,cuts=False,proof=False,subsetcuts=False):
     start=time.perf_counter()
     tt=oracle()
     targets=sorted({polar(t) for t in tt}-{0,*map(polar,X)})
@@ -152,6 +152,48 @@ def solve(k,limit,backend,witness=None,cuts=False,proof=False):
                                     same=choices[child,1-slot].get((j,phase))
                                     if same:
                                         add(-u,-h,-same,*(v for v in used[i] if v!=h))
+    if subsetcuts:
+        # If a hidden gate directly consumes any variable in S, fixing all
+        # variables in S makes that AND constant or a copy of its other pin.
+        # Delete every such hidden gate, then the cofactor circuit needs at
+        # least adaptive() further hidden gates. Count hit gates, not pins.
+        from hidden import adaptive,normalize
+        for width in (2,3):
+            for axes in itertools.combinations(range(N),width):
+                lows=[]
+                for assignment in itertools.product((0,1),repeat=width):
+                    fixed=dict(zip(axes,assignment))
+                    rest=[j for j in range(N) if j not in fixed]
+                    cofactor=[]
+                    for target in targets:
+                        table=0
+                        for y in range(1<<len(rest)):
+                            x=0
+                            for j in range(N):
+                                bit=fixed[j] if j in fixed else ((y>>rest.index(j))&1)
+                                x |= bit<<j
+                            table |= ((target>>x)&1)<<y
+                        cofactor.append(table)
+                    lows.append(adaptive(N-width,normalize(N-width,cofactor))[0])
+                lo=max(lows)
+                hit_gates=[]
+                for i in range(m,m+k):
+                    sels=[]
+                    for axis in axes:
+                        for side in (0,1):
+                            for sign in (0,1):
+                                sel=choices[i,side].get((axis-N,sign))
+                                if sel:
+                                    sels.append(sel)
+                    if sels:
+                        hit=pool.id(("subset-hit",i,axes))
+                        for sel in sels:
+                            add(-sel,hit)
+                        add(-hit,*sels)
+                        hit_gates.append(hit)
+                if k-lo<len(hit_gates):
+                    for clause in CardEnc.atmost(hit_gates,bound=k-lo,vpool=pool,encoding=EncType.seqcounter).clauses:
+                        add(*clause)
     if witness:
         from check_witness import constrain
         constrain(witness,k,targets,choices,pool,add)
@@ -160,7 +202,8 @@ def solve(k,limit,backend,witness=None,cuts=False,proof=False):
     print(k,pool.top,solver.nof_clauses(),flush=True)
     ans=solver.solve_limited() if limit else solver.solve()
     record=dict(hidden=k,total=m+k,targets=m,status={True:"SAT",False:"UNSAT",None:"UNKNOWN"}[ans],
-                witness=witness,cuts=cuts,backend=backend,limit=limit,variables=pool.top,solver_stats=solver.accum_stats(),
+                witness=witness,cuts=cuts,subsetcuts=subsetcuts,backend=backend,limit=limit,
+                variables=pool.top,clauses=solver.nof_clauses(),solver_stats=solver.accum_stats(),
                 seconds=time.perf_counter()-start,peak_KiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
     if ans:
         model=set(solver.get_model())
@@ -204,7 +247,7 @@ def solve(k,limit,backend,witness=None,cuts=False,proof=False):
             record["cnf_digest"]=hashlib.sha256(dimacs.read_bytes()).hexdigest()
             record["trim_digest"]=hashlib.sha256(trimmed.read_bytes()).hexdigest()
     print(record,flush=True)
-    (ROOT/f"k{k}_{backend}_{limit}{'_cuts' if cuts else ''}{'_proof' if proof else ''}.json").write_text(json.dumps(record,indent=2))
+    (ROOT/f"k{k}_{backend}_{limit}{'_cuts' if cuts else ''}{'_subsets' if subsetcuts else ''}{'_proof' if proof else ''}.json").write_text(json.dumps(record,indent=2))
 
 if __name__=="__main__":
     if sys.argv[1]=="test":
@@ -215,5 +258,6 @@ if __name__=="__main__":
     elif sys.argv[1]=="prefix":
         solve(9,0,"cadical195","exact8/prefix.aag",True)
     else:
+        mode=sys.argv[1]
         for k in map(int,sys.argv[3:]):
-            solve(k,int(sys.argv[2]),sys.argv[1].removesuffix("-cuts"),cuts=sys.argv[1].endswith("-cuts"))
+            solve(k,int(sys.argv[2]),mode.removesuffix("-cuts").removesuffix("-subsets"),cuts=mode.endswith("-cuts"),subsetcuts=mode.endswith("-subsets"))

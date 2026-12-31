@@ -1,0 +1,199 @@
+{
+  "status": "proved",
+  "method": "independent Z3 translation of the returned AIG, checked against mathematical bit-vector transition equations under the stated reachable-state invariant",
+  "widths": [
+    {
+      "width": 3,
+      "stream_length": 8,
+      "reachable_state_encoding": "c<=i; c=0 => d=i; c>0 => 1<=d<=i-c+1; 0<=i<=2^w-1",
+      "proved_outputs": {
+        "count": "c + hit (w-bit)",
+        "age": "1 if hit else d+1 (w-bit)",
+        "take_self": "hit AND (c=0 OR unsigned(w+1)(c+1)<d)"
+      },
+      "tie_rule": "c+1 == d returns previous value (take_self=false)",
+      "counterexample": null,
+      "solver": "Z3 bit-vector/Boolean SAT",
+      "solver_result": "unsat",
+      "solver_seconds": 0.013151131999620702,
+      "aig_ands": 45
+    },
+    {
+      "width": 4,
+      "stream_length": 16,
+      "reachable_state_encoding": "c<=i; c=0 => d=i; c>0 => 1<=d<=i-c+1; 0<=i<=2^w-1",
+      "proved_outputs": {
+        "count": "c + hit (w-bit)",
+        "age": "1 if hit else d+1 (w-bit)",
+        "take_self": "hit AND (c=0 OR unsigned(w+1)(c+1)<d)"
+      },
+      "tie_rule": "c+1 == d returns previous value (take_self=false)",
+      "counterexample": null,
+      "solver": "Z3 bit-vector/Boolean SAT",
+      "solver_result": "unsat",
+      "solver_seconds": 0.008460193002974847,
+      "aig_ands": 61
+    },
+    {
+      "width": 5,
+      "stream_length": 32,
+      "reachable_state_encoding": "c<=i; c=0 => d=i; c>0 => 1<=d<=i-c+1; 0<=i<=2^w-1",
+      "proved_outputs": {
+        "count": "c + hit (w-bit)",
+        "age": "1 if hit else d+1 (w-bit)",
+        "take_self": "hit AND (c=0 OR unsigned(w+1)(c+1)<d)"
+      },
+      "tie_rule": "c+1 == d returns previous value (take_self=false)",
+      "counterexample": null,
+      "solver": "Z3 bit-vector/Boolean SAT",
+      "solver_result": "unsat",
+      "solver_seconds": 0.008399854999879608,
+      "aig_ands": 77
+    },
+    {
+      "width": 6,
+      "stream_length": 64,
+      "reachable_state_encoding": "c<=i; c=0 => d=i; c>0 => 1<=d<=i-c+1; 0<=i<=2^w-1",
+      "proved_outputs": {
+        "count": "c + hit (w-bit)",
+        "age": "1 if hit else d+1 (w-bit)",
+        "take_self": "hit AND (c=0 OR unsigned(w+1)(c+1)<d)"
+      },
+      "tie_rule": "c+1 == d returns previous value (take_self=false)",
+      "counterexample": null,
+      "solver": "Z3 bit-vector/Boolean SAT",
+      "solver_result": "unsat",
+      "solver_seconds": 0.012735912998323329,
+      "aig_ands": 93
+    },
+    {
+      "width": 7,
+      "stream_length": 128,
+      "reachable_state_encoding": "c<=i; c=0 => d=i; c>0 => 1<=d<=i-c+1; 0<=i<=2^w-1",
+      "proved_outputs": {
+        "count": "c + hit (w-bit)",
+        "age": "1 if hit else d+1 (w-bit)",
+        "take_self": "hit AND (c=0 OR unsigned(w+1)(c+1)<d)"
+      },
+      "tie_rule": "c+1 == d returns previous value (take_self=false)",
+      "counterexample": null,
+      "solver": "Z3 bit-vector/Boolean SAT",
+      "solver_result": "unsat",
+      "solver_seconds": 0.006709979999868665,
+      "aig_ands": 109
+    },
+    {
+      "width": 8,
+      "stream_length": 256,
+      "reachable_state_encoding": "c<=i; c=0 => d=i; c>0 => 1<=d<=i-c+1; 0<=i<=2^w-1",
+      "proved_outputs": {
+        "count": "c + hit (w-bit)",
+        "age": "1 if hit else d+1 (w-bit)",
+        "take_self": "hit AND (c=0 OR unsigned(w+1)(c+1)<d)"
+      },
+      "tie_rule": "c+1 == d returns previous value (take_self=false)",
+      "counterexample": null,
+      "solver": "Z3 bit-vector/Boolean SAT",
+      "solver_result": "unsat",
+      "solver_seconds": 0.008118530000501778,
+      "aig_ands": 125
+    },
+    {
+      "width": 9,
+      "stream_length": 512,
+      "reachable_state_encoding": "c<=i; c=0 => d=i; c>0 => 1<=d<=i-c+1; 0<=i<=2^w-1",
+      "proved_outputs": {
+        "count": "c + hit (w-bit)",
+        "age": "1 if hit else d+1 (w-bit)",
+        "take_self": "hit AND (c=0 OR unsigned(w+1)(c+1)<d)"
+      },
+      "tie_rule": "c+1 == d returns previous value (take_self=false)",
+      "counterexample": null,
+      "solver": "Z3 bit-vector/Boolean SAT",
+      "solver_result": "unsat",
+      "solver_seconds": 0.00872294900182169,
+      "aig_ands": 141
+    },
+    {
+      "width": 10,
+      "stream_length": 1024,
+      "reachable_state_encoding": "c<=i; c=0 => d=i; c>0 => 1<=d<=i-c+1; 0<=i<=2^w-1",
+      "proved_outputs": {
+        "count": "c + hit (w-bit)",
+        "age": "1 if hit else d+1 (w-bit)",
+        "take_self": "hit AND (c=0 OR unsigned(w+1)(c+1)<d)"
+      },
+      "tie_rule": "c+1 == d returns previous value (take_self=false)",
+      "counterexample": null,
+      "solver": "Z3 bit-vector/Boolean SAT",
+      "solver_result": "unsat",
+      "solver_seconds": 0.00787610099723679,
+      "aig_ands": 157
+    },
+    {
+      "width": 11,
+      "stream_length": 2048,
+      "reachable_state_encoding": "c<=i; c=0 => d=i; c>0 => 1<=d<=i-c+1; 0<=i<=2^w-1",
+      "proved_outputs": {
+        "count": "c + hit (w-bit)",
+        "age": "1 if hit else d+1 (w-bit)",
+        "take_self": "hit AND (c=0 OR unsigned(w+1)(c+1)<d)"
+      },
+      "tie_rule": "c+1 == d returns previous value (take_self=false)",
+      "counterexample": null,
+      "solver": "Z3 bit-vector/Boolean SAT",
+      "solver_result": "unsat",
+      "solver_seconds": 0.009073208999325288,
+      "aig_ands": 173
+    },
+    {
+      "width": 12,
+      "stream_length": 4096,
+      "reachable_state_encoding": "c<=i; c=0 => d=i; c>0 => 1<=d<=i-c+1; 0<=i<=2^w-1",
+      "proved_outputs": {
+        "count": "c + hit (w-bit)",
+        "age": "1 if hit else d+1 (w-bit)",
+        "take_self": "hit AND (c=0 OR unsigned(w+1)(c+1)<d)"
+      },
+      "tie_rule": "c+1 == d returns previous value (take_self=false)",
+      "counterexample": null,
+      "solver": "Z3 bit-vector/Boolean SAT",
+      "solver_result": "unsat",
+      "solver_seconds": 0.012664991001656745,
+      "aig_ands": 189
+    },
+    {
+      "width": 13,
+      "stream_length": 8192,
+      "reachable_state_encoding": "c<=i; c=0 => d=i; c>0 => 1<=d<=i-c+1; 0<=i<=2^w-1",
+      "proved_outputs": {
+        "count": "c + hit (w-bit)",
+        "age": "1 if hit else d+1 (w-bit)",
+        "take_self": "hit AND (c=0 OR unsigned(w+1)(c+1)<d)"
+      },
+      "tie_rule": "c+1 == d returns previous value (take_self=false)",
+      "counterexample": null,
+      "solver": "Z3 bit-vector/Boolean SAT",
+      "solver_result": "unsat",
+      "solver_seconds": 0.009914440001011826,
+      "aig_ands": 205
+    },
+    {
+      "width": 14,
+      "stream_length": 16384,
+      "reachable_state_encoding": "c<=i; c=0 => d=i; c>0 => 1<=d<=i-c+1; 0<=i<=2^w-1",
+      "proved_outputs": {
+        "count": "c + hit (w-bit)",
+        "age": "1 if hit else d+1 (w-bit)",
+        "take_self": "hit AND (c=0 OR unsigned(w+1)(c+1)<d)"
+      },
+      "tie_rule": "c+1 == d returns previous value (take_self=false)",
+      "counterexample": null,
+      "solver": "Z3 bit-vector/Boolean SAT",
+      "solver_result": "unsat",
+      "solver_seconds": 0.011287878998700762,
+      "aig_ands": 221
+    }
+  ],
+  "scope": "dynamic-key count/age/self-selection primitive; does not prove the complete model circuit or the correctness of its value-state wiring"
+}

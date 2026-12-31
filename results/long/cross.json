@@ -1,0 +1,22 @@
+{
+  "lanes": 64,
+  "positions": 16383,
+  "lengths": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384
+  ],
+  "checked_unique": 1048512,
+  "mismatches": 0,
+  "strict_prefix": true,
+  "oracle_sha256": "f6db1211e2aca3cb0a8d8879cac03396d73c0b2034b2805cd7a814045a210240"
+}

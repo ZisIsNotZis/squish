@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" viewBox="0 0 1120 760">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<style>text{font-family:'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#202a35} .muted{fill:#66717d} .grid{stroke:#d9dfe3;stroke-width:1} .axis{stroke:#65717c;stroke-width:1.3} .line{fill:none;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round} .pt{stroke:#fbfaf7;stroke-width:2}</style>
+<text x="58" y="48" font-size="27" font-weight="700">周期 Dyck 扩展：长度与组合电路规模</text>
+<text x="58" y="76" font-size="14" class="muted">位置标签按 i mod 16 周期延伸，每个位置仍使用完整因果注意力</text>
+<text x="92" y="96" font-size="15" font-weight="700">总 AND 门数（对数坐标）</text>
+<line class="grid" x1="92" x2="1062" y1="420.0" y2="420.0"/>
+<text x="80" y="425.0" text-anchor="end" font-size="12" class="muted">10,000</text>
+<line class="grid" x1="92" x2="1062" y1="357.0" y2="357.0"/>
+<text x="80" y="362.0" text-anchor="end" font-size="12" class="muted">100,000</text>
+<line class="grid" x1="92" x2="1062" y1="294.0" y2="294.0"/>
+<text x="80" y="299.0" text-anchor="end" font-size="12" class="muted">1,000,000</text>
+<line class="grid" x1="92" x2="1062" y1="231.0" y2="231.0"/>
+<text x="80" y="236.0" text-anchor="end" font-size="12" class="muted">10,000,000</text>
+<line class="grid" x1="92" x2="1062" y1="168.0" y2="168.0"/>
+<text x="80" y="173.0" text-anchor="end" font-size="12" class="muted">100,000,000</text>
+<line class="grid" x1="92" x2="1062" y1="105.0" y2="105.0"/>
+<text x="80" y="110.0" text-anchor="end" font-size="12" class="muted">1,000,000,000</text>
+<line class="axis" x1="92" x2="1062" y1="420" y2="420"/>
+<line class="grid" x1="92.0" x2="92.0" y1="105" y2="420" opacity=".45"/>
+<text x="92.0" y="442" text-anchor="middle" font-size="12" class="muted">8</text>
+<line class="grid" x1="180.2" x2="180.2" y1="105" y2="420" opacity=".45"/>
+<text x="180.2" y="442" text-anchor="middle" font-size="12" class="muted">16</text>
+<line class="grid" x1="268.4" x2="268.4" y1="105" y2="420" opacity=".45"/>
+<text x="268.4" y="442" text-anchor="middle" font-size="12" class="muted">32</text>
+<line class="grid" x1="356.5" x2="356.5" y1="105" y2="420" opacity=".45"/>
+<text x="356.5" y="442" text-anchor="middle" font-size="12" class="muted">64</text>
+<line class="grid" x1="444.7" x2="444.7" y1="105" y2="420" opacity=".45"/>
+<text x="444.7" y="442" text-anchor="middle" font-size="12" class="muted">128</text>
+<line class="grid" x1="532.9" x2="532.9" y1="105" y2="420" opacity=".45"/>
+<text x="532.9" y="442" text-anchor="middle" font-size="12" class="muted">256</text>
+<line class="grid" x1="621.1" x2="621.1" y1="105" y2="420" opacity=".45"/>
+<text x="621.1" y="442" text-anchor="middle" font-size="12" class="muted">512</text>
+<line class="grid" x1="709.3" x2="709.3" y1="105" y2="420" opacity=".45"/>
+<text x="709.3" y="442" text-anchor="middle" font-size="12" class="muted">1,024</text>
+<line class="grid" x1="797.5" x2="797.5" y1="105" y2="420" opacity=".45"/>
+<text x="797.5" y="442" text-anchor="middle" font-size="12" class="muted">2,048</text>
+<line class="grid" x1="885.6" x2="885.6" y1="105" y2="420" opacity=".45"/>
+<text x="885.6" y="442" text-anchor="middle" font-size="12" class="muted">4,096</text>
+<line class="grid" x1="973.8" x2="973.8" y1="105" y2="420" opacity=".45"/>
+<text x="973.8" y="442" text-anchor="middle" font-size="12" class="muted">8,192</text>
+<line class="grid" x1="1062.0" x2="1062.0" y1="105" y2="420" opacity=".45"/>
+<text x="1062.0" y="442" text-anchor="middle" font-size="12" class="muted">16,384</text>
+<polyline class="line" stroke="#52677d" points="92.0,366.8 180.2,340.4 268.4,319.0 356.5,299.0 444.7,279.5 532.9,260.2 621.1,239.8 709.3,220.6 797.5,201.4 885.6,182.2 973.8,163.0 1062.0,143.9"/>
+<circle class="pt" cx="92.0" cy="366.8" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="180.2" cy="340.4" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="268.4" cy="319.0" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="356.5" cy="299.0" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="444.7" cy="279.5" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="532.9" cy="260.2" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="621.1" cy="239.8" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="709.3" cy="220.6" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="797.5" cy="201.4" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="885.6" cy="182.2" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="973.8" cy="163.0" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="1062.0" cy="143.9" r="4.5" fill="#52677d"/>
+<polyline class="line" stroke="#d05a37" points="92.0,379.0 180.2,351.5 268.4,329.7 356.5,309.5 444.7,289.9 532.9,270.5 621.1,249.5 709.3,230.1 797.5,210.8 885.6,191.5 973.8,172.2 1062.0,153.0"/>
+<circle class="pt" cx="92.0" cy="379.0" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="180.2" cy="351.5" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="268.4" cy="329.7" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="356.5" cy="309.5" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="444.7" cy="289.9" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="532.9" cy="270.5" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="621.1" cy="249.5" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="709.3" cy="230.1" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="797.5" cy="210.8" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="885.6" cy="191.5" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="973.8" cy="172.2" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="1062.0" cy="153.0" r="4.5" fill="#d05a37"/>
+<polyline class="line" stroke="#007b67" points="268.4,350.9 356.5,321.0 444.7,294.6 532.9,272.9 621.1,252.3 709.3,232.6 797.5,213.1 885.6,193.9 973.8,174.8 1062.0,155.7"/>
+<circle class="pt" cx="268.4" cy="350.9" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="356.5" cy="321.0" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="444.7" cy="294.6" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="532.9" cy="272.9" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="621.1" cy="252.3" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="709.3" cy="232.6" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="797.5" cy="213.1" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="885.6" cy="193.9" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="973.8" cy="174.8" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="1062.0" cy="155.7" r="4.5" fill="#007b67"/>
+<text x="92" y="468" font-size="12" class="muted">输入长度（token，对数坐标）</text>
+<line x1="510" x2="538" y1="464" y2="464" stroke="#52677d" stroke-width="3"/>
+<text x="546" y="469" font-size="13">稀疏读出</text>
+<line x1="692" x2="720" y1="464" y2="464" stroke="#d05a37" stroke-width="3"/>
+<text x="728" y="469" font-size="13">ABC 读出优化</text>
+<line x1="874" x2="902" y1="464" y2="464" stroke="#007b67" stroke-width="3"/>
+<text x="910" y="469" font-size="13">全图共享与前缀替换</text>
+<text x="92" y="482" font-size="15" font-weight="700">每 token 的 AND 门数（对数坐标）</text>
+<line class="grid" x1="92" x2="1062" y1="655.0" y2="655.0"/>
+<text x="80" y="660.0" text-anchor="end" font-size="12" class="muted">1,000</text>
+<line class="grid" x1="92" x2="1062" y1="577.5" y2="577.5"/>
+<text x="80" y="582.5" text-anchor="end" font-size="12" class="muted">10,000</text>
+<line class="grid" x1="92" x2="1062" y1="500.0" y2="500.0"/>
+<text x="80" y="505.0" text-anchor="end" font-size="12" class="muted">100,000</text>
+<line class="axis" x1="92" x2="1062" y1="655" y2="655"/>
+<polyline class="line" stroke="#52677d" points="92.0,582.0 180.2,572.9 268.4,569.9 356.5,568.6 444.7,567.9 532.9,567.5 621.1,565.8 709.3,565.5 797.5,565.2 885.6,564.9 973.8,564.7 1062.0,564.4"/>
+<circle class="pt" cx="92.0" cy="582.0" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="180.2" cy="572.9" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="268.4" cy="569.9" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="356.5" cy="568.6" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="444.7" cy="567.9" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="532.9" cy="567.5" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="621.1" cy="565.8" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="709.3" cy="565.5" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="797.5" cy="565.2" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="885.6" cy="564.9" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="973.8" cy="564.7" r="4.5" fill="#52677d"/>
+<circle class="pt" cx="1062.0" cy="564.4" r="4.5" fill="#52677d"/>
+<polyline class="line" stroke="#d05a37" points="92.0,597.1 180.2,586.5 268.4,583.0 356.5,581.5 444.7,580.7 532.9,580.3 621.1,577.7 709.3,577.2 797.5,576.7 885.6,576.4 973.8,576.0 1062.0,575.7"/>
+<circle class="pt" cx="92.0" cy="597.1" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="180.2" cy="586.5" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="268.4" cy="583.0" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="356.5" cy="581.5" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="444.7" cy="580.7" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="532.9" cy="580.3" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="621.1" cy="577.7" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="709.3" cy="577.2" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="797.5" cy="576.7" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="885.6" cy="576.4" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="973.8" cy="576.0" r="4.5" fill="#d05a37"/>
+<circle class="pt" cx="1062.0" cy="575.7" r="4.5" fill="#d05a37"/>
+<polyline class="line" stroke="#007b67" points="268.4,609.2 356.5,595.7 444.7,586.6 532.9,583.2 621.1,581.2 709.3,580.2 797.5,579.7 885.6,579.3 973.8,579.1 1062.0,579.0"/>
+<circle class="pt" cx="268.4" cy="609.2" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="356.5" cy="595.7" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="444.7" cy="586.6" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="532.9" cy="583.2" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="621.1" cy="581.2" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="709.3" cy="580.2" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="797.5" cy="579.7" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="885.6" cy="579.3" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="973.8" cy="579.1" r="4.5" fill="#007b67"/>
+<circle class="pt" cx="1062.0" cy="579.0" r="4.5" fill="#007b67"/>
+<text x="58" y="700" font-size="13">16,384 token：稀疏 241,444,285（14736.59/token），全图优化后 156,913,958（9577.27/token），降低 35.01%</text>
+<text x="58" y="728" font-size="11" class="muted">灰线与橙线使用相同前端。绿线从 32 开始，32 和 64 另做整图 ABC。图示为构造上界。</text>
+</svg>

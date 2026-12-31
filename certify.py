@@ -29,7 +29,14 @@ def certify(n):
         from exact8.verify_proofs import check
         if (targets,hidden)!=(9,4):
             raise ValueError("exact synthesis requires nine classes and >=4 helpers")
-        stronger=check()
+        from prefix_opt.bound import check as lifted
+        stronger=max(check(),lifted())
+    elif n==16:
+        from lower16.check import verified
+        m,h,new=verified()
+        assert m==targets and new==m+h
+        stronger=max(stronger,new)
+        hidden=stronger-targets
     stages = {}
     for path in sorted(root.glob("*.aag")):
         check = verify(path,n-1,expected)
@@ -47,7 +54,7 @@ def certify(n):
         if ref!=line:
             errors[x] = [ref,line]
     summary = dict(oracle_sha256=hashlib.sha256(src.read_bytes()).hexdigest(),stages=stages,
-                   lower=stronger,elimination_bound=elimination,nontrivial_outputs=lower,hidden_bound=hidden,best=best,task_errors=len(errors),first_errors=list(errors.items())[:3])
+                   lower=stronger,elimination_bound=elimination,nontrivial_outputs=lower,hidden_bound=stronger-targets,best=best,task_errors=len(errors),first_errors=list(errors.items())[:3])
     (root/"certificate.json").write_text(json.dumps(summary,indent=2))
     if len(valid)!=len(stages):
         raise ValueError("One or more circuits rejected")

@@ -1,0 +1,20 @@
+[
+  {
+    "tokens": 32,
+    "source": "ed2b891fa301b7554de014bc4ca17cb98e28060c40bd85ee78d7993d4a576cc1",
+    "build_seconds": 13.551,
+    "result": "f44a061d4ef06a9821e4960598d9259703fa9eee8b01e4b10c1fad0342338d5b",
+    "ands": 204584,
+    "proof_seconds": 54.526,
+    "equivalent": true
+  },
+  {
+    "tokens": 64,
+    "source": "cac414057f076c7a2beee7bbae79c6d1a5a9ce047aac30dfce2fbcc447d8ddad",
+    "build_seconds": 31.543,
+    "result": "51ee2894d1dbdbdf091b977b68bb5bac51c7a8d8c6a9331f53db0f0993085a77",
+    "ands": 451658,
+    "proof_seconds": 93.939,
+    "equivalent": true
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "hidden": 6,
+  "total": 14,
+  "targets": 8,
+  "status": "SAT",
+  "witness": null,
+  "cuts": false,
+  "backend": "cadical195",
+  "limit": 1200000,
+  "variables": 2944,
+  "solver_stats": {
+    "restarts": 2593,
+    "conflicts": 37850,
+    "decisions": 153533,
+    "propagations": 6708380
+  },
+  "seconds": 1.2353809330015793,
+  "peak_KiB": 50000,
+  "verified": {
+    "ands": 14,
+    "depth": 9,
+    "assignments": 32,
+    "mismatches": 0,
+    "first": null
+  }
+}

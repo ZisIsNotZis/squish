@@ -93,4 +93,7 @@ def package(n):
 
 if __name__=="__main__":
     data = [package(n) for n in (8,16)]
-    Path("index.html").write_text(Path("view.template").read_text().replace("__DATA__",json.dumps(data,separators=(",",":"))))
+    import base64
+    chart = base64.b64encode(Path("results/long/scale.svg").read_bytes()).decode()
+    page = Path("view.template").read_text().replace("results/long/scale.svg","data:image/svg+xml;base64,"+chart)
+    Path("index.html").write_text(page.replace("__DATA__",json.dumps(data,separators=(",",":"))))
