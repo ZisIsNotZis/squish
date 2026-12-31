@@ -1,0 +1,163 @@
+[
+  {
+    "start": [
+      909,
+      41,
+      12044
+    ],
+    "steps": [
+      {
+        "eligible": 8,
+        "used": 8,
+        "end": [
+          907,
+          38,
+          11619
+        ]
+      },
+      {
+        "eligible": 3,
+        "used": 3,
+        "end": [
+          907,
+          38,
+          11551
+        ]
+      },
+      {
+        "eligible": 2,
+        "used": 2,
+        "end": [
+          906,
+          38,
+          11517
+        ]
+      }
+    ],
+    "depth": {
+      "ands": 906,
+      "depth": 38,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "result": {
+      "stats": {
+        "roots": 906,
+        "one": 397,
+        "two": 264,
+        "remainders": 54276
+      },
+      "hits": [
+        {
+          "root": 633,
+          "expr": [
+            995,
+            657,
+            201,
+            1,
+            0
+          ],
+          "care": 8102,
+          "saved": 1
+        },
+        {
+          "root": 557,
+          "expr": [
+            1094,
+            1547,
+            1341,
+            1,
+            0
+          ],
+          "care": 2024,
+          "saved": 1
+        },
+        {
+          "root": 548,
+          "expr": [
+            1547,
+            1202,
+            369,
+            1,
+            1
+          ],
+          "care": 2014,
+          "saved": 1
+        }
+      ]
+    },
+    "trials": [
+      {
+        "root": 633,
+        "cost": [
+          905,
+          38
+        ]
+      },
+      {
+        "root": 557,
+        "cost": [
+          904,
+          38
+        ]
+      },
+      {
+        "root": 548,
+        "cost": [
+          904,
+          38
+        ]
+      }
+    ],
+    "end": {
+      "ands": 904,
+      "depth": 38,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    }
+  },
+  {
+    "start": [
+      904,
+      38,
+      11536
+    ],
+    "steps": [
+      {
+        "eligible": 1,
+        "used": 0,
+        "end": [
+          904,
+          38,
+          11524
+        ]
+      }
+    ],
+    "depth": {
+      "ands": 904,
+      "depth": 38,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "result": {
+      "stats": {
+        "roots": 904,
+        "one": 395,
+        "two": 260,
+        "remainders": 53477
+      },
+      "hits": []
+    },
+    "trials": [],
+    "end": {
+      "ands": 904,
+      "depth": 38,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    }
+  }
+]

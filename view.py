@@ -64,8 +64,10 @@ def package(n):
         stages.append("round0_compress")
     if n==16:
         stages.extend(["edges_short","edges","partial_mid"])
-        other="partial_short"
-        stages.append(other)
+        stages.extend(["partial_short","partial","balanced_short","balanced"])
+        frontier=json.loads(Path("results/depth/frontier.json").read_text())
+        other=frontier[-1]["name"]
+        stages.extend(r["name"] for r in reversed(frontier) if r["name"]!=cert["best"])
     stages.append(cert["best"])
     comparison = None
     if n==16:

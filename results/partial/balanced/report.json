@@ -1,0 +1,803 @@
+[
+  {
+    "source": "results/dyck16/balanced.aag",
+    "start": {
+      "ands": 922,
+      "depth": 37,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "outside": {
+      "stats": {
+        "roots": 922,
+        "one": 414,
+        "two": 271,
+        "remainders": 55915
+      },
+      "hits": [
+        {
+          "root": 639,
+          "expr": [
+            547,
+            1186,
+            637,
+            1,
+            0
+          ],
+          "care": 2152,
+          "saved": 1
+        },
+        {
+          "root": 595,
+          "expr": [
+            780,
+            8,
+            0
+          ],
+          "care": 2202,
+          "saved": 1
+        },
+        {
+          "root": 560,
+          "expr": [
+            1597,
+            1344,
+            0
+          ],
+          "care": 2016,
+          "saved": 1
+        },
+        {
+          "root": 493,
+          "expr": [
+            5,
+            578,
+            433,
+            1,
+            0
+          ],
+          "care": 854,
+          "saved": 1
+        },
+        {
+          "root": 492,
+          "expr": [
+            394,
+            197,
+            1
+          ],
+          "care": 425,
+          "saved": 1
+        },
+        {
+          "root": 387,
+          "expr": [
+            520,
+            764,
+            491,
+            1,
+            1
+          ],
+          "care": 1804,
+          "saved": 1
+        },
+        {
+          "root": 344,
+          "expr": [
+            57,
+            889,
+            252,
+            0,
+            0
+          ],
+          "care": 8136,
+          "saved": 1
+        },
+        {
+          "root": 343,
+          "expr": [
+            889,
+            57,
+            1
+          ],
+          "care": 2048,
+          "saved": 1
+        },
+        {
+          "root": 315,
+          "expr": [
+            1262,
+            265,
+            0
+          ],
+          "care": 29244,
+          "saved": 1
+        },
+        {
+          "root": 314,
+          "expr": [
+            1262
+          ],
+          "care": 1572,
+          "saved": 1
+        },
+        {
+          "root": 308,
+          "expr": [
+            614,
+            547,
+            541,
+            1,
+            0
+          ],
+          "care": 16344,
+          "saved": 1
+        },
+        {
+          "root": 286,
+          "expr": [
+            1420,
+            191,
+            0
+          ],
+          "care": 2540,
+          "saved": 1
+        },
+        {
+          "root": 285,
+          "expr": [
+            1420
+          ],
+          "care": 101,
+          "saved": 1
+        },
+        {
+          "root": 274,
+          "expr": [
+            547,
+            541,
+            0
+          ],
+          "care": 16312,
+          "saved": 1
+        },
+        {
+          "root": 272,
+          "expr": [
+            540
+          ],
+          "care": 1056,
+          "saved": 1
+        },
+        {
+          "root": 258,
+          "expr": [
+            511,
+            1586,
+            889,
+            1,
+            0
+          ],
+          "care": 4158,
+          "saved": 1
+        },
+        {
+          "root": 257,
+          "expr": [
+            1586,
+            889,
+            1
+          ],
+          "care": 4108,
+          "saved": 1
+        }
+      ]
+    },
+    "search": {
+      "stats": {
+        "roots": 922,
+        "one": 414,
+        "two": 271,
+        "remainders": 55776
+      },
+      "hits": [
+        {
+          "root": 639,
+          "expr": [
+            547,
+            1186,
+            637,
+            1,
+            0
+          ],
+          "care": 2152,
+          "saved": 1
+        },
+        {
+          "root": 597,
+          "expr": [
+            1193,
+            780,
+            8,
+            1,
+            0
+          ],
+          "care": 2220,
+          "saved": 1
+        },
+        {
+          "root": 595,
+          "expr": [
+            780,
+            8,
+            0
+          ],
+          "care": 2202,
+          "saved": 1
+        },
+        {
+          "root": 565,
+          "expr": [
+            1128,
+            1597,
+            1344,
+            1,
+            0
+          ],
+          "care": 2024,
+          "saved": 1
+        },
+        {
+          "root": 560,
+          "expr": [
+            1597,
+            1344,
+            0
+          ],
+          "care": 2016,
+          "saved": 1
+        },
+        {
+          "root": 493,
+          "expr": [
+            5,
+            578,
+            433,
+            1,
+            0
+          ],
+          "care": 854,
+          "saved": 1
+        },
+        {
+          "root": 492,
+          "expr": [
+            394,
+            197,
+            1
+          ],
+          "care": 425,
+          "saved": 1
+        },
+        {
+          "root": 387,
+          "expr": [
+            520,
+            764,
+            491,
+            1,
+            1
+          ],
+          "care": 1804,
+          "saved": 1
+        },
+        {
+          "root": 344,
+          "expr": [
+            57,
+            889,
+            252,
+            0,
+            0
+          ],
+          "care": 8136,
+          "saved": 1
+        },
+        {
+          "root": 343,
+          "expr": [
+            889,
+            57,
+            1
+          ],
+          "care": 2048,
+          "saved": 1
+        },
+        {
+          "root": 315,
+          "expr": [
+            1262,
+            265,
+            0
+          ],
+          "care": 29244,
+          "saved": 1
+        },
+        {
+          "root": 314,
+          "expr": [
+            1262
+          ],
+          "care": 1572,
+          "saved": 1
+        },
+        {
+          "root": 308,
+          "expr": [
+            614,
+            547,
+            541,
+            1,
+            0
+          ],
+          "care": 16344,
+          "saved": 1
+        },
+        {
+          "root": 286,
+          "expr": [
+            1420,
+            191,
+            0
+          ],
+          "care": 2540,
+          "saved": 1
+        },
+        {
+          "root": 285,
+          "expr": [
+            1420
+          ],
+          "care": 101,
+          "saved": 1
+        },
+        {
+          "root": 274,
+          "expr": [
+            547,
+            541,
+            0
+          ],
+          "care": 16312,
+          "saved": 1
+        },
+        {
+          "root": 272,
+          "expr": [
+            540
+          ],
+          "care": 1056,
+          "saved": 1
+        },
+        {
+          "root": 258,
+          "expr": [
+            511,
+            1586,
+            889,
+            1,
+            0
+          ],
+          "care": 4158,
+          "saved": 1
+        },
+        {
+          "root": 257,
+          "expr": [
+            1586,
+            889,
+            1
+          ],
+          "care": 4108,
+          "saved": 1
+        }
+      ]
+    },
+    "seconds": 44.35,
+    "trials": [
+      {
+        "root": 639,
+        "accepted": true,
+        "ands": 921,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 597,
+        "accepted": true,
+        "ands": 920,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 595,
+        "accepted": false,
+        "ands": 920,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 565,
+        "accepted": true,
+        "ands": 919,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 560,
+        "accepted": false,
+        "ands": 919,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 493,
+        "accepted": true,
+        "ands": 918,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 492,
+        "accepted": false,
+        "ands": 918,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 387,
+        "accepted": true,
+        "ands": 917,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 344,
+        "accepted": true,
+        "ands": 916,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 343,
+        "accepted": false,
+        "ands": 916,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 315,
+        "accepted": true,
+        "ands": 915,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 314,
+        "accepted": false,
+        "ands": 915,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 308,
+        "accepted": true,
+        "ands": 914,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 286,
+        "accepted": true,
+        "ands": 913,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 285,
+        "accepted": false,
+        "ands": 913,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 274,
+        "accepted": false,
+        "ands": 913,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 272,
+        "accepted": false,
+        "ands": 913,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 258,
+        "accepted": true,
+        "ands": 912,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 257,
+        "accepted": false,
+        "ands": 912,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "results/partial/balanced/1.aag",
+    "start": {
+      "ands": 912,
+      "depth": 41,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "search": {
+      "stats": {
+        "roots": 912,
+        "one": 405,
+        "two": 268,
+        "remainders": 55964
+      },
+      "hits": [
+        {
+          "root": 805,
+          "expr": [
+            183,
+            1435,
+            924,
+            0,
+            0
+          ],
+          "care": 252,
+          "saved": 1
+        },
+        {
+          "root": 804,
+          "expr": [
+            1604,
+            459,
+            0
+          ],
+          "care": 13,
+          "saved": 1
+        },
+        {
+          "root": 803,
+          "expr": [
+            458
+          ],
+          "care": 5,
+          "saved": 1
+        },
+        {
+          "root": 298,
+          "expr": [
+            285,
+            595,
+            589,
+            0,
+            0
+          ],
+          "care": 1332,
+          "saved": 1
+        },
+        {
+          "root": 296,
+          "expr": [
+            589,
+            285,
+            0
+          ],
+          "care": 1306,
+          "saved": 1
+        },
+        {
+          "root": 295,
+          "expr": [
+            284
+          ],
+          "care": 1284,
+          "saved": 1
+        }
+      ]
+    },
+    "seconds": 43.509,
+    "trials": [
+      {
+        "root": 805,
+        "accepted": true,
+        "ands": 911,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 804,
+        "accepted": false,
+        "ands": 911,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 803,
+        "accepted": false,
+        "ands": 911,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 298,
+        "accepted": true,
+        "ands": 910,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 296,
+        "accepted": false,
+        "ands": 910,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 295,
+        "accepted": false,
+        "ands": 910,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "results/partial/balanced/2.aag",
+    "start": {
+      "ands": 910,
+      "depth": 41,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "search": {
+      "stats": {
+        "roots": 910,
+        "one": 402,
+        "two": 267,
+        "remainders": 55297
+      },
+      "hits": [
+        {
+          "root": 777,
+          "expr": [
+            67,
+            1505,
+            614,
+            0,
+            0
+          ],
+          "care": 2036,
+          "saved": 1
+        },
+        {
+          "root": 776,
+          "expr": [
+            614,
+            67,
+            1
+          ],
+          "care": 12,
+          "saved": 1
+        }
+      ]
+    },
+    "seconds": 30.762,
+    "trials": [
+      {
+        "root": 777,
+        "accepted": true,
+        "ands": 909,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 776,
+        "accepted": false,
+        "ands": 909,
+        "depth": 41,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "results/partial/balanced/3.aag",
+    "start": {
+      "ands": 909,
+      "depth": 41,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "search": {
+      "stats": {
+        "roots": 909,
+        "one": 400,
+        "two": 266,
+        "remainders": 55211
+      },
+      "hits": []
+    },
+    "seconds": 36.636,
+    "trials": []
+  }
+]

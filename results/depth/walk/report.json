@@ -1,0 +1,2498 @@
+[
+  {
+    "base": "partial-both/5.aag",
+    "seed": 0,
+    "mode": "strict",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11486
+    ],
+    "file": null
+  },
+  {
+    "base": "partial-both/5.aag",
+    "seed": 0,
+    "mode": "neutral",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 6,
+        "applied": 6,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 5,
+        "applied": 5,
+        "cost": [
+          922,
+          37,
+          11485
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 2,
+        "applied": 2,
+        "cost": [
+          922,
+          37,
+          11485
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 10,
+        "applied": 10,
+        "cost": [
+          922,
+          37,
+          11485
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 8,
+        "applied": 7,
+        "cost": [
+          922,
+          37,
+          11484
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11484
+    ],
+    "file": "partial-both-neutral-0.aag"
+  },
+  {
+    "base": "partial-both/5.aag",
+    "seed": 1,
+    "mode": "strict",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11486
+    ],
+    "file": null
+  },
+  {
+    "base": "partial-both/5.aag",
+    "seed": 1,
+    "mode": "neutral",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 9,
+        "applied": 9,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 4,
+        "applied": 4,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 6,
+        "applied": 6,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 10,
+        "applied": 10,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 10,
+        "applied": 10,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11486
+    ],
+    "file": null
+  },
+  {
+    "base": "partial-both/5.aag",
+    "seed": 2,
+    "mode": "strict",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11486
+    ],
+    "file": null
+  },
+  {
+    "base": "partial-both/5.aag",
+    "seed": 2,
+    "mode": "neutral",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 5,
+        "applied": 5,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 2,
+        "applied": 2,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 12,
+        "applied": 11,
+        "cost": [
+          922,
+          37,
+          11485
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 10,
+        "applied": 9,
+        "cost": [
+          922,
+          37,
+          11485
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 7,
+        "applied": 7,
+        "cost": [
+          922,
+          37,
+          11485
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11485
+    ],
+    "file": "partial-both-neutral-2.aag"
+  },
+  {
+    "base": "partial-both/5.aag",
+    "seed": 3,
+    "mode": "strict",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11486
+    ],
+    "file": null
+  },
+  {
+    "base": "partial-both/5.aag",
+    "seed": 3,
+    "mode": "neutral",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 6,
+        "applied": 6,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 5,
+        "applied": 5,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 10,
+        "applied": 10,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 7,
+        "applied": 7,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 11,
+        "applied": 11,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11486
+    ],
+    "file": null
+  },
+  {
+    "base": "partial-both/5.aag",
+    "seed": 4,
+    "mode": "strict",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11486
+    ],
+    "file": null
+  },
+  {
+    "base": "partial-both/5.aag",
+    "seed": 4,
+    "mode": "neutral",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 7,
+        "applied": 7,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 11,
+        "applied": 10,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 9,
+        "applied": 8,
+        "cost": [
+          922,
+          37,
+          11485
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 8,
+        "applied": 7,
+        "cost": [
+          922,
+          37,
+          11485
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 3,
+        "applied": 3,
+        "cost": [
+          922,
+          37,
+          11485
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11485
+    ],
+    "file": "partial-both-neutral-4.aag"
+  },
+  {
+    "base": "partial-both/5.aag",
+    "seed": 5,
+    "mode": "strict",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11486
+    ],
+    "file": null
+  },
+  {
+    "base": "partial-both/5.aag",
+    "seed": 5,
+    "mode": "neutral",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 7,
+        "applied": 7,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 9,
+        "applied": 9,
+        "cost": [
+          922,
+          37,
+          11485
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 7,
+        "applied": 7,
+        "cost": [
+          922,
+          37,
+          11485
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 12,
+        "applied": 11,
+        "cost": [
+          922,
+          37,
+          11485
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 9,
+        "applied": 9,
+        "cost": [
+          922,
+          37,
+          11485
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 6,
+        "applied": 6,
+        "cost": [
+          922,
+          37,
+          11484
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11484
+    ],
+    "file": "partial-both-neutral-5.aag"
+  },
+  {
+    "base": "partial-both/5.aag",
+    "seed": 6,
+    "mode": "strict",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11486
+    ],
+    "file": null
+  },
+  {
+    "base": "partial-both/5.aag",
+    "seed": 6,
+    "mode": "neutral",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 7,
+        "applied": 7,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 11,
+        "applied": 11,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 5,
+        "applied": 5,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 5,
+        "applied": 5,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 7,
+        "applied": 6,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11486
+    ],
+    "file": null
+  },
+  {
+    "base": "partial-both/5.aag",
+    "seed": 7,
+    "mode": "strict",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11486
+    ],
+    "file": null
+  },
+  {
+    "base": "partial-both/5.aag",
+    "seed": 7,
+    "mode": "neutral",
+    "start": [
+      922,
+      37,
+      11486
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 11,
+        "applied": 11,
+        "cost": [
+          922,
+          37,
+          11486
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 5,
+        "applied": 5,
+        "cost": [
+          922,
+          37,
+          11485
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 7,
+        "applied": 6,
+        "cost": [
+          922,
+          37,
+          11485
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 11,
+        "applied": 11,
+        "cost": [
+          922,
+          37,
+          11484
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          922,
+          37,
+          11484
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 6,
+        "applied": 5,
+        "cost": [
+          922,
+          37,
+          11484
+        ]
+      }
+    ],
+    "best": [
+      922,
+      37,
+      11484
+    ],
+    "file": "partial-both-neutral-7.aag"
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 0,
+    "mode": "strict",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11433
+    ],
+    "file": null
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 0,
+    "mode": "neutral",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 7,
+        "applied": 7,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 4,
+        "applied": 4,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 7,
+        "applied": 7,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 10,
+        "applied": 10,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 10,
+        "applied": 10,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11433
+    ],
+    "file": null
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 1,
+    "mode": "strict",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11433
+    ],
+    "file": null
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 1,
+    "mode": "neutral",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 9,
+        "applied": 9,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 5,
+        "applied": 5,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 7,
+        "applied": 7,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 10,
+        "applied": 10,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 12,
+        "applied": 12,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 11,
+        "applied": 11,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11432
+    ],
+    "file": "partial_short-both-neutral-1.aag"
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 2,
+    "mode": "strict",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11433
+    ],
+    "file": null
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 2,
+    "mode": "neutral",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 6,
+        "applied": 6,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 7,
+        "applied": 7,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 6,
+        "applied": 6,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 15,
+        "applied": 15,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 7,
+        "applied": 6,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 11,
+        "applied": 11,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11432
+    ],
+    "file": "partial_short-both-neutral-2.aag"
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 3,
+    "mode": "strict",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11433
+    ],
+    "file": null
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 3,
+    "mode": "neutral",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 9,
+        "applied": 9,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 5,
+        "applied": 5,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 10,
+        "applied": 9,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 11,
+        "applied": 11,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 11,
+        "applied": 11,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11432
+    ],
+    "file": "partial_short-both-neutral-3.aag"
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 4,
+    "mode": "strict",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11433
+    ],
+    "file": null
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 4,
+    "mode": "neutral",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 10,
+        "applied": 9,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 10,
+        "applied": 10,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 5,
+        "applied": 5,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11433
+    ],
+    "file": null
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 5,
+    "mode": "strict",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11433
+    ],
+    "file": null
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 5,
+    "mode": "neutral",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 9,
+        "applied": 9,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 9,
+        "applied": 9,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 10,
+        "applied": 10,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 12,
+        "applied": 12,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 7,
+        "applied": 7,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 7,
+        "applied": 7,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11432
+    ],
+    "file": "partial_short-both-neutral-5.aag"
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 6,
+    "mode": "strict",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11433
+    ],
+    "file": null
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 6,
+    "mode": "neutral",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 11,
+        "applied": 11,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 7,
+        "applied": 7,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 5,
+        "applied": 5,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 6,
+        "applied": 6,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11432
+    ],
+    "file": "partial_short-both-neutral-6.aag"
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 7,
+    "mode": "strict",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 0,
+        "applied": 0,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11433
+    ],
+    "file": null
+  },
+  {
+    "base": "partial_short-both/4.aag",
+    "seed": 7,
+    "mode": "neutral",
+    "start": [
+      925,
+      35,
+      11433
+    ],
+    "steps": [
+      {
+        "step": 0,
+        "selected": 11,
+        "applied": 11,
+        "cost": [
+          925,
+          35,
+          11433
+        ]
+      },
+      {
+        "step": 1,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 2,
+        "selected": 8,
+        "applied": 8,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 3,
+        "selected": 11,
+        "applied": 10,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 4,
+        "selected": 9,
+        "applied": 9,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      },
+      {
+        "step": 5,
+        "selected": 7,
+        "applied": 7,
+        "cost": [
+          925,
+          35,
+          11432
+        ]
+      }
+    ],
+    "best": [
+      925,
+      35,
+      11432
+    ],
+    "file": "partial_short-both-neutral-7.aag"
+  }
+]

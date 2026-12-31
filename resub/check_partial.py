@@ -37,7 +37,7 @@ def check(g,outs,hit,expected):
 if __name__=='__main__':
     if not __debug__:raise RuntimeError('assertions required')
     expected=oracle(15)
-    for base in ('edges','edges_short'):
+    for base in ('edges','edges_short','balanced','balanced_short'):
         reports=json.loads((Path('results/partial')/base/'report.json').read_text())
         count=0
         for row in reports:
@@ -49,7 +49,7 @@ if __name__=='__main__':
                     check(g,y,hit,expected)
                     count+=1
         folder=Path('results/partial')/base
-        outside=json.loads((folder/'outside.json').read_text())
+        outside=json.loads((folder/'outside.json').read_text()) if (folder/'outside.json').exists() else []
         extra=[(folder/f'outside{i}.aag',row['remaining']) for i,row in enumerate(outside,1)]
         if base=='edges_short':
             extra.append((folder/'depth37.aag',json.loads((folder/'depth_scan.json').read_text())))

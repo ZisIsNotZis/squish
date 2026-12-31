@@ -17,7 +17,8 @@
       "results/windows": 184,
       "results/regroup": 5,
       "results/edges": 10,
-      "results/partial": 9
+      "results/partial": 15,
+      "results/depth": 43
     },
     "equal_symbolic_outputs": 30
   },
@@ -30,7 +31,8 @@
       "results/windows": 184,
       "results/regroup": 5,
       "results/edges": 10,
-      "results/partial": 9
+      "results/partial": 15,
+      "results/depth": 43
     },
     "equal_symbolic_outputs": 30
   },
@@ -43,7 +45,8 @@
       "results/windows": 184,
       "results/regroup": 5,
       "results/edges": 10,
-      "results/partial": 9
+      "results/partial": 15,
+      "results/depth": 43
     },
     "equal_symbolic_outputs": 30
   },
@@ -56,7 +59,8 @@
       "results/windows": 184,
       "results/regroup": 5,
       "results/edges": 10,
-      "results/partial": 9
+      "results/partial": 15,
+      "results/depth": 43
     },
     "equal_symbolic_outputs": 30
   },
@@ -69,7 +73,8 @@
       "results/windows": 184,
       "results/regroup": 5,
       "results/edges": 10,
-      "results/partial": 9
+      "results/partial": 15,
+      "results/depth": 43
     },
     "equal_symbolic_outputs": 30
   },
@@ -82,7 +87,8 @@
       "results/windows": 184,
       "results/regroup": 5,
       "results/edges": 10,
-      "results/partial": 9
+      "results/partial": 15,
+      "results/depth": 43
     },
     "equal_symbolic_outputs": 30
   },
@@ -95,7 +101,8 @@
       "results/windows": 184,
       "results/regroup": 5,
       "results/edges": 10,
-      "results/partial": 9
+      "results/partial": 15,
+      "results/depth": 43
     },
     "equal_symbolic_outputs": 30
   },
@@ -108,7 +115,8 @@
       "results/windows": 184,
       "results/regroup": 5,
       "results/edges": 10,
-      "results/partial": 9
+      "results/partial": 15,
+      "results/depth": 43
     },
     "equal_symbolic_outputs": 30
   },
@@ -121,7 +129,8 @@
       "results/windows": 184,
       "results/regroup": 5,
       "results/edges": 10,
-      "results/partial": 9
+      "results/partial": 15,
+      "results/depth": 43
     },
     "equal_symbolic_outputs": 30
   },
@@ -134,7 +143,8 @@
       "results/windows": 184,
       "results/regroup": 5,
       "results/edges": 10,
-      "results/partial": 9
+      "results/partial": 15,
+      "results/depth": 43
     },
     "equal_symbolic_outputs": 30
   },
@@ -147,7 +157,78 @@
       "results/windows": 184,
       "results/regroup": 5,
       "results/edges": 10,
-      "results/partial": 9
+      "results/partial": 15,
+      "results/depth": 43
+    },
+    "equal_symbolic_outputs": 30
+  },
+  "balanced": {
+    "inputs": 32768,
+    "checked_trials": {
+      "multi": 1,
+      "residual": 4,
+      "resub": 175,
+      "results/windows": 184,
+      "results/regroup": 5,
+      "results/edges": 10,
+      "results/partial": 15,
+      "results/depth": 43
+    },
+    "equal_symbolic_outputs": 30
+  },
+  "balanced_short": {
+    "inputs": 32768,
+    "checked_trials": {
+      "multi": 1,
+      "residual": 4,
+      "resub": 175,
+      "results/windows": 184,
+      "results/regroup": 5,
+      "results/edges": 10,
+      "results/partial": 15,
+      "results/depth": 43
+    },
+    "equal_symbolic_outputs": 30
+  },
+  "front_38": {
+    "inputs": 32768,
+    "checked_trials": {
+      "multi": 1,
+      "residual": 4,
+      "resub": 175,
+      "results/windows": 184,
+      "results/regroup": 5,
+      "results/edges": 10,
+      "results/partial": 15,
+      "results/depth": 43
+    },
+    "equal_symbolic_outputs": 30
+  },
+  "front_37": {
+    "inputs": 32768,
+    "checked_trials": {
+      "multi": 1,
+      "residual": 4,
+      "resub": 175,
+      "results/windows": 184,
+      "results/regroup": 5,
+      "results/edges": 10,
+      "results/partial": 15,
+      "results/depth": 43
+    },
+    "equal_symbolic_outputs": 30
+  },
+  "front_35": {
+    "inputs": 32768,
+    "checked_trials": {
+      "multi": 1,
+      "residual": 4,
+      "resub": 175,
+      "results/windows": 184,
+      "results/regroup": 5,
+      "results/edges": 10,
+      "results/partial": 15,
+      "results/depth": 43
     },
     "equal_symbolic_outputs": 30
   }

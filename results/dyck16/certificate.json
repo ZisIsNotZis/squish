@@ -1,6 +1,22 @@
 {
   "oracle_sha256": "7ab04656adbb44939ed352a0cf41f8e22accbad1dc269f86eba5798a55f48098",
   "stages": {
+    "balanced": {
+      "ands": 922,
+      "depth": 37,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "c56c6f50ec1a9334179386a005eebe505d1341de69236750b0f6b59e6fc08509"
+    },
+    "balanced_short": {
+      "ands": 925,
+      "depth": 35,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "600e911f8b222ae9f0edeb55e8b330e8f8c0922caa6c707d6f07f3545d23526d"
+    },
     "control_PT00": {
       "ands": 1754,
       "depth": 28,
@@ -344,6 +360,30 @@
       "mismatches": 0,
       "first": null,
       "sha256": "87a3dab65333d04144f7feeb5b7eb1888dfadb219b3a2fdb1261afa6d6ee0e37"
+    },
+    "front_35": {
+      "ands": 925,
+      "depth": 35,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "cf8aac2b194330668ba7acb9ff420192aa01317a18d873407529e7e7ff7cfe13"
+    },
+    "front_37": {
+      "ands": 922,
+      "depth": 37,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "6d01c28c3459d3ce1f936a792e20991548be0dc09d183fd5370824dd9f25549d"
+    },
+    "front_38": {
+      "ands": 904,
+      "depth": 38,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "355f4d77db8b140c9cf659772f4c4d2b3d6e86fe7a3ed2d8995e328d29a625cd"
     },
     "head": {
       "ands": 369172,
@@ -1374,7 +1414,7 @@
   "elimination_bound": 39,
   "nontrivial_outputs": 21,
   "hidden_bound": 23,
-  "best": "partial",
+  "best": "front_38",
   "task_errors": 1865,
   "first_errors": [
     [

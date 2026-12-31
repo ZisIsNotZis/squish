@@ -2,7 +2,7 @@
 
 [小规模全局最优证明](PREFIX.md) · [16 token 下界](LOWER16.md) · [长序列构造、证明和下载](LONG.md)
 
-在 squish 根目录执行。全部为 CPU 工作。Python 脚本使用 uv。全域验收使用留存的预测与电路，不需重新访问 LLM。重新编译依赖见 HANDOFF.md。标签验收使用 Python 标准库和 GCC 编译的本地证明检查器。另做符号检查时 uv 会解析 dd 依赖。开放递推与反例见[分解实验](FORMULAS.md)。最新 924 门方案见[部分保留逻辑锥与复验](PARTIAL.md)。[层间分段](BARRIERS.md)、[读出](READOUT_PROOF.md)、[位级成本](WORD_COST.md)各有独立入口。新增精确综合与全局重写见 [第三轮复验](ROUND3.md)。
+在 squish 根目录执行。全部为 CPU 工作。Python 脚本使用 uv。全域验收使用留存的预测与电路，不需重新访问 LLM。重新编译依赖见 HANDOFF.md。标签验收使用 Python 标准库和 GCC 编译的本地证明检查器。另做符号检查时 uv 会解析 dd 依赖。开放递推与反例见[分解实验](FORMULAS.md)。最新 904 门方案见[降深与省门交替实验](DEPTH.md)。[层间分段](BARRIERS.md)、[读出](READOUT_PROOF.md)、[位级成本](WORD_COST.md)各有独立入口。新增精确综合与全局重写见 [第三轮复验](ROUND3.md)。
 
 ```sh
 uv run --no-project certify.py 8 16

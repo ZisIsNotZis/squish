@@ -1,0 +1,20 @@
+[
+  {
+    "name": "front_38",
+    "ands": 904,
+    "depth": 38,
+    "source": "results/depth/cycle/balanced/0-area.aag"
+  },
+  {
+    "name": "front_37",
+    "ands": 922,
+    "depth": 37,
+    "source": "results/depth/partial-both/2.aag"
+  },
+  {
+    "name": "front_35",
+    "ands": 925,
+    "depth": 35,
+    "source": "results/depth/partial_short-both/2.aag"
+  }
+]

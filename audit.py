@@ -12,9 +12,12 @@ from resub.run import oracle
 
 report={}
 for n,keys in [(7,['prefix']),(15,['observable','unordered','paired','refined','shallow','regroup','edges','edges_short','partial','partial_mid','partial_short'])]:
+    if n==15:
+        keys+=['balanced','balanced_short']
+        keys.extend(row['name'] for row in json.loads(Path('results/depth/frontier.json').read_text()))
     tt=oracle(n)
     stats=Counter()
-    for work in ("multi","residual","exact8","resub","results/windows","results/regroup","results/edges","results/partial"):
+    for work in ("multi","residual","exact8","resub","results/windows","results/regroup","results/edges","results/partial","results/depth"):
         for path in sorted(Path(work).rglob("*.aag")):
             with path.open() as f:
                 if int(f.readline().split()[2])!=n:

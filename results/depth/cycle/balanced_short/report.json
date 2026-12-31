@@ -1,0 +1,125 @@
+[
+  {
+    "start": [
+      911,
+      40,
+      12289
+    ],
+    "steps": [
+      {
+        "eligible": 10,
+        "used": 10,
+        "end": [
+          909,
+          38,
+          11558
+        ]
+      },
+      {
+        "eligible": 4,
+        "used": 4,
+        "end": [
+          909,
+          38,
+          11491
+        ]
+      },
+      {
+        "eligible": 2,
+        "used": 2,
+        "end": [
+          908,
+          38,
+          11454
+        ]
+      }
+    ],
+    "depth": {
+      "ands": 908,
+      "depth": 38,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "result": {
+      "stats": {
+        "roots": 908,
+        "one": 401,
+        "two": 267,
+        "remainders": 55593
+      },
+      "hits": [
+        {
+          "root": 611,
+          "expr": [
+            951,
+            675,
+            201,
+            1,
+            0
+          ],
+          "care": 8102,
+          "saved": 1
+        }
+      ]
+    },
+    "trials": [
+      {
+        "root": 611,
+        "cost": [
+          907,
+          38
+        ]
+      }
+    ],
+    "end": {
+      "ands": 907,
+      "depth": 38,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    }
+  },
+  {
+    "start": [
+      907,
+      38,
+      11480
+    ],
+    "steps": [
+      {
+        "eligible": 2,
+        "used": 2,
+        "end": [
+          907,
+          38,
+          11462
+        ]
+      }
+    ],
+    "depth": {
+      "ands": 907,
+      "depth": 38,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "result": {
+      "stats": {
+        "roots": 907,
+        "one": 398,
+        "two": 263,
+        "remainders": 54397
+      },
+      "hits": []
+    },
+    "trials": [],
+    "end": {
+      "ands": 907,
+      "depth": 38,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    }
+  }
+]
