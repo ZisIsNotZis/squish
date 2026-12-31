@@ -6,13 +6,20 @@ ROOT=Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT.parent))
 from hidden import load,split
 
+extended=False
+early=False
+
 @lru_cache(250000)
 def solve(t,n,need):
-    if n==4:
+    if (n==4 and (not extended or need<=4)) or (extended and n==3) or (early and n==5 and need<=4):
         if need>4:return
-        print(need-1,len(t),*t,file=proc.stdin,flush=True)
+        words=t
+        if extended:
+            for width in range(n,5):
+                words=tuple(x|(x<<(1<<width)) for x in words)
+        print(need-1,len(words),*words,file=proc.stdin,flush=True)
         if proc.stdout.readline().strip()=='0':return dict(cost=need)
-        return
+        if not extended or n==3 or (n==4 and need<=3):return
     opts=[]
     for j in reversed(range(n)):
         sub,forced,two,_=split(n,t,j,cofactor=mode)
@@ -21,7 +28,7 @@ def solve(t,n,need):
             if a is not None:
                 b=solve(sub[1],n-1,need-2)
                 if b:return dict(variable=j,children=[a,b])
-        if forced and need<=2*(n-5)+5:
+        if forced and need<=2*(n-5)+5+int(extended):
             for b,x in enumerate(sub):
                 if x:opts.append((j,b,x))
     random.Random(318).shuffle(opts)

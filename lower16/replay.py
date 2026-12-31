@@ -67,7 +67,7 @@ def cover(rows,j,pin=False):
         if not remaining:return False
     return True
 
-def verify_proof(path,solver=None,*,strong=False):
+def verify_proof(path,solver=None,*,strong=False,five=False):
     if not __debug__:raise RuntimeError('assertions required')
     labels=(ROOT.parent/'models/dyck/oracle16.txt').read_text().splitlines()
     assert len(labels)==32768 and all(len(r)==15 and set(r)<=set('FPT') for r in labels)
@@ -76,7 +76,9 @@ def verify_proof(path,solver=None,*,strong=False):
     def impossible(cols,budget):
         if solver is None:return not possible(list(zip(*cols)),budget)
         values=[sum(int(v)<<i for i,v in enumerate(col)) for col in cols]
-        words=[min(x,x^65535) for x in values]
+        width=32 if five else 16
+        mask=(1<<width)-1
+        words=[min(x,x^mask) for x in values]
         print(budget,len(words),*words,file=solver.stdin,flush=True)
         return solver.stdout.readline().strip()=='0'
 
@@ -94,22 +96,25 @@ def verify_proof(path,solver=None,*,strong=False):
             assert b in (0,1)
             inspect(rows,j)
             rows=restrict(rows,j)[b]
-        assert len(rows)==16
+        if five:
+            assert len(rows) in (8,16,32)
+            rows=rows*(32//len(rows))
+        assert len(rows)==(32 if five else 16)
         cost=node['cost']
-        assert cost in (3,4)
+        assert cost in ((2,3,4) if five else (3,4))
         assert impossible(tuple(targets(rows)),cost-1)
         return len(node.get('path',[]))+cost
     m=len(targets(rows))
     h=visit(rows,json.loads(path.read_text()))
     return m,h,m+h
 
-def verified(path=ROOT/'adaptive.json',*,strong=False):
+def verified(path=ROOT/'adaptive.json',*,strong=False,five=False):
     with tempfile.TemporaryDirectory() as d:
         exe=Path(d)/'closure'
-        subprocess.run(['g++','-std=c++17','-O3',ROOT/'closure.cpp','-o',exe],check=True)
+        subprocess.run(['g++','-std=c++17','-O3',*(['-DFIVE'] if five else []),ROOT/'closure.cpp','-o',exe],check=True)
         with subprocess.Popen([exe],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) as solver:
             try:
-                result=verify_proof(path,solver,strong=strong)
+                result=verify_proof(path,solver,strong=strong,five=five)
             finally:
                 solver.stdin.close()
             if solver.wait()!=0:raise RuntimeError('closure checker failed')

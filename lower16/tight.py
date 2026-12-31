@@ -4,11 +4,15 @@ from itertools import combinations
 from replay import ROOT, targets, restrict, verified
 
 def leaves(rows,node):
+    if 'single' in node:
+        j,b=node['single']
+        yield from leaves(restrict(rows,j)[b],node['child'])
+        return
     if 'children' in node:
         for branch,child in zip(restrict(rows,node['variable']),node['children'],strict=True):
             yield from leaves(branch,child)
         return
-    for j,b in node['path']:
+    for j,b in node.get('path',[]):
         rows=restrict(rows,j)[b]
     assert len(rows)==16
     yield {canon(sum(v<<i for i,v in enumerate(col))) for col in targets(rows)},node['cost']
