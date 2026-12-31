@@ -1,0 +1,85 @@
+{
+  "settings": {
+    "model": "default",
+    "temperature": 0,
+    "max_tokens": 6144
+  },
+  "samples": [
+    {
+      "idea": "Choose your own representation.",
+      "model": "default",
+      "usage": {
+        "prompt_tokens": 292,
+        "completion_tokens": 4879,
+        "total_tokens": 5171,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4608,
+          "reasoning_wrap_up": "budget"
+        }
+      },
+      "seconds": 59.20506079000006,
+      "finish": "stop",
+      "content_sha256": "3677e1c2f1408d51cf92c87784f26967d55d649848f269bf798ab8e785c16915"
+    },
+    {
+      "idea": "Exploit parity to share logic.",
+      "model": "default",
+      "usage": {
+        "prompt_tokens": 294,
+        "completion_tokens": 5124,
+        "total_tokens": 5418,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4608,
+          "reasoning_wrap_up": "budget"
+        }
+      },
+      "seconds": 62.86212583999986,
+      "finish": "stop",
+      "content_sha256": "27c56a218dcff5c627a6e8a93b823194077884e862dfb732374c6fedff2999f4"
+    },
+    {
+      "idea": "Explore a compact binary representation.",
+      "model": "default",
+      "usage": {
+        "prompt_tokens": 293,
+        "completion_tokens": 4788,
+        "total_tokens": 5081,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4608,
+          "reasoning_wrap_up": "budget"
+        }
+      },
+      "seconds": 63.84342982199996,
+      "finish": "stop",
+      "content_sha256": "ea487f363a2ca26b576e54bc7ff91131b97fee4bfca19caa4e767c14cfaf3d11"
+    },
+    {
+      "idea": "Explore a representation with nested predicates.",
+      "model": "default",
+      "usage": {
+        "prompt_tokens": 294,
+        "completion_tokens": 5024,
+        "total_tokens": 5318,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4608,
+          "reasoning_wrap_up": "budget"
+        }
+      },
+      "seconds": 60.91334901299888,
+      "finish": "stop",
+      "content_sha256": "444316aaa69842f6539ddba7938fd6cce0b824aa8633038670afaa8e543d53e1"
+    }
+  ]
+}

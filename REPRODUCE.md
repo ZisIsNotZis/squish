@@ -1,6 +1,6 @@
 # 复验
 
-在 squish 根目录执行。全部为 CPU 工作。Python 脚本使用 uv。全域验收使用留存的预测与电路，不需重新访问 LLM。重新编译依赖见 HANDOFF.md。全域验收使用 Python 标准库和 GCC 编译的本地证明检查器。最新 937 门方案见[无环信号复用复验](UNORDERED.md)。新增精确综合与全局重写见 [第三轮复验](ROUND3.md)。
+在 squish 根目录执行。全部为 CPU 工作。Python 脚本使用 uv。全域验收使用留存的预测与电路，不需重新访问 LLM。重新编译依赖见 HANDOFF.md。全域验收使用 Python 标准库和 GCC 编译的本地证明检查器。开放递推与反例见[分解实验](FORMULAS.md)。最新 937 门方案见[无环信号复用复验](UNORDERED.md)。新增精确综合与全局重写见 [第三轮复验](ROUND3.md)。
 
 ```sh
 uv run --no-project certify.py 8 16

@@ -2,13 +2,12 @@
 # requires-python = ">=3.11,<3.15"
 # dependencies = ["z3-solver==4.15.4.0"]
 # ///
-"""Record the model's exact response. Only a permutation reaches the compiler."""
+"""Evaluate a proposed Dyck encoding against fixed reverse-order controls."""
 import json
 import time
-import os
-import urllib.request
 from pathlib import Path
 from aig import bdd,verify
+from chat_api import chat_completion
 
 path = Path("results/dyck16")
 payload = dict(model="default",temperature=0,max_tokens=3072,messages=[dict(role="user",content="""Invent a transform to optimize the 3-layer Dyck-1 transformer classifier Boolean DAG. Input 15 bits x0..14 (0 open, 1 close). Each prefix predicts F invalid, P valid unfinished, T balanced. The trained model deviates from perfect Dyck on 1865 of 32768 sequences. Per-position sequence errors [0,0,0,0,0,0,0,0,0,32,256,296,428,758,896]. Current best 1316 AND: compute ideal Dyck in one-hot logic, plus XOR the model-minus-ideal residual from a multi-root complemented ROBDD in reverse order 14..0, then ABC. Propose one better encoding/order. Return JSON object with keys reason, order (a root-first permutation of integers 0..14), basis (two distinct letters from P,T,V as a string, V=P xor T is validity), residual (boolean: XOR ideal before ROBDD), lag (integer 0,1 or 2: XOR previous lag positions of SAME bit-channel before ROBDD, lag 0 means identity). All transforms inverted after ROBDD. No markdown or extra text.""")])
@@ -18,9 +17,7 @@ if __name__=="__main__":
         body = json.dumps(payload).encode()
         (path/"llm-request.json").write_bytes(body)
         start = time.perf_counter()
-        req = urllib.request.Request(os.environ["SQUISH_CHAT_URL"],body,{"Content-Type":"application/json"})
-        with urllib.request.urlopen(req,timeout=600) as f:
-            reply = json.load(f)
+        reply = chat_completion(body, timeout=600)
         reply["elapsed_s"] = time.perf_counter()-start
         reply["choices"][0]["message"].pop("reasoning_content",None)
         response.write_text(json.dumps(reply,indent=2,ensure_ascii=False))

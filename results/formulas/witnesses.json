@@ -1,0 +1,86 @@
+{
+  "method": "independent direct recurrence enumeration; input bits are LSB-first, x=0 means '(' and x=1 means ')'; labels checked after each step",
+  "feedback_json_sha256": "1c4b70e8b31ed6f5253e70a3dfef13e10c2cbe1e2d0128698ad0391356b229f2",
+  "feedback2_rule": {
+    "init": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "odd": [
+      "(~x&(s0|s1))|(x&s2)",
+      "x&s0&~s2",
+      "(~x&s0)|(x&s3)",
+      "(~x&s2)|(x&s4)",
+      "(~x&s3)|(x&s5)",
+      "(~x&s4)|(x&s6)",
+      "(~x&s5)|(x&s7)",
+      "(~x&s6)|(x&s7)",
+      "(~x&s7)|(x&s8)"
+    ],
+    "even": [
+      "(~x&(s0|s1))|(x&s2)",
+      "x&s0&~s2",
+      "(~x&s0)|(x&s3)",
+      "(~x&s2)|(x&s4)",
+      "(~x&s3)|(x&s5)",
+      "(~x&s4)|(x&s6)",
+      "(~x&s5)|(x&s6)",
+      "(~x&s6)|(x&s7)",
+      "(~x&s7)|(x&s8)"
+    ]
+  },
+  "domains": {
+    "7": {
+      "assignments": 128,
+      "mismatch_count": 0,
+      "witnesses": []
+    },
+    "15": {
+      "assignments": 32768,
+      "mismatch_count": 2,
+      "witnesses": [
+        {
+          "input_number": 16256,
+          "input_bits_lsb_first": "000000011111110",
+          "parenthesis_word": "((((((()))))))(",
+          "first_label_error": {
+            "position": 14,
+            "channel": "P",
+            "expected": 0,
+            "actual": 1
+          },
+          "first_internal_threshold_error": {
+            "position": 8,
+            "threshold": 7,
+            "expected": 0,
+            "actual": 1
+          }
+        },
+        {
+          "input_number": 32640,
+          "input_bits_lsb_first": "000000011111111",
+          "parenthesis_word": "((((((())))))))",
+          "first_label_error": {
+            "position": 14,
+            "channel": "P",
+            "expected": 0,
+            "actual": 1
+          },
+          "first_internal_threshold_error": {
+            "position": 8,
+            "threshold": 7,
+            "expected": 0,
+            "actual": 1
+          }
+        }
+      ]
+    }
+  }
+}

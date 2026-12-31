@@ -1,11 +1,10 @@
-"""Record the model's exact response. Only a permutation reaches the compiler."""
+"""Ask for and record a variable-order proposal; only its permutation is compiled."""
 import json
 import time
-import os
-import urllib.request
 from pathlib import Path
 from bench import ROWS
 from aig import bdd,verify
+from chat_api import chat_completion
 
 path = Path("results/linear")
 payload = dict(model="default",temperature=0,max_tokens=2048,messages=[dict(role="user",content=f"""Invent a variable grouping heuristic for multi-output shared ROBDD synthesis of a fixed binary neuron layer. Inputs x0..x7 are bits. Output j is 1 iff row[j] dot x >= 1. Signed rows: {ROWS}. A complemented-edge multi-root ROBDD built in order 0..7 costs 93 AND gates after mux lowering; reverse costs 67. Give one new root-first variable order likely to beat both. Respond with one JSON object containing 'reason' (short explanation of a generalizable rule) and 'order' (list of 8 distinct integer indices).""")])
@@ -15,9 +14,7 @@ if __name__=="__main__":
         body = json.dumps(payload).encode()
         (path/"llm-request.json").write_bytes(body)
         start = time.perf_counter()
-        req = urllib.request.Request(os.environ["SQUISH_CHAT_URL"],body,{"Content-Type":"application/json"})
-        with urllib.request.urlopen(req,timeout=600) as f:
-            reply = json.load(f)
+        reply = chat_completion(body, timeout=600)
         reply["elapsed_s"] = time.perf_counter()-start
         reply["choices"][0]["message"].pop("reasoning_content",None)
         response.write_text(json.dumps(reply,indent=2,ensure_ascii=False))

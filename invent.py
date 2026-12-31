@@ -2,12 +2,11 @@
 # requires-python = ">=3.11,<3.15"
 # dependencies = ["z3-solver==4.15.4.0"]
 # ///
-"""Record the model's exact response. Interpret bounded Boolean expressions only."""
+"""Record a model-proposed Boolean DAG and check its outputs against the specification."""
 import json
 import time
-import os
-import urllib.request
 from pathlib import Path
+from chat_api import chat_completion
 
 path = Path("results/invention")
 path.mkdir(exist_ok=True)
@@ -18,9 +17,7 @@ if __name__=="__main__":
         body = json.dumps(payload).encode()
         (path/"llm-request.json").write_bytes(body)
         start = time.perf_counter()
-        req = urllib.request.Request(os.environ["SQUISH_CHAT_URL"],body,{"Content-Type":"application/json"})
-        with urllib.request.urlopen(req,timeout=600) as f:
-            reply = json.load(f)
+        reply = chat_completion(body, timeout=600)
         reply["elapsed_s"] = time.perf_counter()-start
         reply["choices"][0]["message"].pop("reasoning_content",None)
         response.write_text(json.dumps(reply,indent=2,ensure_ascii=False))

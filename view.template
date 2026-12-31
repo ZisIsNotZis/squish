@@ -6,7 +6,7 @@
 <main>
 <header><b>SQUISH　/　DYCK-1</b><label>上下文　<select id="size"><option value="1">16 token</option><option value="0">8 token</option></select></label></header>
 <h1 id="headline"></h1><p id="claim"></p>
-<section><h2>目前能确认什么</h2><p id="summary"></p><p id="open"></p><div class="row"><a href="RESULTS.md">完整结果、方法边界与证据索引 ↗</a><a href="UNORDERED.md">最新重写对照与复验记录 ↗</a></div></section>
+<section><h2>目前能确认什么</h2><p id="summary"></p><p id="open"></p><div class="row"><a href="RESULTS.md">完整结果、方法边界与证据索引 ↗</a><a href="UNORDERED.md">最新重写对照与复验记录 ↗</a><a href="FORMULAS.md">跨长度布尔递推实验 ↗</a></div></section>
 <section><div class="row"><h2>改一个括号，看三种结果</h2><button id="reset">恢复示例</button></div>
 <p>起始符固定。点按任一括号，电路会重新计算每个前缀的预测。橙色表示模型和理想答案有分歧。</p>
 <div class="scroll"><div id="pad"></div></div><div id="verdict"></div>
@@ -48,7 +48,9 @@ function load(){
  el("support").hidden=d.n!==16
  el('headline').textContent=num(d.stages[0][1])+' → '+num(d.upper)+' 个 AND 门'
  el('claim').textContent='三层分类 Transformer 在全部 '+num(d.rows.length)+' 条输入上通过验证。电路下界为 '+d.lower+' 门。原模型有 '+num(d.taskErrors)+' 条输入的预测与理想括号规则不同。'
- el('summary').textContent='最少门数的已证范围是 '+num(d.lower)+'–'+num(d.upper)+' 门。下界来自证明，上界来自通过全域验证的电路。'+(d.n===16?'最新方案比上一版少 22 门，最长路径从 34 层增至 37 层。':'')
+ let comparison=''
+ if(d.comparison){const [previous,current]=d.comparison,gateDelta=previous[1]-current[1],depthDelta=current[2]-previous[2];comparison=' 最近两版为 '+previous[1]+' 门、深度 '+previous[2]+' 和 '+current[1]+' 门、深度 '+current[2]+'；门数变化 '+(gateDelta>=0?'减少 '+num(gateDelta):'增加 '+num(-gateDelta))+'，深度变化 '+(depthDelta>=0?'增加 '+num(depthDelta):'减少 '+num(-depthDelta))+'。'}
+ el('summary').textContent='最少门数的已证范围是 '+num(d.lower)+'–'+num(d.upper)+' 门。下界来自证明，上界来自通过全域验证的电路。'+comparison
  el('open').textContent=d.lower===d.upper?'上下界相等，本门库与该输入域内的最优门数已确定。':'剩余问题是能否继续减少门数或提高下界。现有证据无法确定全局最优值。'
  const root='results/dyck'+d.n+'/'
  el('network').href=root+d.best+'.svg';el('proof').href=root+'certificate.json'

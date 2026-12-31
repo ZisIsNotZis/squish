@@ -1,0 +1,1528 @@
+{
+  "changes": [
+    [
+      "odd",
+      7
+    ],
+    [
+      "odd",
+      8
+    ],
+    [
+      "even",
+      6
+    ],
+    [
+      "even",
+      7
+    ],
+    [
+      "even",
+      8
+    ]
+  ],
+  "results": {
+    "8": {
+      "onehot": {
+        "ideal": {
+          "ands": 45,
+          "depth": 14,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 45,
+          "depth": 14,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 25,
+          "depth": 10,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "threshold": {
+        "ideal": {
+          "ands": 30,
+          "depth": 12,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 30,
+          "depth": 12,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 19,
+          "depth": 9,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "seed": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "0": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "1": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "2": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "3": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "4": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "5": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "6": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "7": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "8": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "9": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "10": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "11": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "12": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "13": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "14": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "15": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "16": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "17": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "18": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "19": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "20": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "21": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "22": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "23": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "24": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "25": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "26": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "27": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "28": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "29": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "30": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "31": {
+        "ideal": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 43,
+          "depth": 16,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 20,
+          "depth": 7,
+          "assignments": 128,
+          "mismatches": 0,
+          "first": null
+        }
+      }
+    },
+    "16": {
+      "onehot": {
+        "ideal": {
+          "ands": 217,
+          "depth": 34,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1613,
+          "depth": 36,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1236,
+          "depth": 28,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "threshold": {
+        "ideal": {
+          "ands": 112,
+          "depth": 28,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1509,
+          "depth": 30,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1193,
+          "depth": 28,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "seed": {
+        "ideal": {
+          "ands": 187,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1584,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "0": {
+        "ideal": {
+          "ands": 187,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1584,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "1": {
+        "ideal": {
+          "ands": 187,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1584,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "2": {
+        "ideal": {
+          "ands": 187,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1584,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "3": {
+        "ideal": {
+          "ands": 187,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1584,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "4": {
+        "ideal": {
+          "ands": 184,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1581,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "5": {
+        "ideal": {
+          "ands": 184,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1581,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "6": {
+        "ideal": {
+          "ands": 184,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1581,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "7": {
+        "ideal": {
+          "ands": 184,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1581,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "8": {
+        "ideal": {
+          "ands": 189,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1586,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      },
+      "9": {
+        "ideal": {
+          "ands": 188,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1585,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      },
+      "10": {
+        "ideal": {
+          "ands": 189,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1586,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      },
+      "11": {
+        "ideal": {
+          "ands": 188,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1585,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      },
+      "12": {
+        "ideal": {
+          "ands": 185,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1582,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      },
+      "13": {
+        "ideal": {
+          "ands": 185,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1582,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      },
+      "14": {
+        "ideal": {
+          "ands": 185,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1582,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      },
+      "15": {
+        "ideal": {
+          "ands": 185,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1582,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      },
+      "16": {
+        "ideal": {
+          "ands": 187,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1584,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "17": {
+        "ideal": {
+          "ands": 187,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1584,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "18": {
+        "ideal": {
+          "ands": 187,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1584,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "19": {
+        "ideal": {
+          "ands": 187,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1584,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "20": {
+        "ideal": {
+          "ands": 184,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1581,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "21": {
+        "ideal": {
+          "ands": 184,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1581,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "22": {
+        "ideal": {
+          "ands": 184,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1581,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "23": {
+        "ideal": {
+          "ands": 184,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "raw": {
+          "ands": 1581,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        },
+        "abc": {
+          "ands": 1183,
+          "depth": 27,
+          "assignments": 32768,
+          "mismatches": 0,
+          "first": null
+        }
+      },
+      "24": {
+        "ideal": {
+          "ands": 189,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1586,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      },
+      "25": {
+        "ideal": {
+          "ands": 188,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1585,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      },
+      "26": {
+        "ideal": {
+          "ands": 189,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1586,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      },
+      "27": {
+        "ideal": {
+          "ands": 188,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1585,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      },
+      "28": {
+        "ideal": {
+          "ands": 185,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1582,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      },
+      "29": {
+        "ideal": {
+          "ands": 185,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1582,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      },
+      "30": {
+        "ideal": {
+          "ands": 185,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1582,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      },
+      "31": {
+        "ideal": {
+          "ands": 185,
+          "depth": 40,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        },
+        "raw": {
+          "ands": 1582,
+          "depth": 42,
+          "assignments": 32768,
+          "mismatches": 2,
+          "first": 16256
+        }
+      }
+    }
+  }
+}

@@ -26,7 +26,13 @@ def package(n):
     else:
         stages.append("round0_compress")
     stages.append(cert["best"])
-    return dict(n=n,lower=cert["lower"],upper=len(graph.nodes),best=cert["best"],
+    comparison = None
+    if cert["best"] == "unordered" and "observable" in cert["stages"]:
+        comparison = [
+            ["observable", cert["stages"]["observable"]["ands"], cert["stages"]["observable"]["depth"]],
+            [cert["best"], cert["stages"][cert["best"]]["ands"], cert["stages"][cert["best"]]["depth"]],
+        ]
+    return dict(n=n,lower=cert["lower"],upper=len(graph.nodes),best=cert["best"],comparison=comparison,
                 taskErrors=cert["task_errors"],nodes=graph.nodes,outs=outs,
                 rows=Path(f"models/dyck/oracle{n}.txt").read_text().splitlines(),
                 raw=hist(root/"raw.aag"),optimized=hist(best),
