@@ -15,7 +15,7 @@ def solve(t,n,need):
         return
     opts=[]
     for j in reversed(range(n)):
-        sub,forced,two,_=split(n,t,j)
+        sub,forced,two,_=split(n,t,j,cofactor=mode)
         if two and need>n-1:
             a=solve(sub[0],n-1,need-2)
             if a is not None:
@@ -30,12 +30,16 @@ def solve(t,n,need):
         if child:return dict(single=[j,b],child=child)
 
 if __name__=='__main__':
+    variant=sys.argv[1] if len(sys.argv)>1 else 'mixed'
+    mode={'mixed':False,'cofactor':True,'polar':'polar'}[variant]
+    goal=int(sys.argv[2]) if len(sys.argv)>2 else 42
+    assert goal in (42,43)
     with tempfile.TemporaryDirectory() as d:
         exe=Path(d)/'closure'
         subprocess.run(['g++','-std=c++17','-O3',ROOT/'closure.cpp','-o',exe],check=True)
         with subprocess.Popen([exe],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) as proc:
             try:
-                result=solve(load(15),15,21)
+                result=solve(load(15),15,goal-21)
                 print('found within search rules:',bool(result),solve.cache_info())
-                if result:(ROOT/'mixed.json').write_text(json.dumps(result,indent=1)+'\n')
+                if result:(ROOT/(variant+('' if goal==42 else str(goal))+'.json')).write_text(json.dumps(result,indent=1)+'\n')
             finally:proc.stdin.close()

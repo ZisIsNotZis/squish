@@ -16,7 +16,7 @@ def normalize(n,rows):
     return tuple(sorted({min(x,x^mask) for x in rows if x not in free}))
 
 
-def split(n,rows,j):
+def split(n,rows,j,*,cofactor=False):
     mask,cols,_=basis(n)
     # Move j to the most significant axis, then take contiguous halves.
     k=(1<<(n-1))-(1<<j)
@@ -38,13 +38,33 @@ def split(n,rows,j):
         changed |= u^v
         if u in (0,half) or v in (0,half):
             direct |= u^v
-        directions.append((u & ~v, v & ~u))
+        directions.append((u,v) if cofactor else (u & ~v, v & ~u))
     mandatory=int(bool(changed & ~direct))
     # Keep only pairs on which every changing output changes both ways
     # across the retained set. Unchanged columns impose no constraint.
+    if cofactor=='polar':
+        # If only one hidden child h exists, h is forced to zero
+        # on one entire branch. On live pairs h must toggle.
+        def survives(side):
+            live=changed & ~direct
+            while live:
+                before=live
+                for pair in directions:
+                    u=pair[side]
+                    if not (u & live and ~u & live):
+                        live &= ~(pair[0]^pair[1])
+                if live==before:return True
+            return False
+        return [normalize(n-1,b) for b in branches],mandatory,int(all(map(survives,(0,1)))),count
     live=changed
     while live:
         before=live
+        if cofactor:
+            for u,v in directions:
+                if not (u & live and ~u & live and v & live and ~v & live):
+                    live &= ~(u ^ v)
+            if live==before:break
+            continue
         for down,up in directions:
             if not (down & live and up & live):
                 live &= ~(down | up)

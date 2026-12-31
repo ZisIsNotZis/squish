@@ -32,8 +32,8 @@ def certify(n):
         from prefix_opt.bound import check as lifted
         stronger=max(check(),lifted())
     elif n==16:
-        from lower16.replay import verified
-        m,h,new=verified()
+        from lower16.replay import verified, ROOT
+        m,h,new=verified(ROOT/'cofactor.json',strong=True)
         assert m==targets and new==m+h
         stronger=max(stronger,new)
         hidden=stronger-targets

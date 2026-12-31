@@ -11,7 +11,7 @@ root=Path("results/dyck16")
 cert=json.loads((root/"certificate.json").read_text())
 stages=cert["stages"]
 winner=cert["best"]
-lower=json.loads((root/"adaptive.json").read_text())["lower"]
+lower=cert["lower"]
 for stage in stages.values():
     if stage["mismatches"]:
         raise ValueError(stage)
