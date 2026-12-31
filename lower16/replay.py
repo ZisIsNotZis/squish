@@ -22,11 +22,16 @@ def verify_proof(path,solver=None):
         return solver.stdout.readline().strip()=='0'
 
     def visit(rows,node):
+        if 'single' in node:
+            j,b=node['single']
+            assert b in (0,1)
+            inspect(rows,j)
+            return 1+visit(restrict(rows,j)[b],node['child'])
         if 'children' in node:
             j=node['variable']
             assert len(node['children'])==2 and inspect(rows,j)
             return 2+min(visit(b,c) for b,c in zip(restrict(rows,j),node['children']))
-        for j,b in node['path']:
+        for j,b in node.get('path',[]):
             assert b in (0,1)
             inspect(rows,j)
             rows=restrict(rows,j)[b]
@@ -39,17 +44,18 @@ def verify_proof(path,solver=None):
     h=visit(rows,json.loads(path.read_text()))
     return m,h,m+h
 
-def verified():
+def verified(path=ROOT/'adaptive.json'):
     with tempfile.TemporaryDirectory() as d:
         exe=Path(d)/'closure'
         subprocess.run(['g++','-std=c++17','-O3',ROOT/'closure.cpp','-o',exe],check=True)
         with subprocess.Popen([exe],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) as solver:
             try:
-                result=verify_proof(ROOT/'adaptive.json',solver)
+                result=verify_proof(path,solver)
             finally:
                 solver.stdin.close()
             if solver.wait()!=0:raise RuntimeError('closure checker failed')
         return result
 
 if __name__=='__main__':
-    print(verify_proof(ROOT/'adaptive.json') if '--python' in sys.argv else verified())
+    path=ROOT/('mixed.json' if '--mixed' in sys.argv else 'adaptive.json')
+    print(verify_proof(path) if '--python' in sys.argv else verified(path))

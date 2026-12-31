@@ -16,7 +16,7 @@ inline uint16_t canon(uint16_t x) {
 }
 
 struct Solver {
-    std::vector<uint16_t> goals;
+    std::vector<uint16_t> goals, witness;
     std::unordered_set<uint16_t> goalset;
     std::unordered_set<std::string> failed;
 
@@ -72,7 +72,7 @@ struct Solver {
             if (std::binary_search(known.begin(), known.end(), x) || goalset.count(x)) continue;
             auto next = known;
             next.insert(std::lower_bound(next.begin(), next.end(), x), x);
-            if (dfs(std::move(next), k - 1)) return true;
+            if (dfs(std::move(next), k - 1)) { witness.push_back(x); return true; }
         }
         failed.insert(state);
         return false;
@@ -91,7 +91,7 @@ struct Solver {
 };
 } // namespace
 
-int main() {
+int main(int argc, char** argv) {
     std::ios::sync_with_stdio(false);
     std::cin.tie(nullptr);
     int budget, m;
@@ -107,6 +107,9 @@ int main() {
         }
         std::sort(s.goals.begin(), s.goals.end());
         s.goals.erase(std::unique(s.goals.begin(), s.goals.end()), s.goals.end());
-        std::cout << (s.solve(budget) ? '1' : '0') << '\n' << std::flush;
+        std::cout << (s.solve(budget) ? '1' : '0');
+        if (argc == 2 && std::string(argv[1]) == "--witness")
+            for (auto i=s.witness.rbegin(); i!=s.witness.rend(); ++i) std::cout << ' ' << *i;
+        std::cout << '\n' << std::flush;
     }
 }

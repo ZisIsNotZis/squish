@@ -1,0 +1,41 @@
+"""Find restrictions with a single choice before a later two-way proof."""
+import json,sys,subprocess,tempfile,random
+from pathlib import Path
+from functools import lru_cache
+ROOT=Path(__file__).resolve().parent
+sys.path.insert(0,str(ROOT.parent))
+from hidden import load,split
+
+@lru_cache(250000)
+def solve(t,n,need):
+    if n==4:
+        if need>4:return
+        print(need-1,len(t),*t,file=proc.stdin,flush=True)
+        if proc.stdout.readline().strip()=='0':return dict(cost=need)
+        return
+    opts=[]
+    for j in reversed(range(n)):
+        sub,forced,two,_=split(n,t,j)
+        if two and need>n-1:
+            a=solve(sub[0],n-1,need-2)
+            if a is not None:
+                b=solve(sub[1],n-1,need-2)
+                if b:return dict(variable=j,children=[a,b])
+        if forced and need<=2*(n-5)+5:
+            for b,x in enumerate(sub):
+                if x:opts.append((j,b,x))
+    random.Random(318).shuffle(opts)
+    for j,b,x in opts:
+        child=solve(x,n-1,need-1)
+        if child:return dict(single=[j,b],child=child)
+
+if __name__=='__main__':
+    with tempfile.TemporaryDirectory() as d:
+        exe=Path(d)/'closure'
+        subprocess.run(['g++','-std=c++17','-O3',ROOT/'closure.cpp','-o',exe],check=True)
+        with subprocess.Popen([exe],stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) as proc:
+            try:
+                result=solve(load(15),15,21)
+                print('found within search rules:',bool(result),solve.cache_info())
+                if result:(ROOT/'mixed.json').write_text(json.dumps(result,indent=1)+'\n')
+            finally:proc.stdin.close()
