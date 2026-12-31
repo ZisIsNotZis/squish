@@ -32,7 +32,7 @@ def certify(n):
         from prefix_opt.bound import check as lifted
         stronger=max(check(),lifted())
     elif n==16:
-        from lower16.check import verified
+        from lower16.replay import verified
         m,h,new=verified()
         assert m==targets and new==m+h
         stronger=max(stronger,new)
