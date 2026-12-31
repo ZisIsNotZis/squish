@@ -2,6 +2,8 @@
 
 把一个括号翻转，16,339 个位置以后的预测也会变。[这对输入](results/long/distant.json)只有第 34 个括号不同，第 16,373 个标签从 P 变为 F。找到它的办法是让前段出现少见的注意力匹配，中间插入 16,303 个左括号，再改变尾部查询。这个例子证明长程依赖存在，不能推断随机输入上经常出现。
 
+下图与下表保留逐行读出的完整对照。16K [分组读出新版](LONG_GROUP.md)已降至 138,793,921 门。
+
 ![长度与门数](results/long/scale.svg)
 
 [32 token 电路](results/long/32.aig.xz) · [64 token 电路](results/long/64.aig.xz) · [16K 电路](results/long/16384.aig.xz) · [原模型最优性证明](PREFIX.md)

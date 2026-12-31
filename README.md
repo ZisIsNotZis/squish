@@ -14,7 +14,9 @@ Squish 把冻结的离散 Transformer 展开成组合电路，测量在完整输
 
 ![逐级放大与优化对照](results/long/scale.svg)
 
-下载二进制 AIGER，解压后可直接读取。[32 token](results/long/32.aig.xz) · [64 token](results/long/64.aig.xz) · [16K](results/long/16384.aig.xz)。运行 `uv run --no-project long_release.py` 可检查三个压缩包、证明记录和远距离反例。
+[新版 16K 电路](results/long/group.aig.xz)用 [分组读出](LONG_GROUP.md) 从上图的 156,913,958 门降至 138,793,921 门。
+
+原版可下载二进制 AIGER，解压后可直接读取。[32 token](results/long/32.aig.xz) · [64 token](results/long/64.aig.xz) · [16K](results/long/16384.aig.xz)。运行 `uv run --no-project long_release.py` 可检查三个压缩包、证明记录和远距离反例。
 
 ## 哪些实验改变了判断？
 

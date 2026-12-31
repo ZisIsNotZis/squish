@@ -1,0 +1,7 @@
+raw=153771113 global=153596656 live=153295499 hits=174455 inserts=153596656 collisions=145208048 identities=1 constants=1 depth=49295 outputs=32766
+{"inputs":16383,"outputs":32766,"raw_gates":153771113,"global_gates_before_sweep":153596656,"live_gates":153295499,"max_rss_kib":1460460,"exact_source_topology":true,"all_outputs_equal":true}
+153295499 138906740 49295
+138906740 138793921 49295
+858f21e09b0b1e18100fe4de191f8bd909f68254970802cd48f7184e584b43c7  _private/spatial/group/16384.net
+69f2dbada70418c4692ba6a80aa480cb1860452d4cd99dafbfd08c68ce7d0b7d  _private/spatial/prefix/64.aig
+3dc48587f9c0f96aa4ffe680f3156fc7d2d730f5019bb20d970638f59b336e73  _private/spatial/group/16384.aig
