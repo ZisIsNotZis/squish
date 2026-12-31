@@ -4,4 +4,4 @@
 
 ![16 token 门数对照](results/dyck16/comparison.png)
 
-下载后直接打开 [index.html](index.html)。[交接与验证](HANDOFF.md) · [研究结果与边界](AGENTS.md) · [为什么最少通道未必最省门](INTERNAL.md)
+下载后直接打开 [index.html](index.html)。[交接与验证](HANDOFF.md) · [研究结果与边界](RESULTS.md) · [为什么最少通道未必最省门](INTERNAL.md)

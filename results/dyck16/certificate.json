@@ -1288,13 +1288,21 @@
       "mismatches": 0,
       "first": null,
       "sha256": "60daf2cf1be27832389875d9f11e8a95eef86896157db12c33e8fa361a48f60f"
+    },
+    "unordered": {
+      "ands": 937,
+      "depth": 37,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "7602bd588b25359a3216ed522f9a3dfd94bb8b304d6bf8ad7792c6886d86cb60"
     }
   },
   "lower": 39,
   "elimination_bound": 39,
   "nontrivial_outputs": 21,
   "hidden_bound": 18,
-  "best": "observable",
+  "best": "unordered",
   "task_errors": 1865,
   "first_errors": [
     [

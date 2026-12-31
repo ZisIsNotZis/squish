@@ -13,7 +13,16 @@
     "checked_trials": {
       "multi": 1,
       "residual": 4,
-      "resub": 158
+      "resub": 175
+    },
+    "equal_symbolic_outputs": 30
+  },
+  "unordered": {
+    "inputs": 32768,
+    "checked_trials": {
+      "multi": 1,
+      "residual": 4,
+      "resub": 175
     },
     "equal_symbolic_outputs": 30
   }

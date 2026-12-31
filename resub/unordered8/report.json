@@ -1,0 +1,86 @@
+[
+  {
+    "source": "results/dyck8/prefix.aag",
+    "check": {
+      "ands": 18,
+      "depth": 11,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null
+    },
+    "early": true,
+    "limit": 24,
+    "stats": {
+      "roots": 18,
+      "one": 7,
+      "two": 3,
+      "remainders": 17
+    },
+    "hits": [],
+    "seconds": 0.000543961999937892,
+    "peak_KiB": 32476
+  },
+  {
+    "source": "results/dyck8/prefix.aag",
+    "check": {
+      "ands": 18,
+      "depth": 11,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null
+    },
+    "early": true,
+    "limit": null,
+    "stats": {
+      "roots": 18,
+      "one": 7,
+      "two": 3,
+      "remainders": 17
+    },
+    "hits": [],
+    "seconds": 0.00035224100065534003,
+    "peak_KiB": 32476
+  },
+  {
+    "source": "results/dyck8/prefix.aag",
+    "check": {
+      "ands": 18,
+      "depth": 11,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null
+    },
+    "early": false,
+    "limit": 24,
+    "stats": {
+      "roots": 18,
+      "one": 7,
+      "two": 3,
+      "remainders": 17
+    },
+    "hits": [],
+    "seconds": 0.0003356419983902015,
+    "peak_KiB": 32476
+  },
+  {
+    "source": "results/dyck8/prefix.aag",
+    "check": {
+      "ands": 18,
+      "depth": 11,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null
+    },
+    "early": false,
+    "limit": null,
+    "stats": {
+      "roots": 18,
+      "one": 7,
+      "two": 3,
+      "remainders": 17
+    },
+    "hits": [],
+    "seconds": 0.00032558599923504516,
+    "peak_KiB": 32476
+  }
+]

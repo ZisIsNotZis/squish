@@ -11,7 +11,7 @@ from aig import read,verify
 from resub.run import oracle
 
 report={}
-for n,key in [(7,"prefix"),(15,"observable")]:
+for n,key in [(7,"prefix"),(15,"observable"),(15,"unordered")]:
     tt=oracle(n)
     stats=Counter()
     for work in ("multi","residual","exact8","resub"):

@@ -22,7 +22,7 @@ def package(n):
         return bins
     stages = ["raw","fold","structured","raw_local","raw_sat","local","sat","reverse","reverse_sat"]
     if n==16:
-        stages.extend(["delta_backward_sat","llm_sat","control_PV10_sat","round15_compress"])
+        stages.extend(["delta_backward_sat","llm_sat","control_PV10_sat","round15_compress","observable"])
     else:
         stages.append("round0_compress")
     stages.append(cert["best"])

@@ -1,0 +1,1331 @@
+[
+  {
+    "source": "results/dyck16/observable.aag",
+    "check": {
+      "ands": 959,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "early": true,
+    "limit": 24,
+    "stats": {
+      "roots": 959,
+      "one": 432,
+      "two": 292,
+      "remainders": 8575,
+      "truncated": 275
+    },
+    "hits": [],
+    "seconds": 4.72751038700153,
+    "peak_KiB": null
+  },
+  {
+    "source": "results/dyck16/observable.aag",
+    "check": {
+      "ands": 959,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "early": true,
+    "limit": null,
+    "stats": {
+      "roots": 959,
+      "one": 432,
+      "two": 292,
+      "remainders": 40985
+    },
+    "hits": [
+      {
+        "root": 965,
+        "expr": [
+          1499,
+          1567,
+          304,
+          1,
+          1
+        ],
+        "care": 3322,
+        "saved": 2
+      },
+      {
+        "root": 953,
+        "expr": [
+          305,
+          1776,
+          1562,
+          1,
+          0
+        ],
+        "care": 3366,
+        "saved": 1
+      },
+      {
+        "root": 918,
+        "expr": [
+          310,
+          1631,
+          5,
+          1,
+          0
+        ],
+        "care": 4080,
+        "saved": 1
+      },
+      {
+        "root": 734,
+        "expr": [
+          818,
+          737,
+          384,
+          1,
+          1
+        ],
+        "care": 250,
+        "saved": 1
+      },
+      {
+        "root": 597,
+        "expr": [
+          1180,
+          1191,
+          1141,
+          1,
+          0
+        ],
+        "care": 1059,
+        "saved": 1
+      }
+    ],
+    "seconds": 23.255307847999575,
+    "peak_KiB": null
+  },
+  {
+    "source": "results/dyck16/observable.aag",
+    "check": {
+      "ands": 959,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "early": false,
+    "limit": 24,
+    "stats": {
+      "roots": 959,
+      "one": 432,
+      "two": 290,
+      "remainders": 9418,
+      "truncated": 329
+    },
+    "hits": [
+      {
+        "root": 252,
+        "expr": [
+          1702
+        ],
+        "care": 233,
+        "saved": 1
+      },
+      {
+        "root": 251,
+        "expr": [
+          974
+        ],
+        "care": 303,
+        "saved": 1
+      },
+      {
+        "root": 125,
+        "expr": [
+          1766,
+          215,
+          1
+        ],
+        "care": 31424,
+        "saved": 3
+      },
+      {
+        "root": 124,
+        "expr": [
+          1766,
+          212,
+          1
+        ],
+        "care": 29632,
+        "saved": 2
+      },
+      {
+        "root": 123,
+        "expr": [
+          1766,
+          212,
+          1
+        ],
+        "care": 27840,
+        "saved": 1
+      }
+    ],
+    "seconds": 7.091490619999604,
+    "peak_KiB": null
+  },
+  {
+    "source": "results/dyck16/observable.aag",
+    "check": {
+      "ands": 959,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "early": false,
+    "limit": null,
+    "stats": {
+      "roots": 959,
+      "one": 432,
+      "two": 290,
+      "remainders": 65049
+    },
+    "hits": [
+      {
+        "root": 965,
+        "expr": [
+          1499,
+          1567,
+          304,
+          1,
+          1
+        ],
+        "care": 3322,
+        "saved": 2
+      },
+      {
+        "root": 953,
+        "expr": [
+          305,
+          1776,
+          1562,
+          1,
+          0
+        ],
+        "care": 3366,
+        "saved": 1
+      },
+      {
+        "root": 918,
+        "expr": [
+          310,
+          1631,
+          5,
+          1,
+          0
+        ],
+        "care": 4080,
+        "saved": 1
+      },
+      {
+        "root": 906,
+        "expr": [
+          1878,
+          1349,
+          631,
+          1,
+          0
+        ],
+        "care": 8052,
+        "saved": 1
+      },
+      {
+        "root": 734,
+        "expr": [
+          818,
+          737,
+          384,
+          1,
+          1
+        ],
+        "care": 250,
+        "saved": 1
+      },
+      {
+        "root": 645,
+        "expr": [
+          1594,
+          369,
+          46,
+          1,
+          0
+        ],
+        "care": 3918,
+        "saved": 3
+      },
+      {
+        "root": 644,
+        "expr": [
+          1593,
+          369,
+          46,
+          1,
+          1
+        ],
+        "care": 1000,
+        "saved": 2
+      },
+      {
+        "root": 597,
+        "expr": [
+          1180,
+          1191,
+          1141,
+          1,
+          0
+        ],
+        "care": 1059,
+        "saved": 1
+      },
+      {
+        "root": 537,
+        "expr": [
+          1518,
+          1817,
+          102,
+          1,
+          0
+        ],
+        "care": 7520,
+        "saved": 1
+      },
+      {
+        "root": 518,
+        "expr": [
+          302,
+          1509,
+          333,
+          0,
+          0
+        ],
+        "care": 11528,
+        "saved": 1
+      },
+      {
+        "root": 252,
+        "expr": [
+          1702
+        ],
+        "care": 233,
+        "saved": 1
+      },
+      {
+        "root": 251,
+        "expr": [
+          974
+        ],
+        "care": 303,
+        "saved": 1
+      },
+      {
+        "root": 125,
+        "expr": [
+          1766,
+          215,
+          1
+        ],
+        "care": 31424,
+        "saved": 3
+      },
+      {
+        "root": 124,
+        "expr": [
+          1766,
+          212,
+          1
+        ],
+        "care": 29632,
+        "saved": 2
+      },
+      {
+        "root": 123,
+        "expr": [
+          1766,
+          212,
+          1
+        ],
+        "care": 27840,
+        "saved": 1
+      }
+    ],
+    "seconds": 52.67547104999903,
+    "peak_KiB": null,
+    "trials": [
+      {
+        "root": 645,
+        "accepted": true,
+        "ands": 956,
+        "depth": 34,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "resub/unordered16/step1.aag",
+    "check": {
+      "ands": 956,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "early": false,
+    "limit": null,
+    "stats": {
+      "roots": 956,
+      "one": 431,
+      "two": 289,
+      "remainders": 64300
+    },
+    "hits": [
+      {
+        "root": 828,
+        "expr": [
+          920,
+          931,
+          606,
+          1,
+          1
+        ],
+        "care": 250,
+        "saved": 1
+      },
+      {
+        "root": 803,
+        "expr": [
+          1600,
+          1917,
+          1511,
+          1,
+          0
+        ],
+        "care": 1059,
+        "saved": 1
+      },
+      {
+        "root": 662,
+        "expr": [
+          251,
+          1381,
+          10,
+          1,
+          0
+        ],
+        "care": 327,
+        "saved": 1
+      },
+      {
+        "root": 661,
+        "expr": [
+          1381,
+          10,
+          1
+        ],
+        "care": 312,
+        "saved": 1
+      },
+      {
+        "root": 644,
+        "expr": [
+          1233,
+          1256,
+          778,
+          1,
+          0
+        ],
+        "care": 3366,
+        "saved": 1
+      },
+      {
+        "root": 633,
+        "expr": [
+          1263,
+          1473,
+          1232,
+          1,
+          1
+        ],
+        "care": 3322,
+        "saved": 2
+      },
+      {
+        "root": 378,
+        "expr": [
+          1308,
+          741,
+          285,
+          1,
+          0
+        ],
+        "care": 8052,
+        "saved": 1
+      },
+      {
+        "root": 364,
+        "expr": [
+          1382
+        ],
+        "care": 233,
+        "saved": 1
+      },
+      {
+        "root": 352,
+        "expr": [
+          788,
+          1489,
+          5,
+          1,
+          0
+        ],
+        "care": 4080,
+        "saved": 1
+      },
+      {
+        "root": 222,
+        "expr": [
+          1592,
+          747,
+          688,
+          1,
+          0
+        ],
+        "care": 7520,
+        "saved": 1
+      },
+      {
+        "root": 199,
+        "expr": [
+          1065,
+          1635,
+          1230,
+          0,
+          0
+        ],
+        "care": 11528,
+        "saved": 1
+      },
+      {
+        "root": 188,
+        "expr": [
+          580
+        ],
+        "care": 303,
+        "saved": 1
+      },
+      {
+        "root": 111,
+        "expr": [
+          225,
+          144,
+          1
+        ],
+        "care": 31424,
+        "saved": 3
+      },
+      {
+        "root": 106,
+        "expr": [
+          218,
+          144,
+          1
+        ],
+        "care": 29632,
+        "saved": 2
+      },
+      {
+        "root": 88,
+        "expr": [
+          218,
+          144,
+          1
+        ],
+        "care": 27840,
+        "saved": 1
+      }
+    ],
+    "seconds": 55.56616927399955,
+    "peak_KiB": null,
+    "trials": [
+      {
+        "root": 111,
+        "accepted": true,
+        "ands": 953,
+        "depth": 34,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "resub/unordered16/step2.aag",
+    "check": {
+      "ands": 953,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "early": false,
+    "limit": null,
+    "stats": {
+      "roots": 953,
+      "one": 428,
+      "two": 290,
+      "remainders": 64108
+    },
+    "hits": [
+      {
+        "root": 843,
+        "expr": [
+          1178,
+          919,
+          592,
+          1,
+          1
+        ],
+        "care": 250,
+        "saved": 1
+      },
+      {
+        "root": 721,
+        "expr": [
+          1428,
+          1439,
+          1387,
+          1,
+          0
+        ],
+        "care": 1059,
+        "saved": 1
+      },
+      {
+        "root": 667,
+        "expr": [
+          1327,
+          1775,
+          886,
+          1,
+          1
+        ],
+        "care": 3322,
+        "saved": 2
+      },
+      {
+        "root": 653,
+        "expr": [
+          887,
+          1300,
+          712,
+          1,
+          0
+        ],
+        "care": 3366,
+        "saved": 1
+      },
+      {
+        "root": 628,
+        "expr": [
+          429,
+          1895,
+          10,
+          1,
+          0
+        ],
+        "care": 327,
+        "saved": 1
+      },
+      {
+        "root": 627,
+        "expr": [
+          1895,
+          10,
+          1
+        ],
+        "care": 312,
+        "saved": 1
+      },
+      {
+        "root": 402,
+        "expr": [
+          702,
+          1831,
+          5,
+          1,
+          0
+        ],
+        "care": 4080,
+        "saved": 1
+      },
+      {
+        "root": 386,
+        "expr": [
+          1896
+        ],
+        "care": 233,
+        "saved": 1
+      },
+      {
+        "root": 380,
+        "expr": [
+          1274,
+          753,
+          387,
+          1,
+          0
+        ],
+        "care": 8052,
+        "saved": 1
+      },
+      {
+        "root": 174,
+        "expr": [
+          1734,
+          824,
+          771,
+          1,
+          0
+        ],
+        "care": 7520,
+        "saved": 1
+      },
+      {
+        "root": 142,
+        "expr": [
+          636
+        ],
+        "care": 303,
+        "saved": 1
+      },
+      {
+        "root": 141,
+        "expr": [
+          884,
+          1725,
+          903,
+          0,
+          0
+        ],
+        "care": 11528,
+        "saved": 1
+      }
+    ],
+    "seconds": 66.13642333399912,
+    "peak_KiB": null,
+    "trials": [
+      {
+        "root": 667,
+        "accepted": true,
+        "ands": 951,
+        "depth": 34,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "resub/unordered16/step3.aag",
+    "check": {
+      "ands": 951,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "early": false,
+    "limit": null,
+    "stats": {
+      "roots": 951,
+      "one": 427,
+      "two": 289,
+      "remainders": 63718
+    },
+    "hits": [
+      {
+        "root": 823,
+        "expr": [
+          914,
+          925,
+          600,
+          1,
+          1
+        ],
+        "care": 250,
+        "saved": 1
+      },
+      {
+        "root": 798,
+        "expr": [
+          1590,
+          1907,
+          1507,
+          1,
+          0
+        ],
+        "care": 1059,
+        "saved": 1
+      },
+      {
+        "root": 660,
+        "expr": [
+          229,
+          1377,
+          10,
+          1,
+          0
+        ],
+        "care": 327,
+        "saved": 1
+      },
+      {
+        "root": 659,
+        "expr": [
+          1377,
+          10,
+          1
+        ],
+        "care": 312,
+        "saved": 1
+      },
+      {
+        "root": 642,
+        "expr": [
+          1227,
+          1254,
+          772,
+          1,
+          0
+        ],
+        "care": 3366,
+        "saved": 1
+      },
+      {
+        "root": 375,
+        "expr": [
+          1304,
+          735,
+          285,
+          1,
+          0
+        ],
+        "care": 8052,
+        "saved": 1
+      },
+      {
+        "root": 361,
+        "expr": [
+          1378
+        ],
+        "care": 233,
+        "saved": 1
+      },
+      {
+        "root": 349,
+        "expr": [
+          782,
+          1485,
+          5,
+          1,
+          0
+        ],
+        "care": 4080,
+        "saved": 1
+      },
+      {
+        "root": 219,
+        "expr": [
+          1582,
+          741,
+          682,
+          1,
+          0
+        ],
+        "care": 7520,
+        "saved": 1
+      },
+      {
+        "root": 196,
+        "expr": [
+          1059,
+          1625,
+          1224,
+          0,
+          0
+        ],
+        "care": 11528,
+        "saved": 1
+      },
+      {
+        "root": 185,
+        "expr": [
+          574
+        ],
+        "care": 303,
+        "saved": 1
+      }
+    ],
+    "seconds": 59.602263855000274,
+    "peak_KiB": null,
+    "trials": [
+      {
+        "root": 823,
+        "accepted": true,
+        "ands": 950,
+        "depth": 34,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "resub/unordered16/step4.aag",
+    "check": {
+      "ands": 950,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "early": false,
+    "limit": null,
+    "stats": {
+      "roots": 950,
+      "one": 428,
+      "two": 290,
+      "remainders": 63609
+    },
+    "hits": [
+      {
+        "root": 722,
+        "expr": [
+          1430,
+          1441,
+          1389,
+          1,
+          0
+        ],
+        "care": 1059,
+        "saved": 1
+      },
+      {
+        "root": 653,
+        "expr": [
+          887,
+          1300,
+          712,
+          1,
+          0
+        ],
+        "care": 3366,
+        "saved": 1
+      },
+      {
+        "root": 628,
+        "expr": [
+          429,
+          1889,
+          10,
+          1,
+          0
+        ],
+        "care": 327,
+        "saved": 1
+      },
+      {
+        "root": 627,
+        "expr": [
+          1889,
+          10,
+          1
+        ],
+        "care": 312,
+        "saved": 1
+      },
+      {
+        "root": 402,
+        "expr": [
+          702,
+          1825,
+          5,
+          1,
+          0
+        ],
+        "care": 4080,
+        "saved": 1
+      },
+      {
+        "root": 386,
+        "expr": [
+          1890
+        ],
+        "care": 233,
+        "saved": 1
+      },
+      {
+        "root": 380,
+        "expr": [
+          1274,
+          753,
+          385,
+          1,
+          0
+        ],
+        "care": 8052,
+        "saved": 1
+      },
+      {
+        "root": 317,
+        "expr": [
+          18,
+          629,
+          569,
+          0,
+          0
+        ],
+        "care": 566,
+        "saved": 1
+      },
+      {
+        "root": 316,
+        "expr": [
+          569,
+          18,
+          0
+        ],
+        "care": 536,
+        "saved": 1
+      },
+      {
+        "root": 315,
+        "expr": [
+          568
+        ],
+        "care": 508,
+        "saved": 1
+      },
+      {
+        "root": 174,
+        "expr": [
+          1732,
+          824,
+          771,
+          1,
+          0
+        ],
+        "care": 7520,
+        "saved": 1
+      },
+      {
+        "root": 142,
+        "expr": [
+          636
+        ],
+        "care": 303,
+        "saved": 1
+      },
+      {
+        "root": 141,
+        "expr": [
+          884,
+          1723,
+          903,
+          0,
+          0
+        ],
+        "care": 11528,
+        "saved": 1
+      }
+    ],
+    "seconds": 53.87887174899879,
+    "peak_KiB": null,
+    "trials": [
+      {
+        "root": 722,
+        "accepted": true,
+        "ands": 949,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 653,
+        "accepted": true,
+        "ands": 948,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 628,
+        "accepted": true,
+        "ands": 947,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 627,
+        "accepted": false,
+        "ands": 947,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 402,
+        "accepted": true,
+        "ands": 946,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 386,
+        "accepted": true,
+        "ands": 945,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 380,
+        "accepted": true,
+        "ands": 944,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 317,
+        "accepted": true,
+        "ands": 943,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 316,
+        "accepted": false,
+        "ands": 943,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 315,
+        "accepted": false,
+        "ands": 943,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 174,
+        "accepted": true,
+        "ands": 942,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 142,
+        "accepted": true,
+        "ands": 941,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 141,
+        "accepted": true,
+        "ands": 940,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "resub/unordered16/step14.aag",
+    "check": {
+      "ands": 940,
+      "depth": 37,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "early": false,
+    "limit": null,
+    "stats": {
+      "roots": 940,
+      "one": 423,
+      "two": 276,
+      "remainders": 59604
+    },
+    "hits": [
+      {
+        "root": 914,
+        "expr": [
+          1603,
+          1597,
+          0
+        ],
+        "care": 2034,
+        "saved": 1
+      },
+      {
+        "root": 913,
+        "expr": [
+          1602
+        ],
+        "care": 2011,
+        "saved": 1
+      },
+      {
+        "root": 348,
+        "expr": [
+          204,
+          92,
+          0
+        ],
+        "care": 7541,
+        "saved": 1
+      },
+      {
+        "root": 305,
+        "expr": [
+          373,
+          605,
+          599,
+          0,
+          0
+        ],
+        "care": 1956,
+        "saved": 1
+      },
+      {
+        "root": 304,
+        "expr": [
+          605,
+          373,
+          0
+        ],
+        "care": 1930,
+        "saved": 1
+      },
+      {
+        "root": 303,
+        "expr": [
+          373
+        ],
+        "care": 1908,
+        "saved": 1
+      }
+    ],
+    "seconds": 52.97593247700024,
+    "peak_KiB": null,
+    "trials": [
+      {
+        "root": 914,
+        "accepted": true,
+        "ands": 939,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 913,
+        "accepted": false,
+        "ands": 939,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 348,
+        "accepted": true,
+        "ands": 938,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 305,
+        "accepted": true,
+        "ands": 937,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 304,
+        "accepted": false,
+        "ands": 937,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 303,
+        "accepted": false,
+        "ands": 937,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "resub/unordered16/step17.aag",
+    "check": {
+      "ands": 937,
+      "depth": 37,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "early": false,
+    "limit": null,
+    "stats": {
+      "roots": 937,
+      "one": 419,
+      "two": 275,
+      "remainders": 59181
+    },
+    "hits": [],
+    "seconds": 55.218829487999756,
+    "peak_KiB": null
+  }
+]
