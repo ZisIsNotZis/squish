@@ -59,14 +59,17 @@ def package(n):
         return bins
     stages = ["raw","fold","structured","raw_local","raw_sat","local","sat","reverse","reverse_sat"]
     if n==16:
-        stages.extend(["delta_backward_sat","llm_sat","control_PV10_sat","round15_compress","observable","unordered","paired","refined","shallow"])
+        stages.extend(["delta_backward_sat","llm_sat","control_PV10_sat","round15_compress","observable","unordered","paired","refined","shallow","regroup"])
     else:
         stages.append("round0_compress")
+    if n==16:
+        other="edges_short" if cert["best"]=="edges" else "edges"
+        stages.append(other)
     stages.append(cert["best"])
     comparison = None
     if n==16:
         comparison = [
-            ["shallow", cert["stages"]["shallow"]["ands"], cert["stages"]["shallow"]["depth"]],
+            [other, cert["stages"][other]["ands"], cert["stages"][other]["depth"]],
             [cert["best"], cert["stages"][cert["best"]]["ands"], cert["stages"][cert["best"]]["depth"]],
         ]
     barriers = Path(f"results/barriers/n{n}")

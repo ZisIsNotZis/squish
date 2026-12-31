@@ -2,7 +2,7 @@
 
 [937 门图](UNORDERED.md)已尝试过从现有信号中找导线、一门和两门替换。它仍有一个盲点。一个位置里换一下 AND 的结合顺序，成本不变，却可能刚好算出另一个位置需要的值。
 
-**最少门数的实测结果是 [933 门、深度 45](results/dyck16/regroup.aag)。如果愿意多用一门，[934 门、深度 37](results/dyck16/shallow.aag) 保留了上一版的深度。** 两份电路以及中间的 936、935 门图，都通过了 [32,768 条预测](results/dyck16/certificate.json)和[全部 30 位的符号等价复验](results/audit.json)。
+**这一阶段最少门数的实测结果是 [933 门、深度 45](results/dyck16/regroup.aag)。如果愿意多用一门，[934 门、深度 37](results/dyck16/shallow.aag) 保留了上一版的深度。** 两份电路以及中间的 936、935 门图，都通过了 [32,768 条预测](results/dyck16/certificate.json)和[全部 30 位的符号等价复验](results/audit.json)。
 
 ## 从一个窗口看机制
 

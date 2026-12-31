@@ -3,7 +3,7 @@
     "inputs": 128,
     "checked_trials": {
       "multi": 1,
-      "exact8": 3,
+      "exact8": 4,
       "resub": 1
     },
     "equal_symbolic_outputs": 14
@@ -15,7 +15,8 @@
       "residual": 4,
       "resub": 175,
       "results/windows": 184,
-      "results/regroup": 5
+      "results/regroup": 5,
+      "results/edges": 10
     },
     "equal_symbolic_outputs": 30
   },
@@ -26,7 +27,8 @@
       "residual": 4,
       "resub": 175,
       "results/windows": 184,
-      "results/regroup": 5
+      "results/regroup": 5,
+      "results/edges": 10
     },
     "equal_symbolic_outputs": 30
   },
@@ -37,7 +39,8 @@
       "residual": 4,
       "resub": 175,
       "results/windows": 184,
-      "results/regroup": 5
+      "results/regroup": 5,
+      "results/edges": 10
     },
     "equal_symbolic_outputs": 30
   },
@@ -48,7 +51,8 @@
       "residual": 4,
       "resub": 175,
       "results/windows": 184,
-      "results/regroup": 5
+      "results/regroup": 5,
+      "results/edges": 10
     },
     "equal_symbolic_outputs": 30
   },
@@ -59,7 +63,8 @@
       "residual": 4,
       "resub": 175,
       "results/windows": 184,
-      "results/regroup": 5
+      "results/regroup": 5,
+      "results/edges": 10
     },
     "equal_symbolic_outputs": 30
   },
@@ -70,7 +75,32 @@
       "residual": 4,
       "resub": 175,
       "results/windows": 184,
-      "results/regroup": 5
+      "results/regroup": 5,
+      "results/edges": 10
+    },
+    "equal_symbolic_outputs": 30
+  },
+  "edges": {
+    "inputs": 32768,
+    "checked_trials": {
+      "multi": 1,
+      "residual": 4,
+      "resub": 175,
+      "results/windows": 184,
+      "results/regroup": 5,
+      "results/edges": 10
+    },
+    "equal_symbolic_outputs": 30
+  },
+  "edges_short": {
+    "inputs": 32768,
+    "checked_trials": {
+      "multi": 1,
+      "residual": 4,
+      "resub": 175,
+      "results/windows": 184,
+      "results/regroup": 5,
+      "results/edges": 10
     },
     "equal_symbolic_outputs": 30
   }

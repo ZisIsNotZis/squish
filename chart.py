@@ -29,7 +29,7 @@ label(1370,62,"3 层 Transformer     ·     16 token",26,muted,False,"rm")
 draw.line((68,102,1372,102),fill="#91aaa2",width=2)
 label(68,178,f'{stages["raw"]["ands"]:,}  →  {stages[winner]["ands"]:,} 个 AND 门',64,ink,True)
 label(68,256,f'全部 {stages[winner]["assignments"]:,} 个输入逐位相等，保留原模型在 {cert["task_errors"]:,} 个输入上的预测错误。',31,muted)
-methods=[("raw","原始展开"),("structured","全局结构共享"),("raw_sat","直接 ABC 加 SAT"),("reverse_sat","逆序 BDD 再综合"),("control_PV10_sat","变换输出编码，保留残差"),(winner,"双输出改写与部分积复用")]
+methods=[("raw","原始展开"),("structured","全局结构共享"),("raw_sat","直接 ABC 加 SAT"),("reverse_sat","逆序 BDD 再综合"),("control_PV10_sat","变换输出编码，保留残差"),(winner,"双输出改写与逐引脚改接")]
 x0=475
 for k in range(2,7):
     x=x0+(k-2)*173

@@ -49,4 +49,4 @@ node verify_view.cjs
 uv run --python 3.13 chart.py
 ```
 
-[独立复验](results/audit.json)已扩充至 374 份留存试验电路，按输入长度统计，同一长度的多次符号对比不重复计数。第三轮的 959 门方案、[937 门方案](UNORDERED.md)和[933 门方案](WINDOWS.md)都与结构化模型的 30 个输出逐一相等。
+[独立复验](results/audit.json)已扩充至 385 份留存试验电路，按输入长度统计，同一长度的多次符号对比不重复计数。第三轮的 959 门方案、[937 门方案](UNORDERED.md)和[933 门方案](WINDOWS.md)都与结构化模型的 30 个输出逐一相等。

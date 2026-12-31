@@ -321,6 +321,22 @@
       "first": null,
       "sha256": "2d69e99327be13c8897bae204ae47290f273d25659fe9b2db726ea63c34cb311"
     },
+    "edges": {
+      "ands": 927,
+      "depth": 45,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "29ac1d0b1b0a2eb290df42bbb432ca8dad791c5967e861416c04ba8b29ec1d0a"
+    },
+    "edges_short": {
+      "ands": 928,
+      "depth": 37,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "ca32f65fb9a606dddfb3b6f74b470e293b91ee5bdfdb58ee19d6c754460205b4"
+    },
     "fold": {
       "ands": 445102,
       "depth": 171,
@@ -1334,7 +1350,7 @@
   "elimination_bound": 39,
   "nontrivial_outputs": 21,
   "hidden_bound": 23,
-  "best": "regroup",
+  "best": "edges",
   "task_errors": 1865,
   "first_errors": [
     [

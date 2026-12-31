@@ -1,0 +1,1101 @@
+[
+  {
+    "start": [
+      933,
+      45
+    ],
+    "roots": [
+      {
+        "root": 21,
+        "uses": 2,
+        "counts": {
+          "cycle": 1
+        },
+        "best": null
+      },
+      {
+        "root": 28,
+        "uses": 4,
+        "counts": {
+          "accepted": 276
+        },
+        "best": [
+          [
+            932,
+            45
+          ],
+          [
+            [
+              40,
+              57,
+              741
+            ],
+            [
+              129,
+              56,
+              234
+            ],
+            [
+              152,
+              56,
+              234
+            ],
+            [
+              522,
+              56,
+              672
+            ]
+          ]
+        ]
+      },
+      {
+        "root": 53,
+        "uses": 4,
+        "counts": {
+          "cycle": 2808
+        },
+        "best": null
+      },
+      {
+        "root": 85,
+        "uses": 2,
+        "counts": {
+          "accepted": 48
+        },
+        "best": [
+          [
+            931,
+            45
+          ],
+          [
+            [
+              86,
+              170,
+              402
+            ],
+            [
+              557,
+              170,
+              286
+            ]
+          ]
+        ]
+      },
+      {
+        "root": 94,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 293,
+        "uses": 2,
+        "counts": {
+          "mismatch": 6
+        },
+        "best": null
+      },
+      {
+        "root": 296,
+        "uses": 4,
+        "counts": {
+          "cycle": 4
+        },
+        "best": null
+      },
+      {
+        "root": 321,
+        "uses": 3,
+        "counts": {
+          "cycle": 4,
+          "mismatch": 8
+        },
+        "best": null
+      },
+      {
+        "root": 342,
+        "uses": 5,
+        "counts": {
+          "cycle": 24
+        },
+        "best": null
+      },
+      {
+        "root": 353,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1,
+          "cycle": 4
+        },
+        "best": null
+      },
+      {
+        "root": 430,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 520,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 533,
+        "uses": 4,
+        "counts": {
+          "cycle": 63,
+          "mismatch": 21
+        },
+        "best": null
+      },
+      {
+        "root": 551,
+        "uses": 2,
+        "counts": {
+          "mismatch": 9,
+          "cycle": 1
+        },
+        "best": null
+      },
+      {
+        "root": 626,
+        "uses": 3,
+        "counts": {
+          "accepted": 54
+        },
+        "best": [
+          [
+            932,
+            45
+          ],
+          [
+            [
+              627,
+              1252,
+              372
+            ],
+            [
+              659,
+              1252,
+              324
+            ],
+            [
+              912,
+              1252,
+              372
+            ]
+          ]
+        ]
+      }
+    ],
+    "pick": [
+      [
+        931,
+        45
+      ],
+      [
+        [
+          86,
+          170,
+          402
+        ],
+        [
+          557,
+          170,
+          286
+        ]
+      ]
+    ]
+  },
+  {
+    "start": [
+      931,
+      45
+    ],
+    "roots": [
+      {
+        "root": 21,
+        "uses": 2,
+        "counts": {
+          "cycle": 1
+        },
+        "best": null
+      },
+      {
+        "root": 39,
+        "uses": 4,
+        "counts": {
+          "accepted": 276
+        },
+        "best": [
+          [
+            930,
+            45
+          ],
+          [
+            [
+              40,
+              79,
+              961
+            ],
+            [
+              169,
+              78,
+              324
+            ],
+            [
+              192,
+              78,
+              324
+            ],
+            [
+              319,
+              78,
+              832
+            ]
+          ]
+        ]
+      },
+      {
+        "root": 49,
+        "uses": 4,
+        "counts": {
+          "cycle": 2808
+        },
+        "best": null
+      },
+      {
+        "root": 74,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 282,
+        "uses": 4,
+        "counts": {
+          "cycle": 4
+        },
+        "best": null
+      },
+      {
+        "root": 290,
+        "uses": 2,
+        "counts": {
+          "mismatch": 6
+        },
+        "best": null
+      },
+      {
+        "root": 411,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 424,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 428,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1,
+          "cycle": 4
+        },
+        "best": null
+      },
+      {
+        "root": 471,
+        "uses": 5,
+        "counts": {
+          "cycle": 24
+        },
+        "best": null
+      },
+      {
+        "root": 519,
+        "uses": 3,
+        "counts": {
+          "mismatch": 8,
+          "cycle": 4
+        },
+        "best": null
+      },
+      {
+        "root": 538,
+        "uses": 3,
+        "counts": {
+          "accepted": 54
+        },
+        "best": [
+          [
+            930,
+            45
+          ],
+          [
+            [
+              539,
+              1076,
+              318
+            ],
+            [
+              611,
+              1076,
+              294
+            ],
+            [
+              776,
+              1076,
+              294
+            ]
+          ]
+        ]
+      },
+      {
+        "root": 626,
+        "uses": 4,
+        "counts": {
+          "cycle": 63,
+          "mismatch": 21
+        },
+        "best": null
+      },
+      {
+        "root": 693,
+        "uses": 2,
+        "counts": {
+          "mismatch": 9,
+          "cycle": 1
+        },
+        "best": null
+      },
+      {
+        "root": 726,
+        "uses": 1,
+        "counts": {
+          "accepted": 1
+        },
+        "best": [
+          [
+            930,
+            45
+          ],
+          [
+            [
+              729,
+              1452,
+              302
+            ]
+          ]
+        ]
+      }
+    ],
+    "pick": [
+      [
+        930,
+        45
+      ],
+      [
+        [
+          40,
+          79,
+          961
+        ],
+        [
+          169,
+          78,
+          324
+        ],
+        [
+          192,
+          78,
+          324
+        ],
+        [
+          319,
+          78,
+          832
+        ]
+      ]
+    ]
+  },
+  {
+    "start": [
+      930,
+      45
+    ],
+    "roots": [
+      {
+        "root": 21,
+        "uses": 2,
+        "counts": {
+          "cycle": 1
+        },
+        "best": null
+      },
+      {
+        "root": 53,
+        "uses": 4,
+        "counts": {
+          "cycle": 2808
+        },
+        "best": null
+      },
+      {
+        "root": 94,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 232,
+        "uses": 5,
+        "counts": {
+          "accepted": 25857
+        },
+        "best": [
+          [
+            929,
+            45
+          ],
+          [
+            [
+              233,
+              464,
+              148
+            ],
+            [
+              364,
+              464,
+              148
+            ],
+            [
+              507,
+              464,
+              350
+            ],
+            [
+              520,
+              464,
+              17
+            ],
+            [
+              644,
+              464,
+              148
+            ]
+          ]
+        ]
+      },
+      {
+        "root": 292,
+        "uses": 2,
+        "counts": {
+          "mismatch": 6
+        },
+        "best": null
+      },
+      {
+        "root": 295,
+        "uses": 4,
+        "counts": {
+          "cycle": 4
+        },
+        "best": null
+      },
+      {
+        "root": 320,
+        "uses": 3,
+        "counts": {
+          "cycle": 4,
+          "mismatch": 8
+        },
+        "best": null
+      },
+      {
+        "root": 338,
+        "uses": 5,
+        "counts": {
+          "cycle": 24
+        },
+        "best": null
+      },
+      {
+        "root": 352,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1,
+          "cycle": 4
+        },
+        "best": null
+      },
+      {
+        "root": 428,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 518,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 531,
+        "uses": 4,
+        "counts": {
+          "cycle": 63,
+          "mismatch": 21
+        },
+        "best": null
+      },
+      {
+        "root": 549,
+        "uses": 2,
+        "counts": {
+          "mismatch": 9,
+          "cycle": 1
+        },
+        "best": null
+      },
+      {
+        "root": 624,
+        "uses": 3,
+        "counts": {
+          "accepted": 54
+        },
+        "best": [
+          [
+            929,
+            45
+          ],
+          [
+            [
+              625,
+              1248,
+              372
+            ],
+            [
+              657,
+              1248,
+              324
+            ],
+            [
+              909,
+              1248,
+              372
+            ]
+          ]
+        ]
+      },
+      {
+        "root": 724,
+        "uses": 1,
+        "counts": {
+          "accepted": 1
+        },
+        "best": [
+          [
+            929,
+            45
+          ],
+          [
+            [
+              725,
+              1448,
+              334
+            ]
+          ]
+        ]
+      }
+    ],
+    "pick": [
+      [
+        929,
+        45
+      ],
+      [
+        [
+          233,
+          464,
+          148
+        ],
+        [
+          364,
+          464,
+          148
+        ],
+        [
+          507,
+          464,
+          350
+        ],
+        [
+          520,
+          464,
+          17
+        ],
+        [
+          644,
+          464,
+          148
+        ]
+      ]
+    ]
+  },
+  {
+    "start": [
+      929,
+      45
+    ],
+    "roots": [
+      {
+        "root": 21,
+        "uses": 2,
+        "counts": {
+          "cycle": 1
+        },
+        "best": null
+      },
+      {
+        "root": 50,
+        "uses": 4,
+        "counts": {
+          "cycle": 2808
+        },
+        "best": null
+      },
+      {
+        "root": 74,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 281,
+        "uses": 4,
+        "counts": {
+          "cycle": 4
+        },
+        "best": null
+      },
+      {
+        "root": 289,
+        "uses": 2,
+        "counts": {
+          "mismatch": 6
+        },
+        "best": null
+      },
+      {
+        "root": 411,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 423,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 427,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1,
+          "cycle": 4
+        },
+        "best": null
+      },
+      {
+        "root": 470,
+        "uses": 5,
+        "counts": {
+          "cycle": 24
+        },
+        "best": null
+      },
+      {
+        "root": 517,
+        "uses": 3,
+        "counts": {
+          "mismatch": 8,
+          "cycle": 4
+        },
+        "best": null
+      },
+      {
+        "root": 536,
+        "uses": 3,
+        "counts": {
+          "accepted": 54
+        },
+        "best": [
+          [
+            928,
+            45
+          ],
+          [
+            [
+              537,
+              1072,
+              318
+            ],
+            [
+              609,
+              1072,
+              294
+            ],
+            [
+              774,
+              1072,
+              294
+            ]
+          ]
+        ]
+      },
+      {
+        "root": 624,
+        "uses": 4,
+        "counts": {
+          "cycle": 63,
+          "mismatch": 21
+        },
+        "best": null
+      },
+      {
+        "root": 691,
+        "uses": 2,
+        "counts": {
+          "mismatch": 9,
+          "cycle": 1
+        },
+        "best": null
+      },
+      {
+        "root": 724,
+        "uses": 1,
+        "counts": {
+          "accepted": 1
+        },
+        "best": [
+          [
+            928,
+            45
+          ],
+          [
+            [
+              727,
+              1448,
+              302
+            ]
+          ]
+        ]
+      }
+    ],
+    "pick": [
+      [
+        928,
+        45
+      ],
+      [
+        [
+          537,
+          1072,
+          318
+        ],
+        [
+          609,
+          1072,
+          294
+        ],
+        [
+          774,
+          1072,
+          294
+        ]
+      ]
+    ]
+  },
+  {
+    "start": [
+      928,
+      45
+    ],
+    "roots": [
+      {
+        "root": 21,
+        "uses": 2,
+        "counts": {
+          "cycle": 1
+        },
+        "best": null
+      },
+      {
+        "root": 53,
+        "uses": 4,
+        "counts": {
+          "cycle": 2808
+        },
+        "best": null
+      },
+      {
+        "root": 94,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 291,
+        "uses": 2,
+        "counts": {
+          "mismatch": 6
+        },
+        "best": null
+      },
+      {
+        "root": 294,
+        "uses": 4,
+        "counts": {
+          "cycle": 4
+        },
+        "best": null
+      },
+      {
+        "root": 319,
+        "uses": 3,
+        "counts": {
+          "cycle": 4,
+          "mismatch": 8
+        },
+        "best": null
+      },
+      {
+        "root": 337,
+        "uses": 5,
+        "counts": {
+          "cycle": 24
+        },
+        "best": null
+      },
+      {
+        "root": 351,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1,
+          "cycle": 4
+        },
+        "best": null
+      },
+      {
+        "root": 427,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 517,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 530,
+        "uses": 4,
+        "counts": {
+          "cycle": 63,
+          "mismatch": 21
+        },
+        "best": null
+      },
+      {
+        "root": 548,
+        "uses": 2,
+        "counts": {
+          "mismatch": 9,
+          "cycle": 1
+        },
+        "best": null
+      },
+      {
+        "root": 722,
+        "uses": 1,
+        "counts": {
+          "accepted": 1
+        },
+        "best": [
+          [
+            927,
+            45
+          ],
+          [
+            [
+              723,
+              1444,
+              334
+            ]
+          ]
+        ]
+      }
+    ],
+    "pick": [
+      [
+        927,
+        45
+      ],
+      [
+        [
+          723,
+          1444,
+          334
+        ]
+      ]
+    ]
+  },
+  {
+    "start": [
+      927,
+      45
+    ],
+    "roots": [
+      {
+        "root": 21,
+        "uses": 2,
+        "counts": {
+          "cycle": 1
+        },
+        "best": null
+      },
+      {
+        "root": 50,
+        "uses": 4,
+        "counts": {
+          "cycle": 2808
+        },
+        "best": null
+      },
+      {
+        "root": 74,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 281,
+        "uses": 4,
+        "counts": {
+          "cycle": 4
+        },
+        "best": null
+      },
+      {
+        "root": 289,
+        "uses": 2,
+        "counts": {
+          "mismatch": 6
+        },
+        "best": null
+      },
+      {
+        "root": 411,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 423,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1
+        },
+        "best": null
+      },
+      {
+        "root": 427,
+        "uses": 2,
+        "counts": {
+          "mismatch": 1,
+          "cycle": 4
+        },
+        "best": null
+      },
+      {
+        "root": 470,
+        "uses": 5,
+        "counts": {
+          "cycle": 24
+        },
+        "best": null
+      },
+      {
+        "root": 517,
+        "uses": 3,
+        "counts": {
+          "mismatch": 8,
+          "cycle": 4
+        },
+        "best": null
+      },
+      {
+        "root": 623,
+        "uses": 4,
+        "counts": {
+          "cycle": 63,
+          "mismatch": 21
+        },
+        "best": null
+      },
+      {
+        "root": 690,
+        "uses": 2,
+        "counts": {
+          "mismatch": 9,
+          "cycle": 1
+        },
+        "best": null
+      }
+    ],
+    "pick": null
+  }
+]
