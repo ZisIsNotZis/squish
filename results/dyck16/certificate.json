@@ -409,6 +409,14 @@
       "first": null,
       "sha256": "b669764b3275aa83ed7af0141deb1bd9c712cc6bc4a32a485b7d411133158a31"
     },
+    "paired": {
+      "ands": 936,
+      "depth": 37,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "c9673669df81779f935ea85cdaa0b93d681db2da69c4551fe5380ba98975f4a6"
+    },
     "raw": {
       "ands": 915165,
       "depth": 240,
@@ -432,6 +440,22 @@
       "mismatches": 0,
       "first": null,
       "sha256": "7495785a03fb4416fb466bcab3c8ce294613aae56c9e85af7c5da391e0376e8b"
+    },
+    "refined": {
+      "ands": 935,
+      "depth": 37,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "89ea62a38b44869159d6b55c931b8127ca0382c8c69ae7d16019e1c9c3c96c0d"
+    },
+    "regroup": {
+      "ands": 933,
+      "depth": 45,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "8d7cd4752fa70b6e65026c80b9f52345ee6e4fdefa58564b98235b3c066e94f0"
     },
     "reverse": {
       "ands": 1754,
@@ -1145,6 +1169,14 @@
       "first": null,
       "sha256": "7495785a03fb4416fb466bcab3c8ce294613aae56c9e85af7c5da391e0376e8b"
     },
+    "shallow": {
+      "ands": 934,
+      "depth": 37,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "9d1836a509086aa260136e9ecf1e4ce51c78b239d3165f51d976722f2cd16494"
+    },
     "sift0": {
       "ands": 1749,
       "depth": 28,
@@ -1302,7 +1334,7 @@
   "elimination_bound": 39,
   "nontrivial_outputs": 21,
   "hidden_bound": 18,
-  "best": "unordered",
+  "best": "regroup",
   "task_errors": 1865,
   "first_errors": [
     [

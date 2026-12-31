@@ -1,9 +1,11 @@
 # 复验
 
-在 squish 根目录执行。全部为 CPU 工作。Python 脚本使用 uv。全域验收使用留存的预测与电路，不需重新访问 LLM。重新编译依赖见 HANDOFF.md。全域验收使用 Python 标准库和 GCC 编译的本地证明检查器。开放递推与反例见[分解实验](FORMULAS.md)。最新 937 门方案见[无环信号复用复验](UNORDERED.md)。新增精确综合与全局重写见 [第三轮复验](ROUND3.md)。
+在 squish 根目录执行。全部为 CPU 工作。Python 脚本使用 uv。全域验收使用留存的预测与电路，不需重新访问 LLM。重新编译依赖见 HANDOFF.md。标签验收使用 Python 标准库和 GCC 编译的本地证明检查器。另做符号检查时 uv 会解析 dd 依赖。开放递推与反例见[分解实验](FORMULAS.md)。最新 933 门方案见[双输出改写与复验](WINDOWS.md)。[层间分段](BARRIERS.md)、[读出](READOUT_PROOF.md)、[位级成本](WORD_COST.md)各有独立入口。新增精确综合与全局重写见 [第三轮复验](ROUND3.md)。
 
 ```sh
 uv run --no-project certify.py 8 16
+uv run --no-project verify_barriers.py
+uv run --python 3.12 audit.py
 ```
 
 此命令按固定起始符后的括号序列枚举。第 i 位 0 表示左括号，1 表示右括号，对应序列位置 i+1。每个预测位置输出两位，低位表示 P，高位表示 T，00 表示 F。起始符固定，输出原样保留，不占输入或逻辑。所有候选与上游逐行记录核对，每张电路的 SHA-256、门数、深度、首个反例和错误输入总数见 results/dyck*/certificate.json。注意 ideal.control 是错误对照，不能当作模型候选。它的误差见 delta.json。

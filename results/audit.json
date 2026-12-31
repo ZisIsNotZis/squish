@@ -13,7 +13,9 @@
     "checked_trials": {
       "multi": 1,
       "residual": 4,
-      "resub": 175
+      "resub": 175,
+      "results/windows": 184,
+      "results/regroup": 5
     },
     "equal_symbolic_outputs": 30
   },
@@ -22,7 +24,53 @@
     "checked_trials": {
       "multi": 1,
       "residual": 4,
-      "resub": 175
+      "resub": 175,
+      "results/windows": 184,
+      "results/regroup": 5
+    },
+    "equal_symbolic_outputs": 30
+  },
+  "paired": {
+    "inputs": 32768,
+    "checked_trials": {
+      "multi": 1,
+      "residual": 4,
+      "resub": 175,
+      "results/windows": 184,
+      "results/regroup": 5
+    },
+    "equal_symbolic_outputs": 30
+  },
+  "refined": {
+    "inputs": 32768,
+    "checked_trials": {
+      "multi": 1,
+      "residual": 4,
+      "resub": 175,
+      "results/windows": 184,
+      "results/regroup": 5
+    },
+    "equal_symbolic_outputs": 30
+  },
+  "shallow": {
+    "inputs": 32768,
+    "checked_trials": {
+      "multi": 1,
+      "residual": 4,
+      "resub": 175,
+      "results/windows": 184,
+      "results/regroup": 5
+    },
+    "equal_symbolic_outputs": 30
+  },
+  "regroup": {
+    "inputs": 32768,
+    "checked_trials": {
+      "multi": 1,
+      "residual": 4,
+      "resub": 175,
+      "results/windows": 184,
+      "results/regroup": 5
     },
     "equal_symbolic_outputs": 30
   }

@@ -5,12 +5,49 @@ from aig import read
 from visualize import draw
 
 
+SNIPPET_GATES = 56
+
+
+def output_snippet(graph, output, n, limit=SNIPPET_GATES):
+    """Keep the nearest gates to one output and expose cut wires as boundaries."""
+    nodes = graph.nodes
+    root = output // 2
+    seen = set()
+    queue = [root] if root > n else []
+    # Breadth-first reverse traversal keeps the displayed region close to the root.
+    for wire in queue:
+        if wire in seen or len(seen) >= limit:
+            continue
+        seen.add(wire)
+        a, b = nodes[wire - n - 1]
+        for lit in (a, b):
+            parent = lit // 2
+            if parent > n and parent not in seen:
+                queue.append(parent)
+    selected = sorted(seen)
+    deps = set()
+    stack = [root]
+    while stack:
+        wire = stack.pop()
+        if wire <= n or wire in deps:
+            continue
+        deps.add(wire)
+        a, b = nodes[wire - n - 1]
+        stack.extend((a // 2, b // 2))
+    return {
+        "root": output,
+        "deps": len(deps),
+        "nodes": [[i, *nodes[i - n - 1]] for i in selected],
+    }
+
+
 def package(n):
     root = Path(f"results/dyck{n}")
     cert = json.loads((root/"certificate.json").read_text())
     best = root/(cert["best"]+".aag")
     draw(best)
     graph,outs = read(best)
+    raw_graph, raw_outs = read(root/"raw.aag")
     def hist(src):
         g,_ = read(src)
         ds = [0]*n
@@ -22,18 +59,33 @@ def package(n):
         return bins
     stages = ["raw","fold","structured","raw_local","raw_sat","local","sat","reverse","reverse_sat"]
     if n==16:
-        stages.extend(["delta_backward_sat","llm_sat","control_PV10_sat","round15_compress","observable"])
+        stages.extend(["delta_backward_sat","llm_sat","control_PV10_sat","round15_compress","observable","unordered","paired","refined","shallow"])
     else:
         stages.append("round0_compress")
     stages.append(cert["best"])
     comparison = None
-    if cert["best"] == "unordered" and "observable" in cert["stages"]:
+    if n==16:
         comparison = [
-            ["observable", cert["stages"]["observable"]["ands"], cert["stages"]["observable"]["depth"]],
+            ["shallow", cert["stages"]["shallow"]["ands"], cert["stages"]["shallow"]["depth"]],
             [cert["best"], cert["stages"][cert["best"]]["ands"], cert["stages"][cert["best"]]["depth"]],
         ]
+    barriers = Path(f"results/barriers/n{n}")
+    trials = json.loads((barriers/"report.json").read_text())["trials"]
+    pinned = json.loads((barriers/"pinned.json").read_text())["7"]
+    boundary = [trials["sat_7"]["ands"],pinned["full"]["ands"],trials["sat_0"]["ands"]]
+    snippets = []
+    for pos in range(n - 1):
+        pair = []
+        for bit in range(2):
+            index = pos * 2 + bit
+            pair.append({
+                "raw": output_snippet(raw_graph, raw_outs[index], len(raw_graph.inputs)),
+                "best": output_snippet(graph, outs[index], len(graph.inputs)),
+            })
+        snippets.append(pair)
     return dict(n=n,lower=cert["lower"],upper=len(graph.nodes),best=cert["best"],comparison=comparison,
                 taskErrors=cert["task_errors"],nodes=graph.nodes,outs=outs,
+                snippets=snippets,boundary=boundary,
                 rows=Path(f"models/dyck/oracle{n}.txt").read_text().splitlines(),
                 raw=hist(root/"raw.aag"),optimized=hist(best),
                 stages=[(s,cert["stages"][s]["ands"],cert["stages"][s]["depth"]) for s in stages])

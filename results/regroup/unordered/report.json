@@ -1,0 +1,136 @@
+[
+  {
+    "source": "results/dyck16/unordered.aag",
+    "ands": 937,
+    "hits": [
+      {
+        "root": 437,
+        "host": 901,
+        "pair": [
+          1801,
+          1725
+        ],
+        "rest": [
+          1719,
+          29
+        ],
+        "inv": 1,
+        "care": 990,
+        "ands": 936,
+        "depth": 45,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 489,
+        "host": 298,
+        "pair": [
+          592,
+          165
+        ],
+        "rest": [
+          576
+        ],
+        "inv": 0,
+        "care": 696,
+        "ands": 936,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 798,
+        "host": 505,
+        "pair": [
+          1009,
+          213
+        ],
+        "rest": [
+          245
+        ],
+        "inv": 0,
+        "care": 43,
+        "ands": 936,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "results/regroup/unordered/0.aag",
+    "ands": 936,
+    "hits": [
+      {
+        "root": 322,
+        "host": 808,
+        "pair": [
+          1609,
+          1575
+        ],
+        "rest": [
+          1611,
+          29
+        ],
+        "inv": 1,
+        "care": 990,
+        "ands": 935,
+        "depth": 45,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 718,
+        "host": 587,
+        "pair": [
+          213,
+          1171
+        ],
+        "rest": [
+          381
+        ],
+        "inv": 0,
+        "care": 43,
+        "ands": 935,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "results/regroup/unordered/1.aag",
+    "ands": 935,
+    "hits": [
+      {
+        "root": 437,
+        "host": 899,
+        "pair": [
+          1797,
+          1721
+        ],
+        "rest": [
+          1715,
+          29
+        ],
+        "inv": 1,
+        "care": 990,
+        "ands": 934,
+        "depth": 45,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "results/regroup/unordered/2.aag",
+    "ands": 934,
+    "hits": []
+  }
+]

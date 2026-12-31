@@ -1,0 +1,147 @@
+{
+  "method": "exhaustive evaluation of results/internal/all_raw.aag features and exact scaled CSV weights",
+  "classes": [
+    "F",
+    "P",
+    "T"
+  ],
+  "feature_count": 39,
+  "aag_feature_outputs": 1426,
+  "learned_feature_position_outputs_are_one_hot": true,
+  "n8_oracle_matches_n16_prefix_with_eight_left_bracket_suffix": true,
+  "files_sha256": {
+    "models/dyck/dyck1.py": "d34f5262e145a91729c9aeca6cbec8f752e8b6815f4d9c2c796b9d62ec31f45a",
+    "models/dyck/dyck1_weights.csv": "d8f92934ac8faa8bb3600bb7d60a98edcada25356d5ccdf033b935a67432108a",
+    "results/internal/all_bits.json": "f76ed52e19d7b16429834e9ba033aed2b4801f779bca194cea9459b4d5335519",
+    "results/internal/all_raw.aag": "828a0c82d5bc2f1fda80c55aac6f7e781a4cd9510c0dc26b7a4d74ec3c29b591",
+    "check_features.py": "62f18be69849c1b670a4a218ea78fd0b52d683ea77db799fe55e6729ee298c4f",
+    "results/internal/independent.json": "2dfeef8ed5e26e4b1f749c264bee95cc359c3757dfbea161f9bb5ee714f39891",
+    "models/dyck/oracle.py": "1f996a8cf7de95d6c0b53bb18806b82331367e8490680005a6cbfc8f6c090c0c",
+    "models/dyck/oracle8.txt": "36bea148d8e18f63245aebdbdb8c4464a493fe720f590bacef9ada83ad458ee3",
+    "models/dyck/oracle16.txt": "7ab04656adbb44939ed352a0cf41f8e22accbad1dc269f86eba5798a55f48098"
+  },
+  "feature_aag_independent_certificate": {
+    "ands": 11631,
+    "depth": 72,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  "results": {
+    "8": {
+      "inputs": 128,
+      "positions_scored": 7,
+      "examples_scored": 896,
+      "integer_scale": 100000000000,
+      "integer_score_ranges": {
+        "F": [
+          "-1635486426700",
+          "3789684485700"
+        ],
+        "P": [
+          "-2798462149500",
+          "2333743506100"
+        ],
+        "T": [
+          "-6948405862440",
+          "1635866661100"
+        ]
+      },
+      "score_ranges_exact_decimal": {
+        "F": [
+          "-16.354864267",
+          "37.896844857"
+        ],
+        "P": [
+          "-27.984621495",
+          "23.337435061"
+        ],
+        "T": [
+          "-69.4840586244",
+          "16.358666611"
+        ]
+      },
+      "minimum_top_vs_runner_up_gap_scaled": "288369722200",
+      "minimum_top_vs_runner_up_gap_exact_decimal": "2.883697222",
+      "minimum_pairwise_gap_scaled": "329205460",
+      "minimum_pairwise_gap_exact_decimal": "0.0032920546",
+      "label_counts": {
+        "F": 557,
+        "P": 281,
+        "T": 58
+      },
+      "signed_bits_for_unbounded_sum_range": 45,
+      "unbounded_magnitude_proof": {
+        "absolute_sum_upper_bound_scaled": "10882009003000",
+        "signed_range": [
+          "-10882009003000",
+          "10882009003000"
+        ]
+      },
+      "float_vs_integer_label_mismatches": 0,
+      "integer_vs_untouched_original_oracle_label_mismatches": 0,
+      "float_error_bound_condition": "bound assumes every decimal CSV value is converted to correctly rounded binary64 before 0/1 selection and summation; pandas read_csv default parsing is not assumed to guarantee this",
+      "observed_max_float64_score_error": "1.434256409993395209312438965E-14",
+      "conservative_float64_score_error_bound": "9.423536420460918856418808140E-13",
+      "minimum_gap_exceeds_twice_float_error_bound": true
+    },
+    "16": {
+      "inputs": 32768,
+      "positions_scored": 15,
+      "examples_scored": 491520,
+      "integer_scale": 100000000000,
+      "integer_score_ranges": {
+        "F": [
+          "-1635486426700",
+          "5326176167700"
+        ],
+        "P": [
+          "-4120848751000",
+          "2333743506100"
+        ],
+        "T": [
+          "-7547133909240",
+          "1635866661100"
+        ]
+      },
+      "score_ranges_exact_decimal": {
+        "F": [
+          "-16.354864267",
+          "53.261761677"
+        ],
+        "P": [
+          "-41.20848751",
+          "23.337435061"
+        ],
+        "T": [
+          "-75.4713390924",
+          "16.358666611"
+        ]
+      },
+      "minimum_top_vs_runner_up_gap_scaled": "40275100",
+      "minimum_top_vs_runner_up_gap_exact_decimal": "0.000402751",
+      "minimum_pairwise_gap_scaled": "26624370",
+      "minimum_pairwise_gap_exact_decimal": "0.0002662437",
+      "label_counts": {
+        "F": 344583,
+        "P": 127215,
+        "T": 19722
+      },
+      "signed_bits_for_unbounded_sum_range": 45,
+      "unbounded_magnitude_proof": {
+        "absolute_sum_upper_bound_scaled": "10882009003000",
+        "signed_range": [
+          "-10882009003000",
+          "10882009003000"
+        ]
+      },
+      "float_vs_integer_label_mismatches": 0,
+      "integer_vs_untouched_original_oracle_label_mismatches": 0,
+      "float_error_bound_condition": "bound assumes every decimal CSV value is converted to correctly rounded binary64 before 0/1 selection and summation; pandas read_csv default parsing is not assumed to guarantee this",
+      "observed_max_float64_score_error": "1.982780522666871547698974609E-14",
+      "conservative_float64_score_error_bound": "9.423536420460918856418808140E-13",
+      "minimum_gap_exceeds_twice_float_error_bound": true
+    }
+  },
+  "semantic_boundary": "Proves labels from the categorical raw-feature circuit and frozen CSV readout. It does not prove equality of real-valued or float64 scores, and does not include floating-point score equality as a circuit output."
+}

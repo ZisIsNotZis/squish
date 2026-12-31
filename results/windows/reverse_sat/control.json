@@ -1,0 +1,5797 @@
+[
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          -4,
+          -6
+        ]
+      ],
+      "out": [
+        5,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "e17462dee9d358562ff5ae3b3c702c1666712158f669a1391310a03fb900c6ad.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          3
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          -1,
+          -2
+        ]
+      ],
+      "out": [
+        7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "af15b68d180460145c76c5ded24fc21c1c3d9c5aeb0358f9f21a3e9c298b30a3.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          -4,
+          -6
+        ]
+      ],
+      "out": [
+        5,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "ac3cd52b23aa24ae5316171a021d43a7ea603af16329ac9b488407536c52bea5.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          3
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          -4,
+          -5
+        ]
+      ],
+      "out": [
+        6,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "73fc39e9b2c72466efae1f19cb11f7b2f016c094a75efdb8c5736beeb0ab34c6.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          -4,
+          -5
+        ]
+      ],
+      "out": [
+        6,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "40c383974aea59f6c121ce608932626556098c0dba90dcf1ee6f4915c4fd72f1.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "out": [
+        7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "007bb9ade95652c26fb4bfa0d9e12c8cd7642212a1d8c9c5e187c46aa486fd36.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          -1,
+          3
+        ]
+      ],
+      "out": [
+        7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "2105312b8b53564e5e1cad5d1628946e3c2a21eafd52c5f45fd55b8474ea1e60.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          4
+        ],
+        [
+          -2,
+          -5
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      "out": [
+        7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "a10e4155e0c962caa9e5b45999ff23d9b067e5a80d0da578d61b8f953b15e8e4.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          -3,
+          8
+        ]
+      ],
+      "out": [
+        6,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "4cd3889c66119c6f49f68dd61f074b8b932131d83bd328ffb1f8f2dc49943264.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          -3
+        ],
+        [
+          -4,
+          6
+        ]
+      ],
+      "out": [
+        5,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "75ce781f320394980a6c398f9dfe61298ce1c60565cd85493a3634488c0419a6.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          3
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "out": [
+        7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "aa2777d2d21ef78bebc3610cf3212cfd9ab55e0a4bdbc0713b1be4d3b9cb3aa9.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          -3
+        ]
+      ],
+      "out": [
+        6,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "426d18dd715347b3aa18fbae4240ae48e13061c0ebedfdf77b3c76d7f413fbdf.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          1,
+          -4
+        ],
+        [
+          -3,
+          8
+        ]
+      ],
+      "out": [
+        7,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "d0bcc28432b8634df4353863d4a6916961470f4a69a5b90dbf72ca86cdf41421.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          -1,
+          -5
+        ],
+        [
+          3,
+          -8
+        ]
+      ],
+      "out": [
+        7,
+        -9
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "dc4d76151dfd6d041b685cbbd09b2c9178da92dee85d3eb4a4595c2ab2d9ed72.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -4
+        ],
+        [
+          -3,
+          5
+        ],
+        [
+          2,
+          -5
+        ]
+      ],
+      "out": [
+        6,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "8ed9a32b825a6631a0d3a5dc3ab4d0a9a0cd9e47296765de30eab1df5d63b3c9.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          4
+        ],
+        [
+          -1,
+          -2
+        ],
+        [
+          1,
+          -2
+        ]
+      ],
+      "out": [
+        7,
+        -5
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "e97a4779632cf38c7b4938b64502935e5d309320566806926be9b62d6f582608.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          1,
+          -7
+        ],
+        [
+          1,
+          -3
+        ]
+      ],
+      "out": [
+        9,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "f6357d5bba7ca3878658c59e31bac3eb0e8b7e488b8080083a9acd6844c5b14a.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -2,
+          -4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "out": [
+        7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "dd78b11d78c4e21ec08ff43f4ecd7f5e37b5f5f3fe5af06b9a72647ac58e5b93.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -3,
+          -4
+        ],
+        [
+          -1,
+          -2
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "out": [
+        6,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "0b68cd2d0bc791ac2f730b3428d4e9e2cd29c60079b203b1694fb524cd931222.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          3
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          -1,
+          -2
+        ]
+      ],
+      "out": [
+        7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "eb68007d5e5120309cfeb7ed533f0a22cc5c0a394a3017f9f843bea8f4e60f00.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          -5
+        ],
+        [
+          3,
+          -6
+        ]
+      ],
+      "out": [
+        7,
+        -6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "3c1e35af26135a7d281cf19ca16d5ec7967c51a14c9576f19947e0c5f691b542.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          -6
+        ],
+        [
+          3,
+          -7
+        ],
+        [
+          -5,
+          7
+        ]
+      ],
+      "out": [
+        8,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "0b5131861685dd820b693700c3225e04b989eca57363f37dbb38e3e49d69232c.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -2,
+          -4
+        ],
+        [
+          1,
+          -5
+        ],
+        [
+          3,
+          -6
+        ]
+      ],
+      "out": [
+        2,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "96abb8f6cdbb339e6dd0b68995a4523e071ce4b01b1c11ba6492a6de6b9c66c9.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          4,
+          -5
+        ],
+        [
+          -3,
+          6
+        ],
+        [
+          -1,
+          4
+        ],
+        [
+          -7,
+          -8
+        ]
+      ],
+      "out": [
+        3,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "5144ffa994d4a4d3cc572837dab6726106efc3262dfd7e784b3447b3ce6a0c5f.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          5
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          1,
+          -7
+        ],
+        [
+          4,
+          -6
+        ]
+      ],
+      "out": [
+        8,
+        -9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 27,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "96446a6277a7353e1357480fc48f00eb304f2a3b964d7aaa3066b10ac514e9e6.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          -4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "out": [
+        7,
+        -5
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "fedff58ece60d147502952baf13d362390d3984f98a79cb60b8df37b09dcdaed.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -4,
+          -5
+        ],
+        [
+          -2,
+          6
+        ],
+        [
+          5,
+          -7
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "out": [
+        9,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "9ca8d36e0e6fa574a422918074f6f3d6e0dee35f102965c7f1c4701b43451f1f.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          -3
+        ],
+        [
+          -4,
+          -6
+        ]
+      ],
+      "out": [
+        5,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "2c6267f94ab576760086272a5375bb8f2540325af65e24b6c443bbb6aa8a3da8.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -4
+        ],
+        [
+          -3,
+          -6
+        ],
+        [
+          -5,
+          7
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "out": [
+        9,
+        8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "346e6067617e736617658500827c824f195d9c2135aa52a00d05af7926a45c2f.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -2
+        ],
+        [
+          3,
+          -4
+        ],
+        [
+          -2,
+          6
+        ]
+      ],
+      "out": [
+        5,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "4d8ab4a0b600e72bb2334d867c1f2c0bc0d113271cc2b14d8649db92990984f8.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          4
+        ],
+        [
+          -3,
+          -6
+        ],
+        [
+          5,
+          -7
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "out": [
+        9,
+        8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "3751ad9b612ec74e3bb8ba80b24fc0678c8974adcd62ebb41987536cf52594ac.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          -5
+        ]
+      ],
+      "out": [
+        6,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "d9864639e0f3487ffc63714345617873ba9efd5e52729f979917f1e0f07e1958.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          3
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          -5,
+          -7
+        ],
+        [
+          3,
+          8
+        ]
+      ],
+      "out": [
+        6,
+        -9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "e76d78ad983e834b72273dbc2fbf432919596df9d075d0b492955831cf2df973.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          -5
+        ]
+      ],
+      "out": [
+        6,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "69972fcce298a3adf3fab93ba2521389f8e1834f11d9447370b95d1fb07ce443.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          3,
+          -8
+        ]
+      ],
+      "out": [
+        7,
+        -9
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "e187ea4f2522674c47b894b480d3caa7b0bba85293590bc7b405f1c68ab5fa0b.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -4,
+          -5
+        ]
+      ],
+      "out": [
+        6,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "aa227b0874d7c968de2502a2f4a84dd2a834ca6b50e0ef3f716d0f6142a72a7b.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          3
+        ],
+        [
+          -1,
+          4
+        ],
+        [
+          -5,
+          -6
+        ],
+        [
+          2,
+          -7
+        ]
+      ],
+      "out": [
+        9,
+        8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "45c6f3b607bff4b8eab227ac3358a96c58cf690eb176e847922985656d850307.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -3,
+          -4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          -1,
+          4
+        ]
+      ],
+      "out": [
+        7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "b51dae499ab84176cf2c3bb7f3cc0498b49f10ae654b7395da6642377e809f1a.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          -1,
+          3
+        ],
+        [
+          -4,
+          -5
+        ]
+      ],
+      "out": [
+        6,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "6742134f86042240a52f0ec38f1694480d4427fad4dc42fa707ba02252fba1f8.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -3,
+          4
+        ],
+        [
+          -3,
+          -6
+        ],
+        [
+          2,
+          -7
+        ],
+        [
+          -5,
+          8
+        ]
+      ],
+      "out": [
+        8,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "c971c8e3b36f4a7ce7546003c00187644c5a9c3a5628796d7e7379018c1ec4cc.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -2
+        ],
+        [
+          -1,
+          4
+        ],
+        [
+          3,
+          -6
+        ]
+      ],
+      "out": [
+        1,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "b25f3256a790a06dfeca29c7921b3ca5fdf555127d18d59cc0a902f941d18ca0.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -4
+        ],
+        [
+          3,
+          -5
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "out": [
+        1,
+        -6
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "a042e81da94523f923b3fab41b7a77c363fc8e3ddf86873ff8d708c8a8ec17f9.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          -5
+        ],
+        [
+          1,
+          -6
+        ],
+        [
+          -1,
+          -5
+        ],
+        [
+          4,
+          -8
+        ]
+      ],
+      "out": [
+        7,
+        -9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "1573438d08e1f323d2b2e7a2888e2dd94fd34129a894d5c59c55f3f130f9cc6b.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -4
+        ],
+        [
+          -3,
+          5
+        ],
+        [
+          2,
+          -4
+        ]
+      ],
+      "out": [
+        6,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "64210f7f178a9e2907451e3d9c4049046a0298e7243a5b2da7b38424fb8a639f.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -2
+        ],
+        [
+          3,
+          -4
+        ],
+        [
+          -1,
+          -7
+        ],
+        [
+          -5,
+          8
+        ]
+      ],
+      "out": [
+        9,
+        -8
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "3b1f01526e897ad5a4991744e674d5ac95f8361624c3b95ebf74069c67e090f5.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -2
+        ],
+        [
+          -3,
+          -4
+        ],
+        [
+          2,
+          -6
+        ]
+      ],
+      "out": [
+        5,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "1cd9746d7392ec3369db11e27490bdfe674ff71803dc81e2bf3b1e4f798460ac.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -4
+        ],
+        [
+          -3,
+          4
+        ],
+        [
+          2,
+          -5
+        ]
+      ],
+      "out": [
+        6,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "14402e9674e0064344b7832688c6b0b4985c5cab6563aadae873e78981ddb0de.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -4
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          3,
+          -5
+        ]
+      ],
+      "out": [
+        -7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "2b207f30fb4045c6eef24b6f8998040cf758be28a68d8859f1d08903cee1a99a.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          -4,
+          -5
+        ]
+      ],
+      "out": [
+        7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "a077d36b8b708bc0e4b732bdab22d9afe5307c3831ed25361afd9492517c3620.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -4
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          -5
+        ]
+      ],
+      "out": [
+        -7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "dcfd9dbe652160c1ee6da6adfc1e1aff00ab43245f53c049a50a4d72a7a5afd1.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -2
+        ],
+        [
+          -1,
+          -4
+        ],
+        [
+          2,
+          -6
+        ]
+      ],
+      "out": [
+        -7,
+        4
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "28c0e7061941554759ef850bd209c3201918a146ca0f9beca1ffc316667e0534.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -5
+        ],
+        [
+          2,
+          -6
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          1,
+          -3
+        ]
+      ],
+      "out": [
+        -7,
+        8
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "010f9c210c8a0811f0d78e68e76eb3004664bf1858aa1a92169f36bdf27e5cbb.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          1,
+          -3
+        ]
+      ],
+      "out": [
+        6,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "50b837ff777fe6d70f867359b0488290713874f53c7e8a312918836384a797b8.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -4
+        ],
+        [
+          -3,
+          -6
+        ],
+        [
+          2,
+          -6
+        ],
+        [
+          5,
+          -7
+        ]
+      ],
+      "out": [
+        -8,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "d01f191ba3488e5add98a0273f1b764ce04d333aef1b832d66415d9cc10e769d.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          3
+        ],
+        [
+          -4,
+          -6
+        ],
+        [
+          2,
+          -7
+        ],
+        [
+          -5,
+          7
+        ]
+      ],
+      "out": [
+        8,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "192e60b662b1de4c199e0bbd36b72c0839fd0f10a06c964b721283a591bf9f18.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -2
+        ],
+        [
+          -3,
+          -4
+        ],
+        [
+          2,
+          -6
+        ]
+      ],
+      "out": [
+        5,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "42931426ab6d5e81c6baf3f8a39cbcb2eb7c54e09e442cb5ad9db5f28e04cb35.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -3,
+          -5
+        ],
+        [
+          1,
+          -6
+        ],
+        [
+          4,
+          -7
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      "out": [
+        9,
+        -8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "e4e1061b36e437b1e44880486cf79502d1dec0dc96c92d0a4006c20a32de5b96.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          -4
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      "out": [
+        7,
+        -5
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "b45f6a735d8abcd2105ebdbd49a1875b375467de0f7ad53eabec37ab515fc662.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -4,
+          -5
+        ],
+        [
+          -2,
+          6
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          -4,
+          -8
+        ]
+      ],
+      "out": [
+        8,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "b90903fa2c4121b3a1e024900c1cd35987f1e17cd5e62d659d1dc60f3314c73e.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -4
+        ],
+        [
+          -3,
+          -5
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      "out": [
+        7,
+        -6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "b88e14dfc488250fa857ea5ac12923680399c88e80d79b9fa6428bf982bde896.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -3,
+          -5
+        ],
+        [
+          -1,
+          6
+        ],
+        [
+          -4,
+          -7
+        ],
+        [
+          -1,
+          2
+        ]
+      ],
+      "out": [
+        9,
+        -8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "66df9f62be86cabf0855022c61f3656b013ed7891f8c7fe6df5faab896debe5e.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -2
+        ],
+        [
+          3,
+          -4
+        ],
+        [
+          -5,
+          6
+        ]
+      ],
+      "out": [
+        6,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "83eda565e2661b5e4c0253449851382830cbae8bfade33f8e0c37c518e4fc53e.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -5
+        ],
+        [
+          3,
+          -4
+        ],
+        [
+          -2,
+          -7
+        ],
+        [
+          -6,
+          -8
+        ]
+      ],
+      "out": [
+        -1,
+        -9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "69555e975019bde829079f5f78e7bb6bab6c1c8047c85b3ee14c6b999b8dc403.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -4
+        ],
+        [
+          2,
+          -5
+        ],
+        [
+          -1,
+          -3
+        ]
+      ],
+      "out": [
+        7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "2ffce73d87924e5eec2cbd078e4a0ba2cc677577ea3346376638771c3e1eac01.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          4
+        ],
+        [
+          -2,
+          -6
+        ],
+        [
+          -2,
+          -5
+        ],
+        [
+          3,
+          -8
+        ]
+      ],
+      "out": [
+        -7,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "03a1681c67d80e47bc148f33d6dfa478d0799eb45fbbf9223cfaf1e2591d17a6.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          -3
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          -2,
+          7
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "out": [
+        6,
+        8
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "4a7870dd0816bcc831cf7a623a20e541fccae3be36c1705db7c7119736901ed0.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -2
+        ],
+        [
+          -1,
+          -3
+        ],
+        [
+          -5,
+          -7
+        ],
+        [
+          -4,
+          -8
+        ]
+      ],
+      "out": [
+        6,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "25f843e67be45b61d2dc6bf51ecdc21ef32e6e59c66203cd7e8cb1034eb738a0.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          -7
+        ],
+        [
+          -2,
+          4
+        ]
+      ],
+      "out": [
+        6,
+        -8
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "654c35c20f006d25904befb739e91e4b8fac13a39cee1496febc6e6a8f58b4b9.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -2,
+          -4
+        ],
+        [
+          -1,
+          -3
+        ],
+        [
+          -5,
+          -6
+        ]
+      ],
+      "out": [
+        -5,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "ba84fb3ae652a596aae205764b9be26f0c43fcde9dd06dbb67a78f61b2ebd8d7.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -2,
+          -3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          -1,
+          -7
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "out": [
+        6,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "4e996f6c5ed66825197fe380a0d66a4c2434c8b9779718a04c5a744eb8019122.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -2
+        ],
+        [
+          -2,
+          -4
+        ],
+        [
+          3,
+          6
+        ]
+      ],
+      "out": [
+        5,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "3a494e1336a1a7ab3b725c9cdd9c2c30d10fdb45cf520a2809c9a5d904767967.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -2
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          4,
+          -5
+        ]
+      ],
+      "out": [
+        -6,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "a06c1daed95857c7656a7426fcd2596bc5a5e91281461a50f245767e5785d75b.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          3
+        ],
+        [
+          -2,
+          6
+        ],
+        [
+          -5,
+          6
+        ],
+        [
+          3,
+          -8
+        ]
+      ],
+      "out": [
+        7,
+        -9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "e15ca0705e893356c44c49ccbe405d937ded97b1c7dbf3d57ef6c8350425f001.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -2,
+          -4
+        ],
+        [
+          -1,
+          -5
+        ],
+        [
+          -3,
+          5
+        ]
+      ],
+      "out": [
+        -7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "006dcc2f4e92fc36d3c414e365c06751530dc5b06446056330f627978eda3750.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          -3
+        ],
+        [
+          -3,
+          -5
+        ],
+        [
+          -4,
+          -5
+        ]
+      ],
+      "out": [
+        -6,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "c20843596d3b05b17650bb3ac3a2ad9ae9c99716f5cb5a7c90a63ad1d5c7cc75.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -3,
+          4
+        ],
+        [
+          -1,
+          -5
+        ],
+        [
+          -2,
+          -3
+        ]
+      ],
+      "out": [
+        -7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "3e2a9f453b51fd3c77e7ee4923a05410c17a6cc267455d2c1045009f437645ad.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -2,
+          5
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "out": [
+        -7,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "9f993ebb41d71dbfd25bdfa537bb13d3225e0c4f7a583799393465a21952a4be.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          -1,
+          -4
+        ],
+        [
+          -3,
+          -7
+        ],
+        [
+          -5,
+          -8
+        ]
+      ],
+      "out": [
+        8,
+        -9
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "91bdcb4db2c1f240a55b0f89a86349d24e7cae806e8f5db8f1f2e4fd1e84272c.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          -4
+        ],
+        [
+          3,
+          -5
+        ],
+        [
+          -4,
+          6
+        ]
+      ],
+      "out": [
+        5,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "d1de6eea840a83385104abccff020f46dd9e2035fb113b27600ecdc3627c7b12.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          -5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          2,
+          -7
+        ],
+        [
+          -1,
+          8
+        ]
+      ],
+      "out": [
+        9,
+        8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "ac8b9298ef1559a3fe7e53a04d0c28e81d6a3a6609720753e0b8095eadca053a.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -5
+        ],
+        [
+          -1,
+          -3
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          2,
+          -8
+        ]
+      ],
+      "out": [
+        9,
+        -6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "dee6d32d3a27f8f4ea9255a10538904f282ce9d4db0e4e327768580ddbeaafa3.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -2,
+          -4
+        ],
+        [
+          1,
+          -5
+        ],
+        [
+          -3,
+          -6
+        ]
+      ],
+      "out": [
+        -5,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "67b0d1d22d1b735f879b2ff1bf5e3c9850d7619b95ad33ef939ce3fc52727c7e.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -4,
+          -5
+        ],
+        [
+          3,
+          -6
+        ],
+        [
+          -1,
+          -2
+        ],
+        [
+          -7,
+          -8
+        ]
+      ],
+      "out": [
+        -9,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "62761cb529c9b62226cd7dd32e0926da8428c83c2b149e3ec0913c192b288a4a.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          2
+        ],
+        [
+          2,
+          -3
+        ],
+        [
+          -1,
+          -6
+        ]
+      ],
+      "out": [
+        7,
+        4
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "d5a7ba12f7fec596ee894e41dc1b525cb7d98035114cf1adba6a62bc5e4d3eb5.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          4
+        ],
+        [
+          -1,
+          -2
+        ],
+        [
+          -5,
+          -7
+        ],
+        [
+          4,
+          8
+        ]
+      ],
+      "out": [
+        -8,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "c510994841965a07f562d8224f431111110bc202b98d2e8fb7abaac9af4f4cfc.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          -4
+        ],
+        [
+          -1,
+          -6
+        ],
+        [
+          -2,
+          5
+        ],
+        [
+          7,
+          -8
+        ]
+      ],
+      "out": [
+        9,
+        4
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "a2c4b7416bbad27d0f40ef9db1e7d7bcd5787157805bc993645a0017366f5227.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          -2,
+          -6
+        ],
+        [
+          -7,
+          8
+        ]
+      ],
+      "out": [
+        8,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "5c23881a9192437c10f13f872429b2e83aa3bc81aac6cf44ed3f66d0d7aad8a6.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -2,
+          -3
+        ],
+        [
+          1,
+          -5
+        ],
+        [
+          -3,
+          -4
+        ]
+      ],
+      "out": [
+        6,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "94ddf49873a9db76b9615c3ce813832b3169f2409e7b04e061a394ab85683cf1.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -3,
+          -4
+        ],
+        [
+          1,
+          -6
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          2,
+          -8
+        ]
+      ],
+      "out": [
+        7,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "1ab8651d29ab4a1a1585bd2d6be240911c1ff1ecc5f021a307ff45023bf9dc21.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          4
+        ],
+        [
+          -2,
+          -5
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "out": [
+        -7,
+        -6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "0a553f0922947777b1a05500516f29c8f64a2e2dfc3c5bdaf0a6579e75aa8300.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          -4
+        ],
+        [
+          3,
+          -5
+        ]
+      ],
+      "out": [
+        -7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "83cd36164e92650a9babfb3dd12cdf1b043e539eda0f9eb0175b2c0885896581.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          -2,
+          3
+        ]
+      ],
+      "out": [
+        -9,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "f441c63fdf2b6995c3e42f6c891b52082f34ff7574e64be4e55c979b4f2b6f14.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          3
+        ],
+        [
+          -2,
+          4
+        ],
+        [
+          4,
+          -5
+        ]
+      ],
+      "out": [
+        -7,
+        -6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "ff5183b580e871b62e86576ebf7174e489923a2c9f701b8b84839b5280c64747.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          4,
+          5
+        ],
+        [
+          -2,
+          6
+        ],
+        [
+          -3,
+          4
+        ],
+        [
+          5,
+          -8
+        ]
+      ],
+      "out": [
+        9,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "b4762a14b17b9d2fd87a980e3e01d2eb87c201305b4215bbdd1bd4270d5eb45b.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -2,
+          -4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          6,
+          -7
+        ],
+        [
+          3,
+          -8
+        ]
+      ],
+      "out": [
+        -9,
+        8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "d8b22dc5522050914aea153d203e6940b0c8d4918dffcadc6b9f676fa4209cec.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          4,
+          5
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -6,
+          8
+        ]
+      ],
+      "out": [
+        -2,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "f2a0ae1c462fbc697352e18c2668f781e09d3a1046d18bda9d135e2394e01ba7.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -2,
+          5
+        ],
+        [
+          -2,
+          3
+        ],
+        [
+          -4,
+          -7
+        ],
+        [
+          -6,
+          8
+        ]
+      ],
+      "out": [
+        -9,
+        -9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "0f78074c0eaf8a8139783f7b9ff67ae7c9be3de79fa1b6bab2b09010e2dcfcd4.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          -3
+        ],
+        [
+          -2,
+          -7
+        ],
+        [
+          -6,
+          8
+        ]
+      ],
+      "out": [
+        8,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "d05c0371bc1baa7a152c2ac0741675b8fa43cced89194840f03236f0b165f4b6.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          -3,
+          -7
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "out": [
+        6,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "a140e2f45730f89b2d4775596dc05592a8b42c05c799f785e05a05fa3bf751f0.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          4
+        ],
+        [
+          -2,
+          -5
+        ],
+        [
+          -3,
+          6
+        ]
+      ],
+      "out": [
+        -6,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "eb8f755f7167dfc751a2e1b0323e93b9dfac1296aa4e4d569ce04018dca08b5b.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -3
+        ],
+        [
+          -4,
+          5
+        ],
+        [
+          -2,
+          -4
+        ]
+      ],
+      "out": [
+        -7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "8f9d9c3bce5c810b79aaf16e16764ae11a3024f7e940925b172c518caccff7d5.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -2,
+          -3
+        ],
+        [
+          -1,
+          -5
+        ],
+        [
+          -3,
+          4
+        ]
+      ],
+      "out": [
+        6,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "5f62d58522278b5d367327054914669afc7448db1f4e624f8477a5b1a764b009.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          4,
+          -5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          -3,
+          6
+        ]
+      ],
+      "out": [
+        -8,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "836360d72b77221bdd8c1f45b847752785ec9507fd21e2d61f9f1edfdcf7ab8c.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -3,
+          -5
+        ],
+        [
+          -1,
+          4
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          -6,
+          -7
+        ]
+      ],
+      "out": [
+        9,
+        8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "c055ba70cce40181353b129813b9993a0a5946f42f6e988120307e5cebb12e36.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -2
+        ],
+        [
+          -1,
+          4
+        ],
+        [
+          -3,
+          -5
+        ],
+        [
+          -7,
+          -8
+        ]
+      ],
+      "out": [
+        9,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "f00f6ee2518a2e5eb4949bfe59a7af8550e425c220fd85d785cbe3bc5f1b5d85.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          4
+        ],
+        [
+          -3,
+          -5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          -6,
+          -7
+        ]
+      ],
+      "out": [
+        9,
+        8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "b202335fd19351bede0d9e46bee5587cacac72453aea7bdc4f9716ded8763ac1.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          -4,
+          6
+        ]
+      ],
+      "out": [
+        5,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "c04f1b6681f6a638f50a4119b0bb3339fa3f1626ea39391fff57dd144610d8af.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -4,
+          -5
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          6,
+          -7
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "out": [
+        9,
+        -8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "2c25c6706fc7246c997cb4beeecfdceef9fd877ea55621c6c30bc61870ca6dff.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -3,
+          4
+        ],
+        [
+          -2,
+          5
+        ],
+        [
+          1,
+          -6
+        ]
+      ],
+      "out": [
+        7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "c4ead7c01a8a53e0617b3159046279c4b78894560251a4f5ccf60c6100143507.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -3,
+          -4
+        ],
+        [
+          1,
+          -6
+        ],
+        [
+          -3,
+          -7
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "out": [
+        7,
+        -9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "853ccd8d217c5e83dff5ad97cc1abdfb66dfded832491252dcd549cdd0ce9c95.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          -3,
+          -4
+        ],
+        [
+          -5,
+          7
+        ],
+        [
+          2,
+          -8
+        ]
+      ],
+      "out": [
+        2,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "509561c4d9f5b98ea1b580a69bdfd184acfa625d6ff91c1a5223d1973e146398.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -2,
+          3
+        ],
+        [
+          -4,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          -7,
+          -8
+        ]
+      ],
+      "out": [
+        8,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "d1f6c67e34e21c797f7bdb0efe96d434c950e64b69ea8b5a3f0196d72cedc42b.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          4,
+          -5
+        ],
+        [
+          -2,
+          3
+        ],
+        [
+          -1,
+          -6
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "out": [
+        9,
+        8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "d64e82a7b5189149997efff5be1f95aa5b131c7a816124b602dfb53c9050de9e.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -2
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          -3,
+          -5
+        ]
+      ],
+      "out": [
+        -7,
+        -6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "8b8f1a134b812069e80e10d2957081ef5a7378d40768e2142665d73269129fb7.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -2
+        ],
+        [
+          4,
+          -5
+        ],
+        [
+          -6,
+          7
+        ],
+        [
+          -3,
+          -6
+        ]
+      ],
+      "out": [
+        -9,
+        8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "c44cfa5ff45a9c7202715781dbc75aa81ac92eaa2e56be52ac8d9cdf9ab37836.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -3
+        ],
+        [
+          -4,
+          -6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          -5,
+          -6
+        ]
+      ],
+      "out": [
+        8,
+        -9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "79ae4fd6e43b831b0046ff3d05f1eca9ba872a6ea2d4e4f35fee3bf30a81629e.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -3,
+          -4
+        ],
+        [
+          -1,
+          5
+        ],
+        [
+          2,
+          -6
+        ]
+      ],
+      "out": [
+        7,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "6877edecd7b6efca713803e43b671f46faa04ce04afa01dc33156d27100dd8d4.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          -4
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          1,
+          -2
+        ]
+      ],
+      "out": [
+        7,
+        -5
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "414cd2ec6485004d53136a0f8cc78a4613cbfb8e96745be8dba276c7dea4938b.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -2
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          -2,
+          8
+        ]
+      ],
+      "out": [
+        6,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "e4b7b08401e1156de9e35967cdd43458b39f06bbae735eecfbee4b2465fe63cc.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -2
+        ],
+        [
+          1,
+          -3
+        ],
+        [
+          -4,
+          -6
+        ]
+      ],
+      "out": [
+        5,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "346236d205ae1b981ed916a12b0b309908fdc7293c121cfdab8c8f5b576a1c47.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -3
+        ],
+        [
+          -5,
+          6
+        ],
+        [
+          -4,
+          -7
+        ],
+        [
+          1,
+          -2
+        ]
+      ],
+      "out": [
+        9,
+        -8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "97516dbe59e9113bc906c739a3275248813671bf5084b58e0d66a81e98c89863.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          -1,
+          -5
+        ]
+      ],
+      "out": [
+        7,
+        -6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "e13701d3c955d2a421e5367a7325669be9b12c1a49237179aff8e85173d7fb9b.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -4,
+          -5
+        ],
+        [
+          3,
+          -6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          -1,
+          -8
+        ]
+      ],
+      "out": [
+        9,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "5482dc26fbb1bc74b90522f7178e9dd040220c5e220fb21bfc9c59ee403c3c63.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          -4
+        ],
+        [
+          -1,
+          -2
+        ],
+        [
+          5,
+          -6
+        ]
+      ],
+      "out": [
+        6,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "35fc96c93ba4338f1a565bfaf8945c4d3b2bd2a2456525904dfa627391092bcd.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -2
+        ],
+        [
+          -2,
+          -6
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          -2,
+          8
+        ]
+      ],
+      "out": [
+        7,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "469705f862f1937108f161ce3cacc073a542599d38390f38e8210025f342a798.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -3
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          -1,
+          -2
+        ]
+      ],
+      "out": [
+        7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "70e19d44608de80c4a3738d3687494ef4f48923f615c9beb319a1ad17d0c0aba.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -3
+        ],
+        [
+          -5,
+          6
+        ],
+        [
+          -4,
+          -7
+        ],
+        [
+          -1,
+          -2
+        ]
+      ],
+      "out": [
+        9,
+        -8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "d80226408982d9e2435cba06a867f13aa1c9c47cc1dcc3e499164d528ded7eab.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -4
+        ],
+        [
+          2,
+          -4
+        ],
+        [
+          -3,
+          5
+        ]
+      ],
+      "out": [
+        -6,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "51727ef8e1ea837e91fec0fb90ea67389e9be0c4756d8e4192aed3e0638efe06.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          -5
+        ],
+        [
+          -3,
+          4
+        ]
+      ],
+      "out": [
+        -6,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "be8152dd21dfa720c188bcd56bb98efedfc0fb70754df6f9ae5e596b6c72f634.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          4
+        ],
+        [
+          -3,
+          6
+        ],
+        [
+          -5,
+          7
+        ],
+        [
+          2,
+          -3
+        ]
+      ],
+      "out": [
+        -9,
+        8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "4fe35929c4690040ceb1f14b14882db7aa1f0b238e71e709aa40a792dd9c5fb0.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          -4
+        ]
+      ],
+      "out": [
+        7,
+        -5
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "d432fec38dd3cb53f35bd0b580caf94a0ec4a1a23292e126c513ceb3a2ade6e3.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          5
+        ],
+        [
+          1,
+          -5
+        ],
+        [
+          4,
+          -6
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "out": [
+        7,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "11e4d854d57e559f445371f70a6afc187c29322bb819af3487ec26588a7ccf2e.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -2,
+          -5
+        ],
+        [
+          -3,
+          -4
+        ],
+        [
+          5,
+          -7
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "out": [
+        8,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "60d7da198d979a6001069db790706c7b25bbd12d98f9ebe9d04e12531e76e5f3.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          -4
+        ],
+        [
+          -3,
+          -4
+        ],
+        [
+          1,
+          -6
+        ],
+        [
+          -5,
+          7
+        ]
+      ],
+      "out": [
+        8,
+        -9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "dbde3746c7df8b645edef2d5a57828ef730e80ad5a3c3d5cdd1cfd81cd48a939.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          -4
+        ],
+        [
+          -2,
+          3
+        ],
+        [
+          -5,
+          -6
+        ]
+      ],
+      "out": [
+        5,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "56460db99bbd2e2beb63fbd206a9c6ba029767aa44dacd19b919fc9f9b265420.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -2
+        ],
+        [
+          -3,
+          -4
+        ],
+        [
+          -6,
+          7
+        ],
+        [
+          -5,
+          8
+        ]
+      ],
+      "out": [
+        8,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "39c086eacc76a755d0a52b4b05628ce3e8051253580ec3015bd34618efc4f09d.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          -5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          -4,
+          7
+        ],
+        [
+          -2,
+          3
+        ]
+      ],
+      "out": [
+        8,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "1cb3bdad049e343c1fd182beb383c0b555d1a1673d2ff7659543161dcf2fae54.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          -3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          -5
+        ]
+      ],
+      "out": [
+        7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "a1a41a15c6bd6b22982f9260b24ba1725d484dd4b3c63be8e32d52e387579225.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          -4
+        ],
+        [
+          1,
+          -6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          2,
+          -8
+        ]
+      ],
+      "out": [
+        7,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "e39e6af2e2ed24c877bbb8f0f1e3d3c43c9ae924c877c592f1749fbc69dfa893.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -3,
+          -4
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          2,
+          -5
+        ]
+      ],
+      "out": [
+        -7,
+        6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "19b56e936a3666d21b9f259929f58b9d747611d2870d1da4ce90ba33b7431a1b.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -2,
+          4
+        ],
+        [
+          -3,
+          6
+        ],
+        [
+          1,
+          -7
+        ],
+        [
+          5,
+          -8
+        ]
+      ],
+      "out": [
+        9,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "efbc14fe6a3160bc69401d1b72728a254d1d83f890317127c87dfcb78b1a92d5.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          -3
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          -1,
+          -6
+        ]
+      ],
+      "out": [
+        6,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "6be72e85be57ead7ca44e2da55db68d717ace25cd91ee1f8515e66f805a7ef7c.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -5
+        ],
+        [
+          -2,
+          -6
+        ],
+        [
+          -3,
+          6
+        ],
+        [
+          -7,
+          -8
+        ]
+      ],
+      "out": [
+        9,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "8973a2dc5e77d697bbdb620f28fdd68ed2e78f6637c684d05aef13f8c354c87a.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -2
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          4,
+          6
+        ]
+      ],
+      "out": [
+        -7,
+        -6
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "4576e39429e515be9ab8797142d15013646d6b8b0d579421551cedf0624ae895.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -4
+        ],
+        [
+          1,
+          -5
+        ],
+        [
+          2,
+          -6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "out": [
+        -9,
+        8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "706333c041075c080917eeb18897425b0f612a26b2cceb9f7e8a85cf84a403c9.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -2,
+          3
+        ],
+        [
+          3,
+          -4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          -2,
+          -8
+        ]
+      ],
+      "out": [
+        -7,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "34119d390c7456144d44bdef7965df919f581175809c943d709146da6e4c2615.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -3
+        ],
+        [
+          -2,
+          -5
+        ],
+        [
+          -5,
+          -6
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "out": [
+        8,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "b24f4e12d9a2b8837623243d250e396a30ec510317c4b6fdd46bc77dc9a15209.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          -5
+        ],
+        [
+          2,
+          -6
+        ],
+        [
+          -4,
+          -7
+        ],
+        [
+          4,
+          -6
+        ]
+      ],
+      "out": [
+        9,
+        8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "24db89337abce804e0d1314e5e476f91d9904ed43c3e96a894d0e1ab155eda41.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          -3
+        ],
+        [
+          -4,
+          5
+        ],
+        [
+          -1,
+          -6
+        ]
+      ],
+      "out": [
+        7,
+        -5
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "1d52e8c5a4e9604c877d5c528feba85ddd240600781e00e95d5b2ebbfabf8f1b.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -4
+        ],
+        [
+          2,
+          -3
+        ],
+        [
+          -5,
+          7
+        ],
+        [
+          6,
+          -8
+        ]
+      ],
+      "out": [
+        9,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "079cbf6006522915afea7008cb87af9629515565ccef2efdd04b32bfde7146ad.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          -4
+        ],
+        [
+          3,
+          -4
+        ]
+      ],
+      "out": [
+        -7,
+        -6
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "901c858c7978908e47b6c7bedefd708689a69918811eb498af7467df3a09065c.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          2,
+          -5
+        ],
+        [
+          1,
+          -4
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          -5,
+          -7
+        ]
+      ],
+      "out": [
+        -8,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "0d01107bc35112dd1924ea3f0002b7d31bb4be488f9aa111eb2cca37ebd1468d.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          4,
+          5
+        ],
+        [
+          -4,
+          -5
+        ],
+        [
+          -2,
+          -3
+        ],
+        [
+          -2,
+          7
+        ]
+      ],
+      "out": [
+        8,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "b6465cc2c80b47b9c09397251627a2a6ae2d0dd3c093f5b62567c182638522bc.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -4
+        ],
+        [
+          -3,
+          6
+        ],
+        [
+          -5,
+          -7
+        ],
+        [
+          -1,
+          -2
+        ]
+      ],
+      "out": [
+        9,
+        -8
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "550fd39315708983c53a61e6227d27cdf251cf5b2ef3ed01d95d065ae131d550.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -2
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          4,
+          -5
+        ]
+      ],
+      "out": [
+        6,
+        -9
+      ]
+    },
+    "score": {
+      "ands": 1407,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "3b556d67b38e0e387dd1a5efc7dd58915f4fc413b5d07789fb06f76d47b1dc9d.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          5
+        ],
+        [
+          -1,
+          -3
+        ],
+        [
+          -5,
+          -7
+        ],
+        [
+          -4,
+          -8
+        ]
+      ],
+      "out": [
+        -1,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "b432ecc20943721bbd40e4172850dce1cd6017e51f1c8906319cd69b576f140f.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          4,
+          -5
+        ],
+        [
+          -1,
+          2
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          -6,
+          -8
+        ]
+      ],
+      "out": [
+        7,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "8f99a1a839622f3874a5a954800a91c6cb350af1341d84c93662e9928095823c.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -4,
+          -5
+        ],
+        [
+          -2,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          -8
+        ]
+      ],
+      "out": [
+        7,
+        8
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "b2822beeed7443ff8144b0697f0ad44a073991346d9c52b2fe38f174312be681.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          2
+        ],
+        [
+          -3,
+          -4
+        ],
+        [
+          -1,
+          7
+        ],
+        [
+          -5,
+          -8
+        ]
+      ],
+      "out": [
+        6,
+        -9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "0d4906fbeac93b200bc37dfd400fe7b644d7f3cfe7098e3450fb94b33b399687.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          3
+        ],
+        [
+          4,
+          -5
+        ],
+        [
+          -2,
+          -7
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "out": [
+        9,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1407,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "c1db777ee6933e1d4a010ca3ca54b26455405e2eadda137272ce3f7a42122d82.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -3,
+          -4
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          -5,
+          -6
+        ]
+      ],
+      "out": [
+        -7,
+        2
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "2f197dca410bb621ab7310d12f7d8006e9a78705256e8110cf695cce973dcc84.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -3,
+          -5
+        ],
+        [
+          1,
+          -6
+        ],
+        [
+          -2,
+          7
+        ],
+        [
+          -6,
+          -8
+        ]
+      ],
+      "out": [
+        -9,
+        4
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "a196991c50d3e2c15b0585d503dda66bd212451caad6d3147ca689df758c445f.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -3
+        ],
+        [
+          -1,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "out": [
+        6,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "340a7cc08cd46f88f64082bf5d961e424ddf9937e10dda467bf8026216182278.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          4,
+          5
+        ],
+        [
+          -1,
+          5
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          -3,
+          6
+        ]
+      ],
+      "out": [
+        7,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "65f70ae038ce9499378fe1cb4095e29609f31929eb5d40bf4703a444e0d794b7.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          3
+        ],
+        [
+          -4,
+          -6
+        ],
+        [
+          4,
+          -5
+        ],
+        [
+          2,
+          -7
+        ]
+      ],
+      "out": [
+        -5,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "04c8fbae08eebcd66c24fde9aea29c89dcc13b35fcbb06ea684ce2cdfa789c1f.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          3,
+          -4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          -7
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "out": [
+        -5,
+        9
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "50ea5d426c4456f200b3fdf43d2f914252a7e1c16bee1d9ff97d08745f32ea41.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          -1,
+          -4
+        ],
+        [
+          -5,
+          -6
+        ],
+        [
+          -3,
+          7
+        ],
+        [
+          2,
+          8
+        ]
+      ],
+      "out": [
+        9,
+        7
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "9cfb7c4f46497ba6e17adb28ff058244bcca9e7a786e249ad7ce909b42455421.aag"
+    }
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          1,
+          -3
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          2,
+          -6
+        ],
+        [
+          2,
+          -6
+        ]
+      ],
+      "out": [
+        9,
+        -7
+      ]
+    },
+    "score": {
+      "ands": 1408,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "f9c92f3019e029806f2bcac8b1078c901e2a01d251550db7c54e6711a89b0d63.aag"
+    }
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "unsat"
+  },
+  {
+    "status": "sat",
+    "expr": {
+      "gates": [
+        [
+          4,
+          5
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          -2,
+          -7
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "out": [
+        9,
+        -6
+      ]
+    },
+    "score": {
+      "ands": 1409,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "file": "c3527bffbf901fd85f0585a74fa25d6ae800f1c13005dbf991c94341f89c4ae3.aag"
+    }
+  }
+]

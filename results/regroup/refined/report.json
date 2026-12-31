@@ -1,0 +1,75 @@
+[
+  {
+    "source": "results/dyck16/refined.aag",
+    "ands": 935,
+    "hits": [
+      {
+        "root": 446,
+        "host": 899,
+        "pair": [
+          1797,
+          1721
+        ],
+        "rest": [
+          1715,
+          29
+        ],
+        "inv": 1,
+        "care": 990,
+        "ands": 934,
+        "depth": 45,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 498,
+        "host": 307,
+        "pair": [
+          252,
+          165
+        ],
+        "rest": [
+          596
+        ],
+        "inv": 0,
+        "care": 696,
+        "ands": 934,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "results/regroup/refined/0.aag",
+    "ands": 934,
+    "hits": [
+      {
+        "root": 322,
+        "host": 807,
+        "pair": [
+          1607,
+          1573
+        ],
+        "rest": [
+          1609,
+          29
+        ],
+        "inv": 1,
+        "care": 990,
+        "ands": 933,
+        "depth": 45,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "results/regroup/refined/1.aag",
+    "ands": 933,
+    "hits": []
+  }
+]

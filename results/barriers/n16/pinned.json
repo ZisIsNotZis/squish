@@ -1,0 +1,154 @@
+{
+  "0": {
+    "pins": 0,
+    "full": {
+      "ands": 45466,
+      "depth": 164,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "trimmed": {
+      "ands": 45466,
+      "depth": 164,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "sha256": "814ed13d09e7eebe2572553032a45aeb23fb2b4e91c2071a7908a400b75ee8cd",
+    "seconds": 1.096107473000302
+  },
+  "1": {
+    "pins": 76,
+    "full": {
+      "ands": 42974,
+      "depth": 164,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "trimmed": {
+      "ands": 42974,
+      "depth": 164,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "sha256": "54daea05fb6e1d6048502abbb37f5749477b147535ae9e7db48b3adef01f5bcd",
+    "seconds": 14.14821867199862
+  },
+  "2": {
+    "pins": 361,
+    "full": {
+      "ands": 43065,
+      "depth": 161,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "trimmed": {
+      "ands": 43064,
+      "depth": 161,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "sha256": "c7fa975f5278001fece2e82a5caffeb80ae2e3648c3900cce6a3fcb9cdd866e6",
+    "seconds": 14.213338331999694
+  },
+  "3": {
+    "pins": 361,
+    "full": {
+      "ands": 43065,
+      "depth": 161,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "trimmed": {
+      "ands": 43064,
+      "depth": 161,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "sha256": "c7fa975f5278001fece2e82a5caffeb80ae2e3648c3900cce6a3fcb9cdd866e6",
+    "seconds": 13.664393670998834
+  },
+  "4": {
+    "pins": 609,
+    "full": {
+      "ands": 42964,
+      "depth": 190,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "trimmed": {
+      "ands": 42962,
+      "depth": 190,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "sha256": "903b70ecb175dd0bafcfce01c2d781bfd2e674394d02afd5128b9cd1d32817ac",
+    "seconds": 14.394415384998865
+  },
+  "5": {
+    "pins": 620,
+    "full": {
+      "ands": 45480,
+      "depth": 196,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "trimmed": {
+      "ands": 45478,
+      "depth": 196,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "sha256": "88ff0a2d6e49aa9da7581851d220bb738f6389f152340c343867ec7b17fff502",
+    "seconds": 14.50107774099888
+  },
+  "6": {
+    "pins": 640,
+    "full": {
+      "ands": 43080,
+      "depth": 193,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "trimmed": {
+      "ands": 43078,
+      "depth": 193,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "sha256": "6369c47a3176b002d936b73e961d11ad4d48320a742292bb521fc58a15a07cd5",
+    "seconds": 15.274603958998341
+  },
+  "7": {
+    "pins": 640,
+    "full": {
+      "ands": 43080,
+      "depth": 193,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "trimmed": {
+      "ands": 43078,
+      "depth": 193,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "sha256": "6369c47a3176b002d936b73e961d11ad4d48320a742292bb521fc58a15a07cd5",
+    "seconds": 13.454346537000674
+  }
+}

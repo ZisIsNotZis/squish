@@ -2,7 +2,7 @@
 # requires-python = ">=3.11,<3.13"
 # dependencies = ["dd==0.6.0"]
 # ///
-"""Check every retained trial on labels and compare both selected nets symbolically."""
+"""Replay retained trials on labels and compare selected nets symbolically."""
 from collections import Counter
 from pathlib import Path
 import json
@@ -11,13 +11,14 @@ from aig import read,verify
 from resub.run import oracle
 
 report={}
-for n,key in [(7,"prefix"),(15,"observable"),(15,"unordered")]:
+for n,keys in [(7,['prefix']),(15,['observable','unordered','paired','refined','shallow','regroup'])]:
     tt=oracle(n)
     stats=Counter()
-    for work in ("multi","residual","exact8","resub"):
+    for work in ("multi","residual","exact8","resub","results/windows","results/regroup"):
         for path in sorted(Path(work).rglob("*.aag")):
-            if int(path.open().readline().split()[2])!=n:
-                continue
+            with path.open() as f:
+                if int(f.readline().split()[2])!=n:
+                    continue
             check=verify(path,n,tt)
             if check["mismatches"]:
                 raise ValueError(path,check)
@@ -26,10 +27,12 @@ for n,key in [(7,"prefix"),(15,"observable"),(15,"unordered")]:
     manager=cudd.BDD()
     manager.declare(*(f"x{i}" for i in range(n)))
     left=evaluate(manager,*read(root/"structured.aag"))
-    right=evaluate(manager,*read(root/(key+".aag")))
-    if left!=right or len(left)!=2*n:
-        raise ValueError(key)
-    report[key]=dict(inputs=1<<n,checked_trials=dict(stats),equal_symbolic_outputs=len(left))
-    del left,right,manager
+    for key in keys:
+        right=evaluate(manager,*read(root/(key+".aag")))
+        if left!=right or len(left)!=2*n:
+            raise ValueError(key)
+        report[key]=dict(inputs=1<<n,checked_trials=dict(stats),equal_symbolic_outputs=len(left))
+        del right
+    del left,manager
 print(report)
 Path("results/audit.json").write_text(json.dumps(report,indent=2))

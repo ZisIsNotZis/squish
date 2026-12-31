@@ -1,0 +1,1335 @@
+{
+  "model_sha256": "85bd16e8a193cff6bc2fe330e96e6dcaf56332c59b05616dd4129a6d5b1e5a08",
+  "numpy": "2.6.0",
+  "template": {
+    "xor_aig_and": 3,
+    "and_aig_and": 1,
+    "half_adder": 4,
+    "full_adder": 9,
+    "scope": "ripple AIG template; no ABC rewriting or global logic sharing",
+    "verification": {
+      "signed_add_cases": 3844,
+      "graph_semantic_cases": 1364,
+      "graph_template_widths": {
+        "1": 3,
+        "2": 10,
+        "3": 19,
+        "4": 28,
+        "5": 37,
+        "6": 46,
+        "7": 55,
+        "8": 64,
+        "9": 73,
+        "10": 82,
+        "11": 91,
+        "12": 100,
+        "13": 109,
+        "14": 118,
+        "15": 127,
+        "16": 136
+      },
+      "verified": true,
+      "scope": "exhaustive signed arithmetic and unshared Graph output semantics/node counts; not global AIG minimality"
+    }
+  },
+  "width_semantics": {
+    "input": "uint8 quantized activation centered by input_zero; every byte in [0,255]",
+    "bitplanes": "eight weight-coefficient planes; they reuse the same centered-input support-sum DAG",
+    "block_subtotal": "signed sum of selected centered uint8 inputs, interval [-zero_point*k,(255-zero_point)*k]",
+    "signed_weight": "weight byte reconstructed as sum(bit0..6 * 2^bit) - bit7 * 128",
+    "sign_extension": "two's-complement operands are sign-extended to exact output interval width; extensions are wires",
+    "bounds": "input-centered absolute value <= 255; global dot bound <= 255*768*255 < 2^31"
+  },
+  "summary": {
+    "8": {
+      "original": {
+        "subset_additions_independent": 426816,
+        "subset_additions_shared": 142272,
+        "block_word_additions": 10455669,
+        "weight_plane_word_additions": 96768,
+        "word_total_independent": 10979253,
+        "word_total_shared": 10694709,
+        "aig_and_total_independent": 1509886395,
+        "aig_and_total_shared": 1483706043
+      },
+      "shuffle": {
+        "subset_additions_independent": 426816,
+        "subset_additions_shared": 142272,
+        "block_word_additions": 10454869,
+        "weight_plane_word_additions": 96768,
+        "word_total_independent": 10978453,
+        "word_total_shared": 10693909,
+        "aig_and_total_independent": 1509763501,
+        "aig_and_total_shared": 1483583149
+      }
+    },
+    "12": {
+      "original": {
+        "subset_additions_independent": 3724126,
+        "subset_additions_shared": 1532750,
+        "block_word_additions": 6964756,
+        "weight_plane_word_additions": 96768,
+        "word_total_independent": 10785650,
+        "word_total_shared": 8594274,
+        "aig_and_total_independent": 1347605618,
+        "aig_and_total_shared": 1135904421
+      },
+      "shuffle": {
+        "subset_additions_independent": 3725120,
+        "subset_additions_shared": 1532999,
+        "block_word_additions": 6964828,
+        "weight_plane_word_additions": 96768,
+        "word_total_independent": 10786716,
+        "word_total_shared": 8594595,
+        "aig_and_total_independent": 1347698475,
+        "aig_and_total_shared": 1135929231
+      }
+    },
+    "16": {
+      "original": {
+        "subset_additions_independent": 9537920,
+        "subset_additions_shared": 6676724,
+        "block_word_additions": 5197657,
+        "weight_plane_word_additions": 96768,
+        "word_total_independent": 14832345,
+        "word_total_shared": 11971149,
+        "aig_and_total_independent": 1687514664,
+        "aig_and_total_shared": 1407596730
+      },
+      "shuffle": {
+        "subset_additions_independent": 9540720,
+        "subset_additions_shared": 6680573,
+        "block_word_additions": 5197639,
+        "weight_plane_word_additions": 96768,
+        "word_total_independent": 14835127,
+        "word_total_shared": 11974980,
+        "aig_and_total_independent": 1687773946,
+        "aig_and_total_shared": 1407969435
+      }
+    }
+  },
+  "layers": [
+    {
+      "node": "Attention_0_quant",
+      "source": "input.8_Attention_0_QuantizeLinear",
+      "weight_sha256": "91d40cb6a52121f27b9640b1ee3434408f550f3ab8f0c8b4457d8e013e639a8f",
+      "input_zero": 184,
+      "shuffle_seed": 1742,
+      "input_abs_bound": 184,
+      "block_widths": {
+        "8": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 71136,
+              "aig_and": 6496704
+            },
+            "shared_qkv": {
+              "subset_nodes": 23712,
+              "aig_and": 2165568
+            },
+            "block_intercombine": {
+              "word_additions": 1741326,
+              "aig_and": 239317719,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2517237
+              },
+              "adder_width_histogram": {
+                "12": 25987,
+                "13": 53063,
+                "14": 105816,
+                "15": 216109,
+                "16": 427798,
+                "17": 838733,
+                "18": 71250,
+                "11": 2552,
+                "10": 18
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 248331660,
+            "aig_and_total_shared": 244000524
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 71136,
+              "aig_and": 6496704
+            },
+            "shared_qkv": {
+              "subset_nodes": 23712,
+              "aig_and": 2165568
+            },
+            "block_intercombine": {
+              "word_additions": 1741081,
+              "aig_and": 239295757,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2517237
+              },
+              "adder_width_histogram": {
+                "12": 26099,
+                "13": 52904,
+                "14": 105764,
+                "15": 215996,
+                "16": 426821,
+                "17": 839520,
+                "18": 71400,
+                "11": 2523,
+                "10": 54
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 248309698,
+            "aig_and_total_shared": 243978562
+          }
+        },
+        "12": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 583972,
+              "aig_and": 56059045
+            },
+            "shared_qkv": {
+              "subset_nodes": 251522,
+              "aig_and": 24227513
+            },
+            "block_intercombine": {
+              "word_additions": 1160749,
+              "aig_and": 159924061,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2517237
+              },
+              "adder_width_histogram": {
+                "13": 35944,
+                "14": 70825,
+                "15": 144943,
+                "16": 286758,
+                "17": 562756,
+                "18": 49835,
+                "12": 9572,
+                "11": 116
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 218500343,
+            "aig_and_total_shared": 186668811
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 584407,
+              "aig_and": 56099935
+            },
+            "shared_qkv": {
+              "subset_nodes": 251657,
+              "aig_and": 24240671
+            },
+            "block_intercombine": {
+              "word_additions": 1160707,
+              "aig_and": 159925009,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2517237
+              },
+              "adder_width_histogram": {
+                "13": 35749,
+                "14": 71015,
+                "15": 144569,
+                "16": 286196,
+                "17": 563378,
+                "18": 49947,
+                "12": 9712,
+                "11": 141
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 218542181,
+            "aig_and_total_shared": 186682917
+          }
+        },
+        "16": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 1399655,
+              "aig_and": 137264771
+            },
+            "shared_qkv": {
+              "subset_nodes": 997533,
+              "aig_and": 98346690
+            },
+            "block_intercombine": {
+              "word_additions": 866282,
+              "aig_and": 119636348,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2517237
+              },
+              "adder_width_histogram": {
+                "13": 25561,
+                "14": 53233,
+                "15": 108870,
+                "16": 215022,
+                "17": 422999,
+                "18": 38976,
+                "12": 1617,
+                "11": 4
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 259418356,
+            "aig_and_total_shared": 220500275
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 1400651,
+              "aig_and": 137364524
+            },
+            "shared_qkv": {
+              "subset_nodes": 997975,
+              "aig_and": 98394391
+            },
+            "block_intercombine": {
+              "word_additions": 866278,
+              "aig_and": 119642644,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2517237
+              },
+              "adder_width_histogram": {
+                "13": 25461,
+                "14": 53445,
+                "15": 108374,
+                "16": 214761,
+                "17": 423440,
+                "18": 39100,
+                "12": 1696,
+                "11": 1
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 259524405,
+            "aig_and_total_shared": 220554272
+          }
+        }
+      }
+    },
+    {
+      "node": "Attention_1_quant",
+      "source": "onnx::Shape_266_Attention_1_QuantizeLinear",
+      "weight_sha256": "a43cba3859784be25e53684961879f21e9fb9762e4fcb275381c3490bd5e337a",
+      "input_zero": 191,
+      "shuffle_seed": 1743,
+      "input_abs_bound": 191,
+      "block_widths": {
+        "8": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 71136,
+              "aig_and": 6496704
+            },
+            "shared_qkv": {
+              "subset_nodes": 23712,
+              "aig_and": 2165568
+            },
+            "block_intercombine": {
+              "word_additions": 1742755,
+              "aig_and": 241380130,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2566368
+              },
+              "adder_width_histogram": {
+                "13": 51495,
+                "14": 98237,
+                "15": 201453,
+                "16": 402369,
+                "17": 800433,
+                "18": 165716,
+                "12": 20887,
+                "11": 2135,
+                "10": 30
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 250443202,
+            "aig_and_total_shared": 246112066
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 71136,
+              "aig_and": 6496704
+            },
+            "shared_qkv": {
+              "subset_nodes": 23712,
+              "aig_and": 2165568
+            },
+            "block_intercombine": {
+              "word_additions": 1742651,
+              "aig_and": 241380368,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2566368
+              },
+              "adder_width_histogram": {
+                "13": 51248,
+                "14": 98744,
+                "15": 201311,
+                "16": 402981,
+                "17": 800438,
+                "18": 165434,
+                "12": 20372,
+                "11": 2111,
+                "10": 12
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 250443440,
+            "aig_and_total_shared": 246112304
+          }
+        },
+        "12": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 622969,
+              "aig_and": 59886871
+            },
+            "shared_qkv": {
+              "subset_nodes": 255875,
+              "aig_and": 24662147
+            },
+            "block_intercombine": {
+              "word_additions": 1160815,
+              "aig_and": 161187565,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2566368
+              },
+              "adder_width_histogram": {
+                "13": 34853,
+                "14": 65692,
+                "15": 135030,
+                "16": 269389,
+                "17": 536043,
+                "18": 113799,
+                "12": 5903,
+                "11": 105,
+                "10": 1
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 223640804,
+            "aig_and_total_shared": 188416080
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 623116,
+              "aig_and": 59904145
+            },
+            "shared_qkv": {
+              "subset_nodes": 255842,
+              "aig_and": 24659648
+            },
+            "block_intercombine": {
+              "word_additions": 1160843,
+              "aig_and": 161202056,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2566368
+              },
+              "adder_width_histogram": {
+                "13": 34765,
+                "14": 65893,
+                "15": 134914,
+                "16": 270021,
+                "17": 536060,
+                "18": 113582,
+                "12": 5523,
+                "11": 85
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 223672569,
+            "aig_and_total_shared": 188428072
+          }
+        },
+        "16": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 1599360,
+              "aig_and": 157669431
+            },
+            "shared_qkv": {
+              "subset_nodes": 1119561,
+              "aig_and": 111004809
+            },
+            "block_intercombine": {
+              "word_additions": 866274,
+              "aig_and": 120563763,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2566368
+              },
+              "adder_width_histogram": {
+                "14": 49582,
+                "15": 101240,
+                "16": 202047,
+                "17": 402270,
+                "18": 87584,
+                "13": 22798,
+                "12": 736,
+                "11": 17
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 280799562,
+            "aig_and_total_shared": 234134940
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 1601015,
+              "aig_and": 157821989
+            },
+            "shared_qkv": {
+              "subset_nodes": 1120746,
+              "aig_and": 111116667
+            },
+            "block_intercombine": {
+              "word_additions": 866269,
+              "aig_and": 120570499,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2566368
+              },
+              "adder_width_histogram": {
+                "14": 49674,
+                "15": 101203,
+                "16": 202403,
+                "17": 402290,
+                "18": 87488,
+                "13": 22568,
+                "12": 639,
+                "11": 4
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 280958856,
+            "aig_and_total_shared": 234253534
+          }
+        }
+      }
+    },
+    {
+      "node": "Attention_2_quant",
+      "source": "onnx::Shape_399_Attention_2_QuantizeLinear",
+      "weight_sha256": "0110e0d96b05d2b4ea0ed3f59584301ebe9f09517a4c6b9205b1f0e66f6e7356",
+      "input_zero": 201,
+      "shuffle_seed": 1744,
+      "input_abs_bound": 201,
+      "block_widths": {
+        "8": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 71136,
+              "aig_and": 6496704
+            },
+            "shared_qkv": {
+              "subset_nodes": 23712,
+              "aig_and": 2165568
+            },
+            "block_intercombine": {
+              "word_additions": 1743405,
+              "aig_and": 243050649,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2584791
+              },
+              "adder_width_histogram": {
+                "12": 20488,
+                "13": 46266,
+                "14": 92727,
+                "15": 190230,
+                "16": 380155,
+                "17": 755022,
+                "18": 256408,
+                "11": 2091,
+                "10": 18
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 252132144,
+            "aig_and_total_shared": 247801008
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 71136,
+              "aig_and": 6496704
+            },
+            "shared_qkv": {
+              "subset_nodes": 23712,
+              "aig_and": 2165568
+            },
+            "block_intercombine": {
+              "word_additions": 1743127,
+              "aig_and": 243003211,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2584791
+              },
+              "adder_width_histogram": {
+                "12": 20195,
+                "13": 46363,
+                "14": 92627,
+                "15": 190578,
+                "16": 380882,
+                "17": 754409,
+                "18": 255922,
+                "11": 2125,
+                "10": 26
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 252084706,
+            "aig_and_total_shared": 247753570
+          }
+        },
+        "12": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 641780,
+              "aig_and": 61730747
+            },
+            "shared_qkv": {
+              "subset_nodes": 257309,
+              "aig_and": 24803540
+            },
+            "block_intercombine": {
+              "word_additions": 1160823,
+              "aig_and": 162249978,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2584791
+              },
+              "adder_width_histogram": {
+                "13": 31302,
+                "14": 62085,
+                "15": 127274,
+                "16": 254482,
+                "17": 505488,
+                "18": 174529,
+                "12": 5569,
+                "11": 94
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 226565516,
+            "aig_and_total_shared": 189638309
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 642604,
+              "aig_and": 61807657
+            },
+            "shared_qkv": {
+              "subset_nodes": 257472,
+              "aig_and": 24818922
+            },
+            "block_intercombine": {
+              "word_additions": 1160834,
+              "aig_and": 162244778,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2584791
+              },
+              "adder_width_histogram": {
+                "12": 5437,
+                "13": 31450,
+                "14": 61938,
+                "15": 127603,
+                "16": 254978,
+                "17": 505033,
+                "18": 174318,
+                "11": 76,
+                "10": 1
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 226637226,
+            "aig_and_total_shared": 189648491
+          }
+        },
+        "16": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 1707806,
+              "aig_and": 168501665
+            },
+            "shared_qkv": {
+              "subset_nodes": 1182769,
+              "aig_and": 117353590
+            },
+            "block_intercombine": {
+              "word_additions": 866282,
+              "aig_and": 121357373,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2584791
+              },
+              "adder_width_histogram": {
+                "13": 20375,
+                "14": 46454,
+                "15": 95356,
+                "16": 191005,
+                "17": 379269,
+                "18": 133182,
+                "12": 630,
+                "11": 11
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 292443829,
+            "aig_and_total_shared": 241295754
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 1710235,
+              "aig_and": 168739327
+            },
+            "shared_qkv": {
+              "subset_nodes": 1185557,
+              "aig_and": 117631292
+            },
+            "block_intercombine": {
+              "word_additions": 866276,
+              "aig_and": 121351382,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2584791
+              },
+              "adder_width_histogram": {
+                "13": 20236,
+                "14": 46430,
+                "15": 95732,
+                "16": 191242,
+                "17": 379043,
+                "18": 132954,
+                "12": 638,
+                "11": 1
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 292675500,
+            "aig_and_total_shared": 241567465
+          }
+        }
+      }
+    },
+    {
+      "node": "Attention_3_quant",
+      "source": "onnx::Shape_532_Attention_3_QuantizeLinear",
+      "weight_sha256": "48135c00252b8de52bb13c97f036d820af78353b2445939c6396712226fe5cdc",
+      "input_zero": 195,
+      "shuffle_seed": 1745,
+      "input_abs_bound": 195,
+      "block_widths": {
+        "8": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 71136,
+              "aig_and": 6496704
+            },
+            "shared_qkv": {
+              "subset_nodes": 23712,
+              "aig_and": 2165568
+            },
+            "block_intercombine": {
+              "word_additions": 1743286,
+              "aig_and": 242074615,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2575899
+              },
+              "adder_width_histogram": {
+                "12": 20315,
+                "13": 51288,
+                "14": 97788,
+                "15": 195257,
+                "16": 390977,
+                "17": 780438,
+                "18": 205121,
+                "11": 2080,
+                "10": 22
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 251147218,
+            "aig_and_total_shared": 246816082
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 71136,
+              "aig_and": 6496704
+            },
+            "shared_qkv": {
+              "subset_nodes": 23712,
+              "aig_and": 2165568
+            },
+            "block_intercombine": {
+              "word_additions": 1743144,
+              "aig_and": 242060505,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2575899
+              },
+              "adder_width_histogram": {
+                "12": 20264,
+                "13": 51058,
+                "14": 97799,
+                "15": 195345,
+                "16": 391604,
+                "17": 779466,
+                "18": 205505,
+                "11": 2084,
+                "10": 19
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 251133108,
+            "aig_and_total_shared": 246801972
+          }
+        },
+        "12": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 634444,
+              "aig_and": 61012681
+            },
+            "shared_qkv": {
+              "subset_nodes": 256768,
+              "aig_and": 24750610
+            },
+            "block_intercombine": {
+              "word_additions": 1160876,
+              "aig_and": 161613983,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2575899
+              },
+              "adder_width_histogram": {
+                "13": 34726,
+                "14": 65403,
+                "15": 130731,
+                "16": 261626,
+                "17": 522582,
+                "18": 140237,
+                "12": 5497,
+                "11": 74
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 225202563,
+            "aig_and_total_shared": 188940492
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 634554,
+              "aig_and": 61021908
+            },
+            "shared_qkv": {
+              "subset_nodes": 256843,
+              "aig_and": 24757696
+            },
+            "block_intercombine": {
+              "word_additions": 1160879,
+              "aig_and": 161619638,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2575899
+              },
+              "adder_width_histogram": {
+                "13": 34473,
+                "14": 65501,
+                "15": 130753,
+                "16": 262266,
+                "17": 521829,
+                "18": 140537,
+                "12": 5437,
+                "11": 83
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 225217445,
+            "aig_and_total_shared": 188953233
+          }
+        },
+        "16": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 1664137,
+              "aig_and": 164131264
+            },
+            "shared_qkv": {
+              "subset_nodes": 1157237,
+              "aig_and": 114785711
+            },
+            "block_intercombine": {
+              "word_additions": 866281,
+              "aig_and": 120879175,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2575899
+              },
+              "adder_width_histogram": {
+                "13": 22647,
+                "14": 49213,
+                "15": 97978,
+                "16": 196350,
+                "17": 392062,
+                "18": 107493,
+                "12": 538
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 287586338,
+            "aig_and_total_shared": 238240785
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 1663089,
+              "aig_and": 164028525
+            },
+            "shared_qkv": {
+              "subset_nodes": 1156993,
+              "aig_and": 114761752
+            },
+            "block_intercombine": {
+              "word_additions": 866278,
+              "aig_and": 120880855,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2575899
+              },
+              "adder_width_histogram": {
+                "13": 22415,
+                "14": 49257,
+                "15": 98146,
+                "16": 196603,
+                "17": 391534,
+                "18": 107741,
+                "12": 582
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 287485279,
+            "aig_and_total_shared": 238218506
+          }
+        }
+      }
+    },
+    {
+      "node": "Attention_4_quant",
+      "source": "onnx::Shape_665_Attention_4_QuantizeLinear",
+      "weight_sha256": "da38b58c80443194f715d386f9164665af945e1bf9f4330b2a039e2a80fc3696",
+      "input_zero": 214,
+      "shuffle_seed": 1746,
+      "input_abs_bound": 214,
+      "block_widths": {
+        "8": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 71136,
+              "aig_and": 6641856
+            },
+            "shared_qkv": {
+              "subset_nodes": 23712,
+              "aig_and": 2213952
+            },
+            "block_intercombine": {
+              "word_additions": 1742396,
+              "aig_and": 244291370,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2587203
+              },
+              "adder_width_histogram": {
+                "13": 46968,
+                "14": 88917,
+                "15": 178305,
+                "16": 360623,
+                "17": 716451,
+                "18": 333302,
+                "12": 17099,
+                "11": 716,
+                "10": 15
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 253520429,
+            "aig_and_total_shared": 249092525
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 71136,
+              "aig_and": 6641856
+            },
+            "shared_qkv": {
+              "subset_nodes": 23712,
+              "aig_and": 2213952
+            },
+            "block_intercombine": {
+              "word_additions": 1742447,
+              "aig_and": 244265168,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2587203
+              },
+              "adder_width_histogram": {
+                "12": 17466,
+                "13": 46959,
+                "14": 89344,
+                "15": 178095,
+                "16": 360767,
+                "17": 716308,
+                "18": 332723,
+                "11": 744,
+                "10": 41
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 253494227,
+            "aig_and_total_shared": 249066323
+          }
+        },
+        "12": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 619301,
+              "aig_and": 60734792
+            },
+            "shared_qkv": {
+              "subset_nodes": 255531,
+              "aig_and": 25113972
+            },
+            "block_intercombine": {
+              "word_additions": 1160755,
+              "aig_and": 163151935,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2587203
+              },
+              "adder_width_histogram": {
+                "13": 30870,
+                "14": 59537,
+                "15": 119284,
+                "16": 241575,
+                "17": 479909,
+                "18": 226182,
+                "12": 3381,
+                "11": 16,
+                "10": 1
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 226473930,
+            "aig_and_total_shared": 190853110
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 619068,
+              "aig_and": 60711042
+            },
+            "shared_qkv": {
+              "subset_nodes": 255472,
+              "aig_and": 25107685
+            },
+            "block_intercombine": {
+              "word_additions": 1160716,
+              "aig_and": 163121305,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2587203
+              },
+              "adder_width_histogram": {
+                "13": 31213,
+                "14": 59720,
+                "15": 119380,
+                "16": 241525,
+                "17": 479877,
+                "18": 225580,
+                "12": 3408,
+                "11": 13
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 226419550,
+            "aig_and_total_shared": 190816193
+          }
+        },
+        "16": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 1578198,
+              "aig_and": 158282958
+            },
+            "shared_qkv": {
+              "subset_nodes": 1106561,
+              "aig_and": 111568646
+            },
+            "block_intercombine": {
+              "word_additions": 866268,
+              "aig_and": 122025366,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2587203
+              },
+              "adder_width_histogram": {
+                "14": 44372,
+                "15": 89410,
+                "16": 181365,
+                "17": 360033,
+                "18": 171949,
+                "13": 18881,
+                "12": 258
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 282895527,
+            "aig_and_total_shared": 236181215
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 1576068,
+              "aig_and": 158076942
+            },
+            "shared_qkv": {
+              "subset_nodes": 1105856,
+              "aig_and": 111502106
+            },
+            "block_intercombine": {
+              "word_additions": 866271,
+              "aig_and": 122006559,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2587203
+              },
+              "adder_width_histogram": {
+                "13": 19100,
+                "14": 44496,
+                "15": 89595,
+                "16": 181351,
+                "17": 359816,
+                "18": 171615,
+                "12": 298
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 282670704,
+            "aig_and_total_shared": 236095868
+          }
+        }
+      }
+    },
+    {
+      "node": "Attention_5_quant",
+      "source": "onnx::Shape_798_Attention_5_QuantizeLinear",
+      "weight_sha256": "010674068fa1e0f4c598b0ea8a630eb05009c1304c1a34c7bb45c2610f7a11ae",
+      "input_zero": 220,
+      "shuffle_seed": 1747,
+      "input_abs_bound": 220,
+      "block_widths": {
+        "8": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 71136,
+              "aig_and": 6641856
+            },
+            "shared_qkv": {
+              "subset_nodes": 23712,
+              "aig_and": 2213952
+            },
+            "block_intercombine": {
+              "word_additions": 1742501,
+              "aig_and": 245080739,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2589147
+              },
+              "adder_width_histogram": {
+                "12": 17152,
+                "13": 42046,
+                "14": 89072,
+                "15": 173176,
+                "16": 347023,
+                "17": 696796,
+                "18": 376507,
+                "11": 697,
+                "10": 32
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 254311742,
+            "aig_and_total_shared": 249883838
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 71136,
+              "aig_and": 6641856
+            },
+            "shared_qkv": {
+              "subset_nodes": 23712,
+              "aig_and": 2213952
+            },
+            "block_intercombine": {
+              "word_additions": 1742419,
+              "aig_and": 245067319,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2589147
+              },
+              "adder_width_histogram": {
+                "12": 17211,
+                "13": 42278,
+                "14": 88336,
+                "15": 173537,
+                "16": 346728,
+                "17": 697130,
+                "18": 376370,
+                "11": 806,
+                "10": 23
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 254298322,
+            "aig_and_total_shared": 249870418
+          }
+        },
+        "12": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 621660,
+              "aig_and": 60969963
+            },
+            "shared_qkv": {
+              "subset_nodes": 255745,
+              "aig_and": 25135120
+            },
+            "block_intercombine": {
+              "word_additions": 1160738,
+              "aig_and": 163663352,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2589147
+              },
+              "adder_width_histogram": {
+                "13": 27591,
+                "14": 59688,
+                "15": 116055,
+                "16": 232454,
+                "17": 466658,
+                "18": 254918,
+                "12": 3357,
+                "11": 16,
+                "10": 1
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 227222462,
+            "aig_and_total_shared": 191387619
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 621371,
+              "aig_and": 60941081
+            },
+            "shared_qkv": {
+              "subset_nodes": 255713,
+              "aig_and": 25131902
+            },
+            "block_intercombine": {
+              "word_additions": 1160849,
+              "aig_and": 163679276,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2589147
+              },
+              "adder_width_histogram": {
+                "13": 27627,
+                "14": 59376,
+                "15": 116119,
+                "16": 232239,
+                "17": 467030,
+                "18": 254910,
+                "12": 3510,
+                "11": 38
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 227209504,
+            "aig_and_total_shared": 191400325
+          }
+        },
+        "16": {
+          "original": {
+            "independent_qkv": {
+              "subset_nodes": 1588764,
+              "aig_and": 159371553
+            },
+            "shared_qkv": {
+              "subset_nodes": 1113063,
+              "aig_and": 112244262
+            },
+            "block_intercombine": {
+              "word_additions": 866270,
+              "aig_and": 122410352,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2589147
+              },
+              "adder_width_histogram": {
+                "13": 16493,
+                "14": 44364,
+                "15": 86972,
+                "16": 174487,
+                "17": 350063,
+                "18": 193588,
+                "12": 303
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 284371052,
+            "aig_and_total_shared": 237243761
+          },
+          "shuffle": {
+            "independent_qkv": {
+              "subset_nodes": 1589662,
+              "aig_and": 159457357
+            },
+            "shared_qkv": {
+              "subset_nodes": 1113446,
+              "aig_and": 112277945
+            },
+            "block_intercombine": {
+              "word_additions": 866267,
+              "aig_and": 122412698,
+              "weight_plane_recombine": {
+                "word_additions": 16128,
+                "aig_and": 2589147
+              },
+              "adder_width_histogram": {
+                "13": 16722,
+                "14": 43844,
+                "15": 87206,
+                "16": 174317,
+                "17": 350264,
+                "18": 193601,
+                "12": 313
+              },
+              "ordering": "blocks ascending; per output and weight bitplane"
+            },
+            "aig_and_total_independent": 284459202,
+            "aig_and_total_shared": 237279790
+          }
+        }
+      }
+    }
+  ]
+}
