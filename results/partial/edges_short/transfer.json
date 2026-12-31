@@ -1,0 +1,17 @@
+{
+  "root": 592,
+  "expr": [
+    40,
+    1445,
+    155,
+    0,
+    0
+  ],
+  "score": {
+    "ands": 926,
+    "depth": 37,
+    "assignments": 32768,
+    "mismatches": 21,
+    "first": 5954
+  }
+}

@@ -8,7 +8,7 @@ from run import oracle
 from aig import Graph, read, tables, verify, sweep
 
 
-def scan(g, outputs, early=False, limit=None, shard=0, parts=1):
+def scan(g, outputs, early=False, limit=None, shard=0, parts=1, partial=False):
     n = len(g.inputs)
     mask, inputs = tables(n)
     gates = dict(enumerate(g.nodes, n+1))
@@ -72,9 +72,22 @@ def scan(g, outputs, early=False, limit=None, shard=0, parts=1):
             care |= get(o) ^ values[o]
         on, off = care & values[2*root], care & values[2*root+1]
         pool = (1 << (2*root if early else len(values))) - 1
-        for j in changed.union(cascade):
+        for j in changed if partial else changed.union(cascade):
             pool &= ~(3 << (2*j))
 
+        # A reused internal signal retains its entire fan-in inside the
+        # removable cone. Count the union, even for reconvergent paths.
+        keep = {}
+        if partial:
+            cone = set(cascade)
+            for i in sorted(cone):
+                a,b = gates[i]
+                keep[i] = (1 << i) | keep.get(a//2,0) | keep.get(b//2,0)
+        def fits(pins,cost):
+            live = 0
+            for pin in pins:
+                live |= keep.get(pin//2,0)
+            return len(cascade)-live.bit_count()-cost
         def match():
             stats['roots'] += 1
             wire = next(select(pool,on,off),None)
@@ -86,9 +99,10 @@ def scan(g, outputs, early=False, limit=None, shard=0, parts=1):
             phases = [(on,off),(off,on)]
             for p,(pos,neg) in enumerate(phases):
                 for a in select(pool,pos,0):
-                    b = next(select(pool & ((1<<a)-1),pos,neg & values[a]),None)
-                    if b is not None:
-                        return [a,b,p]
+                    if partial and fits([a],1)<=0:continue
+                    for b in select(pool & ((1<<a)-1),pos,neg & values[a]):
+                        if not partial or fits([a,b],1)>0:
+                            return [a,b,p]
             if len(cascade)<3:
                 return
             stats['two'] += 1
@@ -96,24 +110,27 @@ def scan(g, outputs, early=False, limit=None, shard=0, parts=1):
                 seen = set()
                 for a in select(pool,pos,0):
                     rest = neg & values[a]
-                    if rest in seen or rest == neg:
+                    retained = keep.get(a//2,0)
+                    if partial and retained.bit_count()+2>=len(cascade):continue
+                    key = (rest,retained) if partial else rest
+                    if key in seen or rest == neg:
                         continue
                     if limit and len(seen)>=limit:
                         stats['truncated'] += 1
                         break
-                    seen.add(rest)
+                    seen.add(key)
                     stats['remainders'] += 1
                     for inv,(ones,zeros) in enumerate(((pos,rest),(rest,pos))):
                         for b in select(pool,ones,0):
                             left = zeros & values[b]
                             if left == zeros:
                                 continue
-                            c = next(select(pool & ((1<<b)-1),ones,left),None)
-                            if c is not None:
-                                return [a,b,c,inv,p]
+                            for c in select(pool & ((1<<b)-1),ones,left):
+                                if not partial or fits([a,b,c],2)>0:
+                                    return [a,b,c,inv,p]
         result = match()
         if result:
-            hits.append(dict(root=root,expr=result,care=care.bit_count(),saved=len(cascade)-len(result)//2))
+            hits.append(dict(root=root,expr=result,care=care.bit_count(),saved=fits(result[:1+len(result)//2],len(result)//2)))
     return dict(stats=dict(stats),hits=hits)
 
 
@@ -143,10 +160,10 @@ def replace(g,outputs,edits):
     return sweep(h,[copy(o) for o in outputs])
 
 
-def parallel(g,outputs,early,limit):
+def parallel(g,outputs,early,limit,partial=False):
     workers = 10
     with mp.Pool(workers) as pool:
-        parts = pool.starmap(scan,[(g,outputs,early,limit,i,workers) for i in range(workers)])
+        parts = pool.starmap(scan,[(g,outputs,early,limit,i,workers,partial) for i in range(workers)])
     hits = [hit for part in parts for hit in part['hits']]
     return dict(stats=dict(sum((Counter(p['stats']) for p in parts),Counter())),
                 hits=sorted(hits,key=lambda h:-h['root']))

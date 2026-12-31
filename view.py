@@ -63,7 +63,8 @@ def package(n):
     else:
         stages.append("round0_compress")
     if n==16:
-        other="edges_short" if cert["best"]=="edges" else "edges"
+        stages.extend(["edges_short","edges","partial_mid"])
+        other="partial_short"
         stages.append(other)
     stages.append(cert["best"])
     comparison = None

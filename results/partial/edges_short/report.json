@@ -1,0 +1,171 @@
+[
+  {
+    "source": "results/dyck16/edges_short.aag",
+    "start": {
+      "ands": 928,
+      "depth": 37,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "outside": {
+      "stats": {
+        "roots": 928,
+        "one": 415,
+        "two": 269,
+        "remainders": 57341
+      },
+      "hits": [
+        {
+          "root": 483,
+          "expr": [
+            421,
+            41,
+            0
+          ],
+          "care": 1379,
+          "saved": 1
+        }
+      ]
+    },
+    "search": {
+      "stats": {
+        "roots": 928,
+        "one": 415,
+        "two": 269,
+        "remainders": 57625
+      },
+      "hits": [
+        {
+          "root": 837,
+          "expr": [
+            1780,
+            1660,
+            1200,
+            1,
+            0
+          ],
+          "care": 2059,
+          "saved": 1
+        },
+        {
+          "root": 487,
+          "expr": [
+            973,
+            421,
+            41,
+            1,
+            0
+          ],
+          "care": 1429,
+          "saved": 1
+        },
+        {
+          "root": 483,
+          "expr": [
+            421,
+            41,
+            0
+          ],
+          "care": 1379,
+          "saved": 1
+        }
+      ]
+    },
+    "seconds": 36.63,
+    "trials": [
+      {
+        "root": 837,
+        "accepted": true,
+        "ands": 927,
+        "depth": 37,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 487,
+        "accepted": true,
+        "ands": 926,
+        "depth": 42,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      {
+        "root": 483,
+        "accepted": false,
+        "ands": 926,
+        "depth": 42,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "results/partial/edges_short/1.aag",
+    "start": {
+      "ands": 926,
+      "depth": 42,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "search": {
+      "stats": {
+        "roots": 926,
+        "one": 415,
+        "two": 269,
+        "remainders": 57137
+      },
+      "hits": [
+        {
+          "root": 592,
+          "expr": [
+            40,
+            1443,
+            155,
+            0,
+            0
+          ],
+          "care": 1366,
+          "saved": 1
+        }
+      ]
+    },
+    "seconds": 36.091,
+    "trials": [
+      {
+        "root": 592,
+        "accepted": true,
+        "ands": 925,
+        "depth": 42,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    ]
+  },
+  {
+    "source": "results/partial/edges_short/2.aag",
+    "start": {
+      "ands": 925,
+      "depth": 42,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "search": {
+      "stats": {
+        "roots": 925,
+        "one": 414,
+        "two": 267,
+        "remainders": 56689
+      },
+      "hits": []
+    },
+    "seconds": 35.868,
+    "trials": []
+  }
+]

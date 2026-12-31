@@ -1,0 +1,73 @@
+[
+  {
+    "edit": {
+      "root": 483,
+      "expr": [
+        421,
+        41,
+        0
+      ],
+      "care": 1379,
+      "saved": 1
+    },
+    "score": {
+      "ands": 927,
+      "depth": 42,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "remaining": {
+      "stats": {
+        "roots": 927,
+        "one": 415,
+        "two": 269,
+        "remainders": 56993
+      },
+      "hits": [
+        {
+          "root": 592,
+          "expr": [
+            40,
+            1443,
+            155,
+            0,
+            0
+          ],
+          "care": 1366,
+          "saved": 1
+        }
+      ]
+    }
+  },
+  {
+    "edit": {
+      "root": 592,
+      "expr": [
+        40,
+        1443,
+        155,
+        0,
+        0
+      ],
+      "care": 1366,
+      "saved": 1
+    },
+    "score": {
+      "ands": 926,
+      "depth": 42,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    "remaining": {
+      "stats": {
+        "roots": 926,
+        "one": 414,
+        "two": 267,
+        "remainders": 56548
+      },
+      "hits": []
+    }
+  }
+]

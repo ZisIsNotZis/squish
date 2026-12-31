@@ -11,10 +11,10 @@ from aig import read,verify
 from resub.run import oracle
 
 report={}
-for n,keys in [(7,['prefix']),(15,['observable','unordered','paired','refined','shallow','regroup','edges','edges_short'])]:
+for n,keys in [(7,['prefix']),(15,['observable','unordered','paired','refined','shallow','regroup','edges','edges_short','partial','partial_mid','partial_short'])]:
     tt=oracle(n)
     stats=Counter()
-    for work in ("multi","residual","exact8","resub","results/windows","results/regroup","results/edges"):
+    for work in ("multi","residual","exact8","resub","results/windows","results/regroup","results/edges","results/partial"):
         for path in sorted(Path(work).rglob("*.aag")):
             with path.open() as f:
                 if int(f.readline().split()[2])!=n:
