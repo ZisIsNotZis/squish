@@ -31,9 +31,9 @@ def solve(t,n,need):
 
 if __name__=='__main__':
     variant=sys.argv[1] if len(sys.argv)>1 else 'mixed'
-    mode={'mixed':False,'cofactor':True,'polar':'polar'}[variant]
+    mode={'mixed':False,'cofactor':True,'polar':'polar','cover':'cover','pin':'pin'}[variant]
     goal=int(sys.argv[2]) if len(sys.argv)>2 else 42
-    assert goal in (42,43)
+    assert goal in range(42,48)
     with tempfile.TemporaryDirectory() as d:
         exe=Path(d)/'closure'
         subprocess.run(['g++','-std=c++17','-O3',ROOT/'closure.cpp','-o',exe],check=True)

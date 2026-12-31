@@ -24,6 +24,49 @@ def polar(rows,j):
         if not pairs:return False
     return True
 
+def cover(rows,j,pin=False):
+    """Rule out routing all changes through exposed successors of one h."""
+    outputs=targets(rows)
+    pairs=restrict(list(zip(*outputs)),j)
+    cols=[list(zip(*branch)) for branch in pairs]
+    direct={k for side in cols for k,c in enumerate(side) if len(set(c))==1}
+    active={r for r,(a,b) in enumerate(zip(*pairs))
+            if a!=b and all(a[k]==b[k] for k in direct)}
+    if not active:return False
+    # Work on the original row order, including both phases of all pins.
+    n=len(rows).bit_length()-1
+    wires=[tuple(bool((r>>i)&1) for r in range(len(rows))) for i in range(n)]+outputs
+    for on in (0,1):
+        if pin:
+            blocked=set()
+            offcols=cols[1-on]
+            for k in direct:
+                wire=offcols[k]
+                other=[c for l,c in enumerate(offcols) if k!=l]
+                other.extend(tuple((r>>i)&1 for r in range(len(wire))) for i in range(n-1))
+                if len(set(wire))==1 or any(len({a^b for a,b in zip(wire,c)})==1 for c in other):
+                    blocked.add(k)
+            active={r for r,(a,b) in enumerate(zip(*pairs))
+                    if a!=b and all(a[k]==b[k] for k in blocked)}
+        remaining=active.copy()
+        for k,y in enumerate(outputs):
+            if k in direct:continue
+            seen={cols[on][k][r] for r in active}
+            if len(seen)!=1:continue
+            phase=next(iter(seen))
+            for i,z in enumerate(wires):
+                if i==k+n:continue
+                # At h=0 the second pin must reproduce the signed output.
+                off=(1-on)<<j
+                flip=z[off]^y[off]^phase
+                if all((w^flip)==(v^phase) if ((r>>j)&1)!=on
+                       else not (v^phase) or (w^flip)
+                       for r,(v,w) in enumerate(zip(y,z))):
+                    remaining={r for r in remaining if cols[0][k][r]==cols[1][k][r]}
+                    break
+        if not remaining:return False
+    return True
+
 def verify_proof(path,solver=None,*,strong=False):
     if not __debug__:raise RuntimeError('assertions required')
     labels=(ROOT.parent/'models/dyck/oracle16.txt').read_text().splitlines()
@@ -45,7 +88,7 @@ def verify_proof(path,solver=None,*,strong=False):
             return 1+visit(restrict(rows,j)[b],node['child'])
         if 'children' in node:
             j=node['variable']
-            assert len(node['children'])==2 and (polar(rows,j) if strong else inspect(rows,j))
+            assert len(node['children'])==2 and (cover(rows,j,strong=='pin') if strong in ('cover','pin') else polar(rows,j) if strong else inspect(rows,j))
             return 2+min(visit(b,c) for b,c in zip(restrict(rows,j),node['children']))
         for j,b in node.get('path',[]):
             assert b in (0,1)
@@ -75,4 +118,8 @@ def verified(path=ROOT/'adaptive.json',*,strong=False):
 if __name__=='__main__':
     strong='--strong' in sys.argv or '--polar' in sys.argv
     path=ROOT/('polar.json' if '--polar' in sys.argv else 'cofactor.json' if strong else 'mixed.json' if '--mixed' in sys.argv else 'adaptive.json')
+    for variant in ('cover','pin'):
+        if '--'+variant in sys.argv:
+            strong=variant
+            path=ROOT/(variant+sys.argv[sys.argv.index('--'+variant)+1]+'.json')
     print(verify_proof(path,strong=strong) if '--python' in sys.argv else verified(path,strong=strong))

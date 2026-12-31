@@ -1,0 +1,6645 @@
+{
+ "variable": 14,
+ "children": [
+  {
+   "variable": 13,
+   "children": [
+    {
+     "variable": 12,
+     "children": [
+      {
+       "variable": 11,
+       "children": [
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 6,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 6,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "single": [
+                6,
+                1
+               ],
+               "child": {
+                "variable": 5,
+                "children": [
+                 {
+                  "single": [
+                   4,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 },
+                 {
+                  "single": [
+                   4,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                ]
+               }
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "variable": 11,
+       "children": [
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 6,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   4,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  3,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 7,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 6,
+               "children": [
+                {
+                 "single": [
+                  5,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "variable": 12,
+     "children": [
+      {
+       "variable": 11,
+       "children": [
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 6,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   4,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 6,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 7,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "variable": 11,
+       "children": [
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   4,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 7,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  3,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 7,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "variable": 13,
+   "children": [
+    {
+     "variable": 12,
+     "children": [
+      {
+       "variable": 11,
+       "children": [
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 6,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 6,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "variable": 11,
+       "children": [
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 6,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   4,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 6,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "variable": 12,
+     "children": [
+      {
+       "variable": 11,
+       "children": [
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 6,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   4,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 4,
+               "children": [
+                {
+                 "single": [
+                  6,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   2,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  3,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 6,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    3,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  0
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 7,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "variable": 11,
+       "children": [
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 7,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "variable": 10,
+         "children": [
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   5,
+                   1
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          },
+          {
+           "variable": 9,
+           "children": [
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    4,
+                    1
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            },
+            {
+             "variable": 8,
+             "children": [
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  2,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              },
+              {
+               "variable": 7,
+               "children": [
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                },
+                {
+                 "single": [
+                  4,
+                  1
+                 ],
+                 "child": {
+                  "single": [
+                   3,
+                   0
+                  ],
+                  "child": {
+                   "single": [
+                    2,
+                    0
+                   ],
+                   "child": {
+                    "cost": 3
+                   }
+                  }
+                 }
+                }
+               ]
+              }
+             ]
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

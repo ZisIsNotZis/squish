@@ -42,6 +42,32 @@ def split(n,rows,j,*,cofactor=False):
     mandatory=int(bool(changed & ~direct))
     # Keep only pairs on which every changing output changes both ways
     # across the retained set. Unchanged columns impose no constraint.
+    if cofactor in ('cover','pin'):
+        def uncovered(side):
+            same,off=branches[side],branches[1-side]
+            free=basis(n-1)[2]
+            active=changed & ~direct
+            if cofactor=='pin':
+                active=changed
+                for i,(a,b) in enumerate(zip(same,off)):
+                    if b in (0,half) or (a in (0,half) and
+                        (b in free or any(k!=i and v in (b,half^b) for k,v in enumerate(off)))):
+                        active &= ~(a^b)
+            missing=active
+            for i,(a,b) in enumerate(zip(same,off)):
+                if not ((a^b)&missing):continue
+                if a & active and ~a & active:continue
+                # Orient the target as ~h & z. On the off branch z
+                # must equal the target. A hidden z costs an extra gate.
+                neg=half if a & active else 0
+                y,z=a^neg,b^neg
+                if (z in free and not y & ~z) or any(
+                    k!=i and ((v==z and not y & ~same[k]) or
+                              (v==half^z and not y & same[k]))
+                    for k,v in enumerate(off)):
+                    missing &= ~(a^b)
+            return bool(missing)
+        return [normalize(n-1,b) for b in branches],mandatory,int(mandatory and all(map(uncovered,(0,1)))),count
     if cofactor=='polar':
         # If only one hidden child h exists, h is forced to zero
         # on one entire branch. On live pairs h must toggle.

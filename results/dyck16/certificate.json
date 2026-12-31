@@ -1330,10 +1330,10 @@
       "sha256": "7602bd588b25359a3216ed522f9a3dfd94bb8b304d6bf8ad7792c6886d86cb60"
     }
   },
-  "lower": 42,
+  "lower": 44,
   "elimination_bound": 39,
   "nontrivial_outputs": 21,
-  "hidden_bound": 21,
+  "hidden_bound": 23,
   "best": "regroup",
   "task_errors": 1865,
   "first_errors": [
