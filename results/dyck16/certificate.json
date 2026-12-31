@@ -1,0 +1,1322 @@
+{
+  "oracle_sha256": "7ab04656adbb44939ed352a0cf41f8e22accbad1dc269f86eba5798a55f48098",
+  "stages": {
+    "control_PT00": {
+      "ands": 1754,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "b2ec2035581ad11c30c63401f89c94ed1c05a2f172c64e6f3f57eaef221584a2"
+    },
+    "control_PT00_sat": {
+      "ands": 1410,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "b9107ae90fef517992a803458d0c3b025b1bde70642d26768dbd33d61bbb1e03"
+    },
+    "control_PT01": {
+      "ands": 2198,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "38e0e2b1c05d8c111f76414f731607beb2549ef76d941b4aa7e9379c05855e23"
+    },
+    "control_PT01_sat": {
+      "ands": 1670,
+      "depth": 27,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "a35e4ad40cb78a9edcc79244c1b783f561c841a7f626fe8b88043b6cddf9a3fa"
+    },
+    "control_PT02": {
+      "ands": 2106,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "028752ae6eb2e281ff4af1a7a1f2dae3a0ed49463ab3ab3df31f74fb7c66dbaf"
+    },
+    "control_PT02_sat": {
+      "ands": 1620,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "34d970493112a4313e1fba4174e8463278b9ce9eb2beee6827e89c7ae37d1559"
+    },
+    "control_PT10": {
+      "ands": 1750,
+      "depth": 36,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "6f4283b46782f0b8fe34bddf5b88beb923255df112885a07294e12927fd4c3b1"
+    },
+    "control_PT10_sat": {
+      "ands": 1315,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "823203333619d3927c5e50865bdd6e6aab0220a79d5aed31a8a32934171dc7af"
+    },
+    "control_PT11": {
+      "ands": 2340,
+      "depth": 36,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "5b5cda0f379e91960912700d22268d72490389947e32599269f50f1a2f5fb84d"
+    },
+    "control_PT11_sat": {
+      "ands": 1705,
+      "depth": 27,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "8ee36cf2f9793debe6815a93a552939c6941f82dd362a595166e5b69e85f9cfc"
+    },
+    "control_PT12": {
+      "ands": 2143,
+      "depth": 36,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "541c38c29ad785ab10067ac28238cbeaecf0bde8f5811041a6bc19552b11cc4f"
+    },
+    "control_PT12_sat": {
+      "ands": 1554,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "7c73db38471d4814fbafaafc72f116817d2e9b6c99057dc0edae51b81205d84f"
+    },
+    "control_PV00": {
+      "ands": 1506,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "b2ccb0bc0ea580023749eb4e493cf792054a2bef12a0364bc21a53e1b2e7deee"
+    },
+    "control_PV00_sat": {
+      "ands": 1240,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "936042b37fc7837cd131a08c3a15a4ad803ed3051e36e66b458a1cce003785ee"
+    },
+    "control_PV01": {
+      "ands": 2682,
+      "depth": 32,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "ea1671264a2b6cbd6347ee96f58c50bea027316143bb3c6904816106df94e740"
+    },
+    "control_PV01_sat": {
+      "ands": 1680,
+      "depth": 27,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "dccf0ac5c8d974e3f72b19b8fac1b9717b4db01c4c106ca945b3bea90ae21c0d"
+    },
+    "control_PV02": {
+      "ands": 2034,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "a2a1064fc8cb06e91825e3b87b8142ea64c87df871abcf864607eef6bf38bf8d"
+    },
+    "control_PV02_sat": {
+      "ands": 1540,
+      "depth": 27,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "955f387e0f1928fec5ba8dac1a9154b63a7001ff749f033c28519121fde9044c"
+    },
+    "control_PV10": {
+      "ands": 1613,
+      "depth": 36,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "aea3cdbf2bdf1f6c6c3a776d709e519e45f48345c9c403756be95dfe5276080e"
+    },
+    "control_PV10_sat": {
+      "ands": 1236,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "8f27e6b250db2991fdc2d94868dde5ecc75abc8845a9f2aef4c94c3cd1b34dbf"
+    },
+    "control_PV11": {
+      "ands": 2780,
+      "depth": 36,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "9d7c962878c3a5602fe98d152c12e0dc88869379fda752e72a00bd97580acb0d"
+    },
+    "control_PV11_sat": {
+      "ands": 1694,
+      "depth": 27,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "7e95592551eeb39623de54b7b8d0694a99a693259fae79da6c5069b44f2afccf"
+    },
+    "control_PV12": {
+      "ands": 2106,
+      "depth": 36,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "a3a12d57fe12103fbb4079af95e60661e58aee1e8b83b40b040ae8006fdbb67b"
+    },
+    "control_PV12_sat": {
+      "ands": 1531,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "bb5de0757f8ab743fcd7a0c46c6a4589336bd72d4d9c30b6ed1f71f30c1b74e9"
+    },
+    "control_TV00": {
+      "ands": 1734,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "19f317fdb2e15d40d2964b8ceb7d6fa8ab07aecf7bae789378b153d69d11d8ff"
+    },
+    "control_TV00_sat": {
+      "ands": 1385,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "457eb8cf37e8f06740fa9dbccac95aa206c69ea56ef6c124d68b8e45ba2b241e"
+    },
+    "control_TV01": {
+      "ands": 2071,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "2c3c05c4a1a968e126424fc060303a383dbe4573d7e28f01c8af7311cafa2015"
+    },
+    "control_TV01_sat": {
+      "ands": 1543,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "8f33b3a5e5c9ed8ccec9eb284f700245d79113041c79ece131a674cbf0384702"
+    },
+    "control_TV02": {
+      "ands": 2049,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "dae2c07f47cb2863371328065de29b73ac5ca7fb6bd03bf04ac856dd0645b736"
+    },
+    "control_TV02_sat": {
+      "ands": 1541,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "5720de150d0efe1ed63fb7db269585287191d8c7a2487aee4c626dbd252622e9"
+    },
+    "control_TV10": {
+      "ands": 1733,
+      "depth": 36,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "a9ec361c3293149db2cfaf34f540e6a9d5a4bb3f9caa0b800f1f7ec1de293424"
+    },
+    "control_TV10_sat": {
+      "ands": 1302,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "74db23b5227bcbd73624c02ecb20449b14303b2e01b85315c86e7a1f158c2567"
+    },
+    "control_TV11": {
+      "ands": 2238,
+      "depth": 36,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "92dca17cf627945328eea3cf2e6bc9ae5c55a4d2b334ec26001f924c67007789"
+    },
+    "control_TV11_sat": {
+      "ands": 1656,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "c2ad2ad3f8e7ffcb5e97935e0e83bf51c7c8cab25d7ce7c477eb66b096499a86"
+    },
+    "control_TV12": {
+      "ands": 2103,
+      "depth": 36,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "a30aea922689f5c620e25a653aaffdc76d035c172920b78d8bc5369292776d0b"
+    },
+    "control_TV12_sat": {
+      "ands": 1552,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "fa92da1e0b607b6569af00568e5a732a2fd8cd438d8b60047c35b28b3256ba5c"
+    },
+    "delta_backward": {
+      "ands": 1750,
+      "depth": 36,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "3dcaee46d94e296edf3caa48383862249cb985ee1be576679f8037374fbfce97"
+    },
+    "delta_backward_sat": {
+      "ands": 1316,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "59e5830944bec219e7ec5f4a6180b9ebdc73530417f1ea5413b03c85069d49d3"
+    },
+    "delta_forward": {
+      "ands": 2388,
+      "depth": 36,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "9ac6717fa28d64f90c9693971e7dc66036bb7dcbaff0a0b6240446cda483b9f5"
+    },
+    "delta_forward_sat": {
+      "ands": 1724,
+      "depth": 26,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "2d69e99327be13c8897bae204ae47290f273d25659fe9b2db726ea63c34cb311"
+    },
+    "fold": {
+      "ands": 445102,
+      "depth": 171,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "87a3dab65333d04144f7feeb5b7eb1888dfadb219b3a2fdb1261afa6d6ee0e37"
+    },
+    "head": {
+      "ands": 369172,
+      "depth": 168,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "f6fcd7e23500f8f2a0ab108c1550cb1335599ff27a326b862dcebe7983674091"
+    },
+    "layer": {
+      "ands": 368098,
+      "depth": 168,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "7279d6397e9c489ba38946f9e995718e407d9f15f7985fde387b806e03251772"
+    },
+    "llm": {
+      "ands": 2340,
+      "depth": 36,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "5b5cda0f379e91960912700d22268d72490389947e32599269f50f1a2f5fb84d"
+    },
+    "llm_sat": {
+      "ands": 1705,
+      "depth": 27,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "8ee36cf2f9793debe6815a93a552939c6941f82dd362a595166e5b69e85f9cfc"
+    },
+    "local": {
+      "ands": 131600,
+      "depth": 131,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "5e462e9457039aebfb480ef893f86cf0926a087e992d613a03dd9ff848d45d5d"
+    },
+    "natural": {
+      "ands": 2572,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "83fb26edf3935daa6e3fed5ca255ff95f59834b4d1c8612253801e0bd84b1b7f"
+    },
+    "natural_abc": {
+      "ands": 2064,
+      "depth": 26,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "4f03ecbff356a272ab8b08622bf43d5d6da70fd27e356b2d4842b4587422f1fc"
+    },
+    "natural_sat": {
+      "ands": 1768,
+      "depth": 20,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "f019f72c5ee13579e01ffce55e3df96cc5d8d154258560303e9416d1b061bd46"
+    },
+    "natural_sat_exact": {
+      "ands": 1779,
+      "depth": 20,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "cb0ed50b038536a0bfda7e33c5bf3c362b5a94e40554827f8bca636db86bd85a"
+    },
+    "observable": {
+      "ands": 959,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "b669764b3275aa83ed7af0141deb1bd9c712cc6bc4a32a485b7d411133158a31"
+    },
+    "raw": {
+      "ands": 915165,
+      "depth": 240,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "0d5769f1d00e0d02ac31f8854a79edef4c5fff2fba3405500b66574610383149"
+    },
+    "raw_local": {
+      "ands": 131600,
+      "depth": 131,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "5e462e9457039aebfb480ef893f86cf0926a087e992d613a03dd9ff848d45d5d"
+    },
+    "raw_sat": {
+      "ands": 64424,
+      "depth": 216,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "7495785a03fb4416fb466bcab3c8ce294613aae56c9e85af7c5da391e0376e8b"
+    },
+    "reverse": {
+      "ands": 1754,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "b2ec2035581ad11c30c63401f89c94ed1c05a2f172c64e6f3f57eaef221584a2"
+    },
+    "reverse_sat": {
+      "ands": 1410,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "b9107ae90fef517992a803458d0c3b025b1bde70642d26768dbd33d61bbb1e03"
+    },
+    "reverse_sat_exact": {
+      "ands": 1423,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "989d766f7e6b4b99565cfbbd88f654c67fb943e4c7e328051ffc06e884e0f66f"
+    },
+    "round0_compress": {
+      "ands": 1151,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "b94769acf5d4b7c97325ed4b87b48039c5249373d5a112e66b5075240e0ca06d"
+    },
+    "round0_cut": {
+      "ands": 1245,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "052834a37af75cb676b08aeede7b742f908cb32d36b46a865e9f75f9bbdf9820"
+    },
+    "round0_dc": {
+      "ands": 1162,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "97fdbc28d4e619dfd52908390bf1da372632fa8b0b527fb4fd3a20531d672a5d"
+    },
+    "round0_gia": {
+      "ands": 1431,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "8be11068827c8973fe1b34050807a06be6f60903d4d41dde07e40c4eb00fa2d8"
+    },
+    "round0_resub": {
+      "ands": 1180,
+      "depth": 27,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "f20a47b3b1bf488967edae8bcbf372c41846efbaf6a983857598e57e21f1281c"
+    },
+    "round10_compress": {
+      "ands": 1076,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "db11f431c343f95e4bbb43c92f2dc6a68fc12a9a35454cbdb9dad5334205c458"
+    },
+    "round10_cut": {
+      "ands": 1090,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "7ecfe21802978444f03a61469a05430bba3145672c9082ba33cc60c7a1c11c21"
+    },
+    "round10_dc": {
+      "ands": 1075,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "bd32b6bc26257044793dd85e57c57f4ed1f77f1cdce4a2ba7fce0faa621cf446"
+    },
+    "round10_gia": {
+      "ands": 1271,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "2728cdeba4ccb1acd2fe5e71116ad2da44103ca12fecd868e42c4462de019e49"
+    },
+    "round10_resub": {
+      "ands": 1076,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "045ea101919fb26bfe67dfc186a9bec0ac066afb110e9d691dd91c115b1bf058"
+    },
+    "round11_compress": {
+      "ands": 1073,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "a22d95529759872d0e264e935ac009ac20d30ebbab8e69ed20e9986554e7814b"
+    },
+    "round11_cut": {
+      "ands": 1087,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "9e4917b2141113e7928c0efd1f97299c8059b93706582680d97e0f66a84826b5"
+    },
+    "round11_dc": {
+      "ands": 1075,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "42bc75ce809028fab93411a85c6aed1e3c53fec681d6278eac825d6f5dd144dd"
+    },
+    "round11_gia": {
+      "ands": 1287,
+      "depth": 27,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "0d547461f5640633d959aebed2f0e9060f8c3e3a7a9a3685fd69ad463557edc7"
+    },
+    "round11_resub": {
+      "ands": 1073,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "2aa3d103c8478a44d6202ce9e8f040f63ddcc4be003f13118557a7448e166095"
+    },
+    "round12_compress": {
+      "ands": 1072,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "2429d3235add38b8c5307cb38e03b17ba8cff4db0202a48e7e2eeec36d0ad540"
+    },
+    "round12_cut": {
+      "ands": 1086,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "718928171b663a184c5c9f1aaa032e1842e6dc30577fc2f2d9512b7fe5db6124"
+    },
+    "round12_dc": {
+      "ands": 1072,
+      "depth": 31,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "c72a3083e15b6a075784df860ecee5a53bf66fee626bdac9c7578cf66ce06b15"
+    },
+    "round12_gia": {
+      "ands": 1284,
+      "depth": 26,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "7202591f97525bad1f86c7cbcd48f5f8ab4b0438782efb8662a46b8d82e56691"
+    },
+    "round12_resub": {
+      "ands": 1072,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "22d936c268ef66972bdd42f2286646e186ef433cfc6d2626387c31e08fa17b4a"
+    },
+    "round13_compress": {
+      "ands": 1072,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "4db8842b611f607cb03fdc60262ec3534b0d67e165c8c27be895d901aacb335e"
+    },
+    "round13_cut": {
+      "ands": 1083,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "d1309f03494f65e17f8e177fd115f38a104741077c9f521c7eac4c96a946a590"
+    },
+    "round13_dc": {
+      "ands": 1071,
+      "depth": 31,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "d7c13cccde94b4364bed6a321649562381365700c809a637b571cfd71505d8bc"
+    },
+    "round13_gia": {
+      "ands": 1304,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "cc7076d3ff4bdd60b1442149ed21b1ba07f94db13c505e6061b424b97e6bb5c5"
+    },
+    "round13_resub": {
+      "ands": 1072,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "ea7561b4b032d453a11d76eb6868dc6e26ffec01dbafedd6275fce600b4e6e31"
+    },
+    "round14_compress": {
+      "ands": 1070,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "66e25e9516cad8536f17c210323712cb68396c1134d88850d9c7b8d1e62f87e0"
+    },
+    "round14_cut": {
+      "ands": 1081,
+      "depth": 31,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "66f83909d7bd8b46a361af81054eb8fdde4d8cd64afe043637b290158f0289a3"
+    },
+    "round14_dc": {
+      "ands": 1071,
+      "depth": 31,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "8311a49c13ced39f3ca5a426a41c5c825a98e144808a7033cd5aa67340bf0e2b"
+    },
+    "round14_gia": {
+      "ands": 1299,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "9c84954770c183c07de5ed5b51aba840bafb8147d21f18e6b384af2c235a49d9"
+    },
+    "round14_resub": {
+      "ands": 1071,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "44af41dc18d3a8d4f54a61a62fe1e036813c267f2b67bf70a15cc8218c34fd72"
+    },
+    "round15_compress": {
+      "ands": 1068,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "6498665caba26f8aa01d592f9a2a0bf3c236d1a61217212aa39a367350a5387c"
+    },
+    "round15_cut": {
+      "ands": 1082,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "e2367ece30d3dd96c3c94abe40c6494d51ba6e169acfdf5ce4740a26b2663087"
+    },
+    "round15_dc": {
+      "ands": 1070,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "cae3981c233c320ebea5d50633c856fc19aacd9713b138d3be356c3fb9f7ec86"
+    },
+    "round15_gia": {
+      "ands": 1312,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "b367d217941329590501e53f7247736c28a4eeea2028dde45086296a81cb805d"
+    },
+    "round15_resub": {
+      "ands": 1069,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "eb009b705628bea6ba63d1b1df9f948990f78344b666294ef2bb553bf1648039"
+    },
+    "round16_compress": {
+      "ands": 1068,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "3d4a3d5e85d8f97779d70d5a4e4d9cc71929acdbc27a71ba0fb79364059caf62"
+    },
+    "round16_cut": {
+      "ands": 1078,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "571abe049aeaccacb59c55559336634c29fc2e201a0f256d5aa7c2b0e265416e"
+    },
+    "round16_dc": {
+      "ands": 1068,
+      "depth": 31,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "5c5c35e0d5a10fccaf790693c8a016580c31c061b9531aa877fada9245981f03"
+    },
+    "round16_gia": {
+      "ands": 1278,
+      "depth": 26,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "06aec522865fbe82a719d32a01df9b5ac670a40354c614c82f258fddae085fe7"
+    },
+    "round16_resub": {
+      "ands": 1068,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "6922ffb4109366a470c8170c1e83899b7d07f587a98b5a761961aeeea5964534"
+    },
+    "round1_compress": {
+      "ands": 1127,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "b86dd5b5c80b25851614cbb5d6c5f0705640b581f9f50dca3ae2cb8fd6f9f0fd"
+    },
+    "round1_cut": {
+      "ands": 1163,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "59a04cd11f45a328e8ecc45a0d7b683abecf72ac5720873540a17f4963f53875"
+    },
+    "round1_dc": {
+      "ands": 1116,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "8bfcfd63522a584c82dea97b491aa7ce3bf95fc00f8b181b6947b5fbe5961221"
+    },
+    "round1_gia": {
+      "ands": 1358,
+      "depth": 31,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "adc6887fab78203b61106f14cd7c3fc6f223e836c0af466f98e81199c6d54aa8"
+    },
+    "round1_resub": {
+      "ands": 1138,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "3a68d6b57d5f06961e2057c7d9edb8085a93bb02e5ae110fe89efe000390293e"
+    },
+    "round2_compress": {
+      "ands": 1101,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "40fce62c15a65f9bbd89d8254bee0f48baec7e91b49b66a07e7223abf78b332e"
+    },
+    "round2_cut": {
+      "ands": 1129,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "9566af80aedba27120db9fef0a9b824bd26b794add28b7d4455bbd123fbb09c1"
+    },
+    "round2_dc": {
+      "ands": 1106,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "519cbbb22d77fef683419fec182ee8cc7089c881b7b5ff40be5b79536ee86c5d"
+    },
+    "round2_gia": {
+      "ands": 1363,
+      "depth": 31,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "3073a0de09e8d14b8e62c0abd72ab1ed9135483fae7c722d251724af31095feb"
+    },
+    "round2_resub": {
+      "ands": 1106,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "40d9872037e07e41fcff15b525b75919f8a326c3a3ac0ca4732d95fd861159a1"
+    },
+    "round3_compress": {
+      "ands": 1095,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "8c2dd954e1123eaed6124c540b8ef321aa576a4855b848b8541421e08e55be72"
+    },
+    "round3_cut": {
+      "ands": 1118,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "8d768d7e688f008971ec5e23da6e864a207f33f48e51d0159f4d5c993c8ed546"
+    },
+    "round3_dc": {
+      "ands": 1093,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "dee4be5fe266e5583c1fecfeb051245c4a41dbd0f60656077c52d4ef63470d49"
+    },
+    "round3_gia": {
+      "ands": 1298,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "c9db2f0c90f97ba4b653c1257e0855ba0dc4552ce66c804a2e0650749200ee9a"
+    },
+    "round3_resub": {
+      "ands": 1099,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "88c8c53bbe70c4231bcbfb5029a28f36309bc638833a96c8d96883bfce5e8fea"
+    },
+    "round4_compress": {
+      "ands": 1090,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "e04deba5b3f5f498fda8689fbf83ea5c95d1e1d1653a1a881faf7f8b8d7ad4d9"
+    },
+    "round4_cut": {
+      "ands": 1107,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "3aefe6e6f09e781215be0d5d0e810737381c42382272f75ee6be3a3e90d4f976"
+    },
+    "round4_dc": {
+      "ands": 1091,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "352c7a25cae7dc4e8788c889152d2f163d69f73d0a29b0508421e0ff05211e7e"
+    },
+    "round4_gia": {
+      "ands": 1305,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "55bba34c537cb1508042ee4c5088136537e728c6348f11285e00191e457c32a9"
+    },
+    "round4_resub": {
+      "ands": 1091,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "064f9e000820abe91d93815e8bb70217a80c96bec0957b91077dcf340fb614b3"
+    },
+    "round5_compress": {
+      "ands": 1085,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "839fb230575b98f6bfad99a80bac83d19beb5e397a9b01ff9419dc3c76f0ff6a"
+    },
+    "round5_cut": {
+      "ands": 1106,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "acfbf3f5b7e71665f5d8a5db7b736319e35994109bd06bf9d67e70f6d773548b"
+    },
+    "round5_dc": {
+      "ands": 1090,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "652dbd49b7f496a894b0907b4511e5649925ded281cb65a8a90f8e04da5eb128"
+    },
+    "round5_gia": {
+      "ands": 1297,
+      "depth": 27,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "297dc1e96393e27dd8017b112ae8cbe025cbf4e288a4069141bfd49d5877c395"
+    },
+    "round5_resub": {
+      "ands": 1088,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "d089d13f1d5d30bfdd83f665163f0368720f50d318bdd501d81886931b90f670"
+    },
+    "round6_compress": {
+      "ands": 1085,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "4a81a4f7e801267266241c7a85b867962c2a15192ce76e0ce77b3b3752d43470"
+    },
+    "round6_cut": {
+      "ands": 1100,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "b859292006a869402c511a3780228de185b98e49e6d51084a7a03c1420512889"
+    },
+    "round6_dc": {
+      "ands": 1084,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "6541d44508b2efd3e6577c40631992044b0106a365ab2966c90c638f2c4aa605"
+    },
+    "round6_gia": {
+      "ands": 1308,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "40d347182ea742d1d246bfaa61260404e1e98d419db73bf67c2a94fb1b5a5877"
+    },
+    "round6_resub": {
+      "ands": 1083,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "5dfbc0f15e3d0d4298f4281d9406fb11461681a2b1d204377fcdad3e267dcb5a"
+    },
+    "round7_compress": {
+      "ands": 1079,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "88059f08da253af95f60ae5db12f4ffc2e982b79f480131955d0a573724d0ef0"
+    },
+    "round7_cut": {
+      "ands": 1098,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "7ac7c801e96ae6a86bd83ae2e973a10f83d6cec98ff918305b8fe78d678046ab"
+    },
+    "round7_dc": {
+      "ands": 1083,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "f7b7c8b0623cbf549e62f5b2becdcad33cf417ce24e6a70bd0301f507a1fb6a1"
+    },
+    "round7_gia": {
+      "ands": 1331,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "eec4be4fdea2e565733943e5fefe4b05b24cb0b1982d7908811b6114230bdffb"
+    },
+    "round7_resub": {
+      "ands": 1080,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "becc869b463f8d5a401a14271f0a447eaf98cf446206cba4aa6110728ff793b2"
+    },
+    "round8_compress": {
+      "ands": 1078,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "8bfedcef133cd62b5569dad913ab18f7e5ba3c26f09410997234de4c9d6388b8"
+    },
+    "round8_cut": {
+      "ands": 1095,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "8c97da417ec84ccabe0470bee9dc24c8cbd28637d10e08fc9b831a5d4faa4acc"
+    },
+    "round8_dc": {
+      "ands": 1078,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "fead195f3587cb545dc5beddeb4cc0102d792c0835330de3f605a58766bb926a"
+    },
+    "round8_gia": {
+      "ands": 1286,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "eeede0df2e33b1749eb8417614e5cdc43b68814fca307fc7da62bcefcc5548f0"
+    },
+    "round8_resub": {
+      "ands": 1079,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "5a50fbae1121fe457a88cc9bc8630cda58178685499aaceae2f02489be8be45e"
+    },
+    "round9_compress": {
+      "ands": 1076,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "6c2b469565663e83ccfeab4b2b3739148dc5f630851f6ba8b42acc3603c75e9f"
+    },
+    "round9_cut": {
+      "ands": 1091,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "aacd4b1c26a146382b381cb9708c06f451595422c273686f4af1d665b17b6624"
+    },
+    "round9_dc": {
+      "ands": 1076,
+      "depth": 32,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "8c7f91deea43c25d762080451c22fc2659d4e9f2bfa0aa9766fb0d1f56bc9452"
+    },
+    "round9_gia": {
+      "ands": 1313,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "53865571a245f9b95de33207bd5328bf9e018d6cd31382db0900ec9018145dda"
+    },
+    "round9_resub": {
+      "ands": 1076,
+      "depth": 30,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "df17cacc8fd573b93f4f45ffa389a47bde377d716f623f1e8d9f4b6c17c3ab9b"
+    },
+    "sat": {
+      "ands": 64424,
+      "depth": 216,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "7495785a03fb4416fb466bcab3c8ce294613aae56c9e85af7c5da391e0376e8b"
+    },
+    "sift0": {
+      "ands": 1749,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "60a01b5125ee13c23834d39311d2611825341b831abe972699f3f0bbadfb63ac"
+    },
+    "sift0_sat": {
+      "ands": 1406,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "4fa5823d444458e91a91e7332a5ecc5f4dcb8efa8f10992a015e130bb683d3c4"
+    },
+    "sift1": {
+      "ands": 1749,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "ee492555f43db73d94b7ede2ced71d985fb87b41bc2734a87d456ddc82ebd6b5"
+    },
+    "sift1_sat": {
+      "ands": 1396,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "96341606b96057e9f6ec816d8caa9f6daa942d7063ae6f70ba6410cd073b97ed"
+    },
+    "sift2": {
+      "ands": 1749,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "145f5ce7393060be8c3e6d48d9bd7974ca9bf0fafaa0a1c748d403f5dd197b44"
+    },
+    "sift2_sat": {
+      "ands": 1398,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "a66c4eb129261e58fb243776d336438b18bf414c9402f06ca5d7edfd5c714e5d"
+    },
+    "sift3": {
+      "ands": 1749,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "27296b6206da125e7915c2913ce2f51035158db70c55ac74241c7da5fd494a65"
+    },
+    "sift3_sat": {
+      "ands": 1410,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "87f3e9ea42ec0514680790adb97b43e3f240e51e89ff51fcefb7002dc48792e3"
+    },
+    "sift4": {
+      "ands": 1749,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "24a5213fd1442db891fa7b996d0f2aab0598b955dca018bdb8d520f0b9b0c9cb"
+    },
+    "sift4_sat": {
+      "ands": 1402,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "f4cfba7a82bc05d6a9131ccf32498ac832289e2020ed3d494de3196d3a6c528b"
+    },
+    "sift5": {
+      "ands": 1749,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "ecef9f996186b551b73c9067acb3784f800fa365fc86e88c2c29310a13e3949c"
+    },
+    "sift5_sat": {
+      "ands": 1390,
+      "depth": 26,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "dcf018f664db3b72f9e85d2b9bd9b7a3d2b47b749c7b995c3c72a92d4e30111e"
+    },
+    "sift6": {
+      "ands": 1749,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "40934c93e3694dcfe84da2eea0a9f8f0f81cdf597fd58b2ebf36cd046f813e18"
+    },
+    "sift6_sat": {
+      "ands": 1402,
+      "depth": 25,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "56633c9b1e60abae4cb57fd2891f8c72bcd50206c485bbcc9e5dd76f11ad9a03"
+    },
+    "sift7": {
+      "ands": 1749,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "0d2311a1d141f5da1be5ac774179bd6b57d32d744526ace4b7d79797854b50bf"
+    },
+    "sift7_sat": {
+      "ands": 1396,
+      "depth": 27,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "2ea0610e4b4d0fd372fc3cc8c3e3b7345e393ebf035cf71165aa099127856714"
+    },
+    "structured": {
+      "ands": 367575,
+      "depth": 168,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "b808a683a72c2e5debcae1648334d63ca2f6844ac2225dfd222f1b175f8116fd"
+    },
+    "token": {
+      "ands": 379276,
+      "depth": 168,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "60daf2cf1be27832389875d9f11e8a95eef86896157db12c33e8fa361a48f60f"
+    }
+  },
+  "lower": 36,
+  "elimination_bound": 36,
+  "nontrivial_outputs": 21,
+  "hidden_bound": 15,
+  "best": "observable",
+  "task_errors": 1865,
+  "first_errors": [
+    [
+      120,
+      [
+        "PPPPPTFFFFFFFFF",
+        "PPPPPTFFFFFFPFP"
+      ]
+    ],
+    [
+      248,
+      [
+        "PPPPPTFFFFFFFFF",
+        "PPPPPTFFFFFFFFP"
+      ]
+    ],
+    [
+      376,
+      [
+        "PPPPPTFFFFFFFFF",
+        "PPPPPTFFFFFFPFP"
+      ]
+    ]
+  ]
+}

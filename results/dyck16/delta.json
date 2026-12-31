@@ -1,0 +1,37 @@
+{
+  "delta_forward": {
+    "ands": 2388,
+    "depth": 36,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  "delta_forward_sat": {
+    "ands": 1724,
+    "depth": 26,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  "delta_backward": {
+    "ands": 1750,
+    "depth": 36,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  "delta_backward_sat": {
+    "ands": 1316,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  "uncorrected_ideal": {
+    "ands": 217,
+    "depth": 34,
+    "assignments": 32768,
+    "mismatches": 1865,
+    "first": 120
+  }
+}

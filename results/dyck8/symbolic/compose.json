@@ -1,0 +1,37 @@
+{
+  "model_sha256": "ab1d28c281ffd19cb180f4069d8ace7176de93287d0b4608f83bebbea8bbb900",
+  "python": "3.12.16 (main, Nov 11 2026, 00:15:59) [Clang 23.1.3 ]",
+  "cudd": "3.0.0",
+  "compose_s": 0.3850114310043864,
+  "direct": {
+    "ands": 36,
+    "sha256": "973f1df2a92a4744a23d6a8ed89680436ca56fa6451bce0a89de525cc80c615c",
+    "all_output_roots_equal": true
+  },
+  "corrected": {
+    "ands": 45,
+    "sha256": "32ae6a0db633f659a9e35f8cfadca5093771492c2d7ee03b53407498973fbea2",
+    "all_output_roots_equal": true
+  },
+  "cpu_process_peak_KiB": 79248,
+  "total_s": 0.4119298920049914,
+  "stats": {
+    "n_vars": 7,
+    "n_nodes": 26,
+    "peak_nodes": 27594,
+    "peak_live_nodes": 1580,
+    "reordering_time": 0.0,
+    "n_reorderings": 0,
+    "mem": 17723016.0,
+    "unique_size": 9216,
+    "unique_used_fraction": 0.8208550347222222,
+    "expected_unique_used_fraction": 0.8252229017002861,
+    "cache_size": 262144,
+    "cache_used_fraction": 0.3757896423339844,
+    "cache_lookups": 325922.0,
+    "cache_hits": 194067.0,
+    "cache_insertions": 131900.0,
+    "cache_collisions": 14428.0,
+    "cache_deletions": 82157.0
+  }
+}

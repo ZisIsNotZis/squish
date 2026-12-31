@@ -1,0 +1,7 @@
+# Machine-generated, reproducible circuits and exhaustive proof payloads.
+*.aag -diff
+*.smt2 -diff
+results/**/*.svg -diff
+results/**/*.control -diff
+models/dyck/oracle*.txt -diff
+index.html -diff

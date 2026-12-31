@@ -1,0 +1,232 @@
+{
+  "n": 16,
+  "assignments": 32768,
+  "inputs": 15,
+  "outputs": 30,
+  "scale": 100000000000,
+  "feature_nodes_constructed": 12073,
+  "nodes_constructed": 197150,
+  "ands": 193302,
+  "structured_baseline_ands": 367575,
+  "reduction_vs_structured_percent": 47.411548663538056,
+  "depth": 167,
+  "mismatches": 0,
+  "first": null,
+  "elapsed_seconds": 0.810913850000361,
+  "peak_process_KiB": 131556,
+  "circuit_sha256": "beee6303038412b2642371b41d9f43ef2c51b30e0a7d93d1141e98e8b065c4cd",
+  "oracle_sha256": "7ab04656adbb44939ed352a0cf41f8e22accbad1dc269f86eba5798a55f48098",
+  "per_token": [
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 53,
+        "partial_words": 28
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 53,
+        "partial_words": 26
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 51,
+        "partial_words": 26
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 51,
+        "partial_words": 28
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 62,
+        "partial_words": 32
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 62,
+        "partial_words": 32
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 59,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 59,
+        "partial_words": 32
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 64,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 64,
+        "partial_words": 32
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 59,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 59,
+        "partial_words": 32
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 63,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 63,
+        "partial_words": 33
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 58,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 58,
+        "partial_words": 33
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 59,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 59,
+        "partial_words": 33
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 56,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 56,
+        "partial_words": 33
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 56,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 56,
+        "partial_words": 33
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 56,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 56,
+        "partial_words": 33
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 56,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 56,
+        "partial_words": 33
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 56,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 56,
+        "partial_words": 33
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 57,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 57,
+        "partial_words": 33
+      }
+    ]
+  ],
+  "method": "baseline-offset exact one-hot conditional partial sums, pairwise score differences"
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "ands": 960,
+    "depth": 35,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null,
+    "stats": {
+      "visited": 960,
+      "pair_windows": 430,
+      "triple_windows": 293,
+      "triple": 1,
+      "wire": 1
+    },
+    "rewrites": [
+      {
+        "root": 659,
+        "pair": [
+          20,
+          1143,
+          467,
+          0,
+          1
+        ],
+        "saved": 1,
+        "care": 126
+      },
+      {
+        "root": 655,
+        "wire": 1026,
+        "saved": 1,
+        "care": 160
+      }
+    ],
+    "rows": 0,
+    "source": "resub/combined/3_resubst.aag",
+    "seconds": 42.8308340500007,
+    "peak_KiB": 200804
+  },
+  {
+    "ands": 960,
+    "depth": 35,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null,
+    "stats": {
+      "visited": 960,
+      "pair_windows": 430,
+      "triple_windows": 292
+    },
+    "rewrites": [],
+    "rows": 0,
+    "source": "resub/final/round0.aag",
+    "seconds": 39.447152540997195,
+    "peak_KiB": 201492
+  }
+]

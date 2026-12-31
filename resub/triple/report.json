@@ -1,0 +1,122 @@
+[
+  {
+    "ands": 965,
+    "depth": 34,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null,
+    "stats": {
+      "visited": 958,
+      "pair_windows": 435,
+      "triple_windows": 300,
+      "triple": 7
+    },
+    "rewrites": [
+      {
+        "root": 1947,
+        "pair": [
+          13,
+          1811,
+          307,
+          1,
+          1
+        ],
+        "saved": 1,
+        "care": 16336
+      },
+      {
+        "root": 1713,
+        "pair": [
+          2123,
+          3415,
+          559,
+          1,
+          0
+        ],
+        "saved": 1,
+        "care": 990
+      },
+      {
+        "root": 1691,
+        "pair": [
+          331,
+          1062,
+          7,
+          1,
+          1
+        ],
+        "saved": 2,
+        "care": 491
+      },
+      {
+        "root": 1603,
+        "pair": [
+          2599,
+          2622,
+          306,
+          1,
+          1
+        ],
+        "saved": 1,
+        "care": 8058
+      },
+      {
+        "root": 1501,
+        "pair": [
+          87,
+          2994,
+          1398,
+          0,
+          1
+        ],
+        "saved": 1,
+        "care": 251
+      },
+      {
+        "root": 1421,
+        "pair": [
+          58,
+          2227,
+          1358,
+          0,
+          1
+        ],
+        "saved": 1,
+        "care": 530
+      },
+      {
+        "root": 1281,
+        "pair": [
+          20,
+          2291,
+          1414,
+          0,
+          0
+        ],
+        "saved": 1,
+        "care": 3039
+      }
+    ],
+    "rows": 0,
+    "source": "resub/pool/5_resubst.aag",
+    "seconds": 39.610873842997535,
+    "peak_KiB": 207884
+  },
+  {
+    "ands": 965,
+    "depth": 34,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null,
+    "stats": {
+      "visited": 965,
+      "pair_windows": 436,
+      "triple_windows": 294
+    },
+    "rewrites": [],
+    "rows": 0,
+    "source": "resub/triple/round0.aag",
+    "seconds": 37.3964596940059,
+    "peak_KiB": 218788
+  }
+]

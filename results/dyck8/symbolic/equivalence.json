@@ -1,0 +1,92 @@
+{
+  "best": "results/dyck8/symbolic/direct_sat.aag",
+  "score": [
+    19,
+    9
+  ],
+  "seconds": 1.9425675960010267,
+  "checks": [
+    {
+      "path": "results/sparse_readout/n8.aag",
+      "ands": 72486,
+      "depth": 136,
+      "equivalent": true,
+      "sha256": "972f0fdaed7f26003e8a4d698c9b75958850a29420d6c1e667a95430f877e2ff"
+    },
+    {
+      "path": "results/dyck8/symbolic/direct.aag",
+      "ands": 36,
+      "depth": 12,
+      "equivalent": true,
+      "sha256": "973f1df2a92a4744a23d6a8ed89680436ca56fa6451bce0a89de525cc80c615c"
+    },
+    {
+      "path": "results/dyck8/symbolic/direct_sat.aag",
+      "ands": 19,
+      "depth": 9,
+      "equivalent": true,
+      "sha256": "0428574949a6d7874bbc29e4716e7a8b6b64679f78d29dec2d5c1c45518c9ccb"
+    },
+    {
+      "path": "results/dyck8/symbolic/corrected.aag",
+      "ands": 45,
+      "depth": 14,
+      "equivalent": true,
+      "sha256": "32ae6a0db633f659a9e35f8cfadca5093771492c2d7ee03b53407498973fbea2"
+    },
+    {
+      "path": "results/dyck8/symbolic/corrected_sat.aag",
+      "ands": 25,
+      "depth": 10,
+      "equivalent": true,
+      "sha256": "325b76e51b51e933cd5383d3d671def66e2cc111030230f71f0182d43e2de2a5"
+    },
+    {
+      "path": "results/dyck8/symbolic/p0_dc.aag",
+      "ands": 19,
+      "depth": 9,
+      "equivalent": true,
+      "sha256": "8a768378ce075a5875f152e94c6e447f6846fdcbaeacb5eea5f7e61e6daf2452",
+      "source": "direct_sat.aag"
+    },
+    {
+      "path": "results/dyck8/symbolic/p0_resub.aag",
+      "ands": 19,
+      "depth": 9,
+      "equivalent": true,
+      "sha256": "8a768378ce075a5875f152e94c6e447f6846fdcbaeacb5eea5f7e61e6daf2452",
+      "source": "direct_sat.aag"
+    },
+    {
+      "path": "results/dyck8/symbolic/p0_gia.aag",
+      "ands": 28,
+      "depth": 7,
+      "equivalent": true,
+      "sha256": "4a0740f1a90d3e95ed7cdfef0299ba82d082649e0fd8ba23dcafe8439391af94",
+      "source": "direct_sat.aag"
+    },
+    {
+      "path": "results/dyck8/symbolic/p0_compress.aag",
+      "ands": 19,
+      "depth": 9,
+      "equivalent": true,
+      "sha256": "1ff97f65fa84eb8614361c1899abd7fa4f0971d13432cc1a3d0df5e97678a1ab",
+      "source": "direct_sat.aag"
+    },
+    {
+      "path": "results/dyck8/symbolic/p0_cut.aag",
+      "ands": 21,
+      "depth": 9,
+      "equivalent": true,
+      "sha256": "f148228ec0c31acb0d60103d292552f80389c2f9b60503562cc1e0f18ff9edfd",
+      "source": "direct_sat.aag"
+    },
+    {
+      "path": "results/dyck8/round0_compress.aag",
+      "ands": 19,
+      "depth": 8,
+      "equivalent": true,
+      "sha256": "6ba4bc98ce7317f07a605e924567b5ee07528e6f460a5213811c2c61a5d2bb40"
+    }
+  ]
+}

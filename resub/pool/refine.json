@@ -1,0 +1,1022 @@
+[
+  {
+    "round": 0,
+    "source": "resub/n16/round2.aag",
+    "candidates": [
+      [
+        1026,
+        36,
+        "resub/pool/0_dc.aag"
+      ],
+      [
+        1027,
+        34,
+        "resub/pool/0_resub.aag"
+      ],
+      [
+        1025,
+        34,
+        "resub/pool/0_compress.aag"
+      ],
+      [
+        1017,
+        35,
+        "resub/pool/0_resubst.aag"
+      ]
+    ],
+    "seconds": 5.125465475997771,
+    "odc": {
+      "ands": 1017,
+      "depth": 35,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 1019,
+        "pair_windows": 468,
+        "pair": 6,
+        "wire": 2
+      },
+      "rewrites": [
+        {
+          "root": 1038,
+          "pair": [
+            921,
+            28,
+            0
+          ],
+          "saved": 1,
+          "care": 1816
+        },
+        {
+          "root": 1024,
+          "pair": [
+            1222,
+            50,
+            0
+          ],
+          "saved": 1,
+          "care": 1748
+        },
+        {
+          "root": 1017,
+          "pair": [
+            1238,
+            986,
+            0
+          ],
+          "saved": 1,
+          "care": 3606
+        },
+        {
+          "root": 1000,
+          "wire": 1999,
+          "saved": 1,
+          "care": 1692
+        },
+        {
+          "root": 966,
+          "pair": [
+            1875,
+            1546,
+            0
+          ],
+          "saved": 1,
+          "care": 1996
+        },
+        {
+          "root": 715,
+          "pair": [
+            1220,
+            933,
+            0
+          ],
+          "saved": 1,
+          "care": 995
+        },
+        {
+          "root": 706,
+          "pair": [
+            1144,
+            44,
+            0
+          ],
+          "saved": 1,
+          "care": 1408
+        },
+        {
+          "root": 465,
+          "wire": 7,
+          "saved": 1,
+          "care": 76
+        }
+      ],
+      "rows": 5781
+    }
+  },
+  {
+    "round": 1,
+    "source": "resub/pool/0_resubst.aag",
+    "candidates": [
+      [
+        1017,
+        37,
+        "resub/pool/1_dc.aag"
+      ],
+      [
+        1017,
+        34,
+        "resub/pool/1_resub.aag"
+      ],
+      [
+        1015,
+        34,
+        "resub/pool/1_compress.aag"
+      ],
+      [
+        1003,
+        34,
+        "resub/pool/1_resubst.aag"
+      ]
+    ],
+    "seconds": 4.587606863999099,
+    "odc": {
+      "ands": 1003,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 1008,
+        "pair_windows": 460,
+        "pair": 4,
+        "wire": 1
+      },
+      "rewrites": [
+        {
+          "root": 1030,
+          "pair": [
+            1800,
+            911,
+            0
+          ],
+          "saved": 2,
+          "care": 32768
+        },
+        {
+          "root": 543,
+          "pair": [
+            1079,
+            246,
+            0
+          ],
+          "saved": 2,
+          "care": 988
+        },
+        {
+          "root": 135,
+          "pair": [
+            248,
+            203,
+            1
+          ],
+          "saved": 1,
+          "care": 3366
+        },
+        {
+          "root": 133,
+          "pair": [
+            233,
+            146,
+            0
+          ],
+          "saved": 2,
+          "care": 26876
+        },
+        {
+          "root": 117,
+          "wire": 0,
+          "saved": 1,
+          "care": 26818
+        }
+      ],
+      "rows": 5875
+    }
+  },
+  {
+    "round": 2,
+    "source": "resub/pool/1_resubst.aag",
+    "candidates": [
+      [
+        1003,
+        37,
+        "resub/pool/2_dc.aag"
+      ],
+      [
+        1003,
+        34,
+        "resub/pool/2_resub.aag"
+      ],
+      [
+        1002,
+        34,
+        "resub/pool/2_compress.aag"
+      ],
+      [
+        990,
+        35,
+        "resub/pool/2_resubst.aag"
+      ]
+    ],
+    "seconds": 4.633542891999241,
+    "odc": {
+      "ands": 990,
+      "depth": 35,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 991,
+        "pair_windows": 453,
+        "pair": 6,
+        "wire": 1
+      },
+      "rewrites": [
+        {
+          "root": 878,
+          "pair": [
+            1436,
+            108,
+            0
+          ],
+          "saved": 1,
+          "care": 2042
+        },
+        {
+          "root": 837,
+          "pair": [
+            1011,
+            9,
+            1
+          ],
+          "saved": 2,
+          "care": 2036
+        },
+        {
+          "root": 834,
+          "wire": 12,
+          "saved": 1,
+          "care": 20
+        },
+        {
+          "root": 784,
+          "pair": [
+            1272,
+            291,
+            1
+          ],
+          "saved": 1,
+          "care": 760
+        },
+        {
+          "root": 518,
+          "pair": [
+            1013,
+            108,
+            1
+          ],
+          "saved": 2,
+          "care": 2104
+        },
+        {
+          "root": 328,
+          "pair": [
+            654,
+            119,
+            0
+          ],
+          "saved": 1,
+          "care": 1024
+        },
+        {
+          "root": 248,
+          "pair": [
+            486,
+            393,
+            1
+          ],
+          "saved": 4,
+          "care": 31912
+        }
+      ],
+      "rows": 5705
+    }
+  },
+  {
+    "round": 3,
+    "source": "resub/pool/2_resubst.aag",
+    "candidates": [
+      [
+        989,
+        37,
+        "resub/pool/3_dc.aag"
+      ],
+      [
+        990,
+        35,
+        "resub/pool/3_resub.aag"
+      ],
+      [
+        988,
+        34,
+        "resub/pool/3_compress.aag"
+      ],
+      [
+        984,
+        34,
+        "resub/pool/3_resubst.aag"
+      ]
+    ],
+    "seconds": 4.55958981099684,
+    "odc": {
+      "ands": 984,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 984,
+        "pair_windows": 447,
+        "pair": 4
+      },
+      "rewrites": [
+        {
+          "root": 996,
+          "pair": [
+            1333,
+            42,
+            0
+          ],
+          "saved": 1,
+          "care": 4016
+        },
+        {
+          "root": 642,
+          "pair": [
+            1040,
+            287,
+            0
+          ],
+          "saved": 1,
+          "care": 8024
+        },
+        {
+          "root": 588,
+          "pair": [
+            1018,
+            109,
+            0
+          ],
+          "saved": 1,
+          "care": 8320
+        },
+        {
+          "root": 339,
+          "pair": [
+            676,
+            109,
+            0
+          ],
+          "saved": 1,
+          "care": 128
+        }
+      ],
+      "rows": 5607
+    }
+  },
+  {
+    "round": 4,
+    "source": "resub/pool/3_resubst.aag",
+    "candidates": [
+      [
+        983,
+        37,
+        "resub/pool/4_dc.aag"
+      ],
+      [
+        984,
+        34,
+        "resub/pool/4_resub.aag"
+      ],
+      [
+        984,
+        34,
+        "resub/pool/4_compress.aag"
+      ],
+      [
+        979,
+        37,
+        "resub/pool/4_resubst.aag"
+      ]
+    ],
+    "seconds": 5.076591213000938,
+    "odc": {
+      "ands": 979,
+      "depth": 37,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 979,
+        "pair_windows": 437,
+        "pair": 4
+      },
+      "rewrites": [
+        {
+          "root": 971,
+          "pair": [
+            1216,
+            234,
+            0
+          ],
+          "saved": 1,
+          "care": 16264
+        },
+        {
+          "root": 681,
+          "pair": [
+            960,
+            868,
+            0
+          ],
+          "saved": 1,
+          "care": 375
+        },
+        {
+          "root": 534,
+          "pair": [
+            748,
+            226,
+            0
+          ],
+          "saved": 1,
+          "care": 3293
+        },
+        {
+          "root": 469,
+          "pair": [
+            281,
+            13,
+            0
+          ],
+          "saved": 1,
+          "care": 52
+        }
+      ],
+      "rows": 5749
+    }
+  },
+  {
+    "round": 5,
+    "source": "resub/pool/4_resubst.aag",
+    "candidates": [
+      [
+        979,
+        37,
+        "resub/pool/5_dc.aag"
+      ],
+      [
+        979,
+        34,
+        "resub/pool/5_resub.aag"
+      ],
+      [
+        979,
+        34,
+        "resub/pool/5_compress.aag"
+      ],
+      [
+        973,
+        34,
+        "resub/pool/5_resubst.aag"
+      ]
+    ],
+    "seconds": 4.933860965000349,
+    "odc": {
+      "ands": 973,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 975,
+        "pair_windows": 440,
+        "pair": 3,
+        "wire": 2
+      },
+      "rewrites": [
+        {
+          "root": 949,
+          "pair": [
+            1263,
+            23,
+            1
+          ],
+          "saved": 1,
+          "care": 3316
+        },
+        {
+          "root": 905,
+          "pair": [
+            1730,
+            1717,
+            1
+          ],
+          "saved": 1,
+          "care": 176
+        },
+        {
+          "root": 834,
+          "pair": [
+            483,
+            18,
+            1
+          ],
+          "saved": 2,
+          "care": 513
+        },
+        {
+          "root": 354,
+          "wire": 706,
+          "saved": 1,
+          "care": 1976
+        },
+        {
+          "root": 281,
+          "wire": 182,
+          "saved": 1,
+          "care": 2933
+        }
+      ],
+      "rows": 5550
+    }
+  },
+  {
+    "round": 6,
+    "source": "resub/pool/5_resubst.aag",
+    "candidates": [
+      [
+        973,
+        37,
+        "resub/pool/6_dc.aag"
+      ],
+      [
+        973,
+        34,
+        "resub/pool/6_resub.aag"
+      ],
+      [
+        973,
+        34,
+        "resub/pool/6_compress.aag"
+      ],
+      [
+        973,
+        34,
+        "resub/pool/6_resubst.aag"
+      ]
+    ],
+    "seconds": 4.478836147995025,
+    "odc": {
+      "ands": 973,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 973,
+        "pair_windows": 439
+      },
+      "rewrites": [],
+      "rows": 5521
+    }
+  },
+  {
+    "round": 7,
+    "source": "resub/pool/5_resubst.aag",
+    "candidates": [
+      [
+        973,
+        37,
+        "resub/pool/7_dc.aag"
+      ],
+      [
+        973,
+        34,
+        "resub/pool/7_resub.aag"
+      ],
+      [
+        973,
+        34,
+        "resub/pool/7_compress.aag"
+      ],
+      [
+        973,
+        34,
+        "resub/pool/7_resubst.aag"
+      ]
+    ],
+    "seconds": 4.689493660996959,
+    "odc": {
+      "ands": 973,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 973,
+        "pair_windows": 439
+      },
+      "rewrites": [],
+      "rows": 5301
+    }
+  },
+  {
+    "round": 8,
+    "source": "resub/pool/5_resubst.aag",
+    "candidates": [
+      [
+        973,
+        37,
+        "resub/pool/8_dc.aag"
+      ],
+      [
+        973,
+        34,
+        "resub/pool/8_resub.aag"
+      ],
+      [
+        973,
+        34,
+        "resub/pool/8_compress.aag"
+      ],
+      [
+        972,
+        34,
+        "resub/pool/8_resubst.aag"
+      ]
+    ],
+    "seconds": 4.524182244000258,
+    "odc": {
+      "ands": 972,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 972,
+        "pair_windows": 440,
+        "pair": 1
+      },
+      "rewrites": [
+        {
+          "root": 832,
+          "pair": [
+            1022,
+            589,
+            1
+          ],
+          "saved": 1,
+          "care": 4108
+        }
+      ],
+      "rows": 5615
+    }
+  },
+  {
+    "round": 9,
+    "source": "resub/pool/8_resubst.aag",
+    "candidates": [
+      [
+        972,
+        37,
+        "resub/pool/9_dc.aag"
+      ],
+      [
+        972,
+        34,
+        "resub/pool/9_resub.aag"
+      ],
+      [
+        972,
+        34,
+        "resub/pool/9_compress.aag"
+      ],
+      [
+        972,
+        34,
+        "resub/pool/9_resubst.aag"
+      ]
+    ],
+    "seconds": 4.7456888660017285,
+    "odc": {
+      "ands": 972,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 972,
+        "pair_windows": 434
+      },
+      "rewrites": [],
+      "rows": 5499
+    }
+  },
+  {
+    "round": 10,
+    "source": "resub/pool/8_resubst.aag",
+    "candidates": [
+      [
+        972,
+        37,
+        "resub/pool/10_dc.aag"
+      ],
+      [
+        972,
+        34,
+        "resub/pool/10_resub.aag"
+      ],
+      [
+        972,
+        34,
+        "resub/pool/10_compress.aag"
+      ],
+      [
+        970,
+        34,
+        "resub/pool/10_resubst.aag"
+      ]
+    ],
+    "seconds": 4.7024353469969356,
+    "odc": {
+      "ands": 970,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 970,
+        "pair_windows": 435,
+        "pair": 2
+      },
+      "rewrites": [
+        {
+          "root": 606,
+          "pair": [
+            1137,
+            216,
+            1
+          ],
+          "saved": 1,
+          "care": 3928
+        },
+        {
+          "root": 478,
+          "pair": [
+            955,
+            855,
+            0
+          ],
+          "saved": 1,
+          "care": 32
+        }
+      ],
+      "rows": 5562
+    }
+  },
+  {
+    "round": 11,
+    "source": "resub/pool/10_resubst.aag",
+    "candidates": [
+      [
+        970,
+        37,
+        "resub/pool/11_dc.aag"
+      ],
+      [
+        970,
+        34,
+        "resub/pool/11_resub.aag"
+      ],
+      [
+        970,
+        34,
+        "resub/pool/11_compress.aag"
+      ],
+      [
+        969,
+        34,
+        "resub/pool/11_resubst.aag"
+      ]
+    ],
+    "seconds": 4.609984239999903,
+    "odc": {
+      "ands": 969,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 969,
+        "pair_windows": 435,
+        "pair": 1
+      },
+      "rewrites": [
+        {
+          "root": 598,
+          "pair": [
+            438,
+            263,
+            1
+          ],
+          "saved": 1,
+          "care": 1983
+        }
+      ],
+      "rows": 5351
+    }
+  },
+  {
+    "round": 12,
+    "source": "resub/pool/11_resubst.aag",
+    "candidates": [
+      [
+        969,
+        37,
+        "resub/pool/12_dc.aag"
+      ],
+      [
+        969,
+        34,
+        "resub/pool/12_resub.aag"
+      ],
+      [
+        969,
+        34,
+        "resub/pool/12_compress.aag"
+      ],
+      [
+        969,
+        34,
+        "resub/pool/12_resubst.aag"
+      ]
+    ],
+    "seconds": 4.341272247998859,
+    "odc": {
+      "ands": 969,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 969,
+        "pair_windows": 433
+      },
+      "rewrites": [],
+      "rows": 5452
+    }
+  },
+  {
+    "round": 13,
+    "source": "resub/pool/11_resubst.aag",
+    "candidates": [
+      [
+        969,
+        37,
+        "resub/pool/13_dc.aag"
+      ],
+      [
+        969,
+        34,
+        "resub/pool/13_resub.aag"
+      ],
+      [
+        969,
+        34,
+        "resub/pool/13_compress.aag"
+      ],
+      [
+        968,
+        34,
+        "resub/pool/13_resubst.aag"
+      ]
+    ],
+    "seconds": 4.6707488110041595,
+    "odc": {
+      "ands": 968,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 968,
+        "pair_windows": 433,
+        "pair": 1
+      },
+      "rewrites": [
+        {
+          "root": 319,
+          "pair": [
+            415,
+            266,
+            0
+          ],
+          "saved": 1,
+          "care": 6533
+        }
+      ],
+      "rows": 5340
+    }
+  },
+  {
+    "round": 14,
+    "source": "resub/pool/13_resubst.aag",
+    "candidates": [
+      [
+        968,
+        38,
+        "resub/pool/14_dc.aag"
+      ],
+      [
+        968,
+        34,
+        "resub/pool/14_resub.aag"
+      ],
+      [
+        968,
+        34,
+        "resub/pool/14_compress.aag"
+      ],
+      [
+        968,
+        34,
+        "resub/pool/14_resubst.aag"
+      ]
+    ],
+    "seconds": 4.464108326996211,
+    "odc": {
+      "ands": 968,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 968,
+        "pair_windows": 434
+      },
+      "rewrites": [],
+      "rows": 5357
+    }
+  },
+  {
+    "round": 15,
+    "source": "resub/pool/13_resubst.aag",
+    "candidates": [
+      [
+        968,
+        38,
+        "resub/pool/15_dc.aag"
+      ],
+      [
+        968,
+        34,
+        "resub/pool/15_resub.aag"
+      ],
+      [
+        968,
+        34,
+        "resub/pool/15_compress.aag"
+      ],
+      [
+        968,
+        34,
+        "resub/pool/15_resubst.aag"
+      ]
+    ],
+    "seconds": 4.2768806439999025,
+    "odc": {
+      "ands": 968,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 968,
+        "pair_windows": 434
+      },
+      "rewrites": [],
+      "rows": 5448
+    }
+  }
+]

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+_private/
+models/artifacts/model.onnx
+models/source/
+synthesis/bin/
+synthesis/local-yosys/
+synthesis/*.deb
+/BRIEF.md
+/models/dyck/dyck1.py
+/models/dyck/dyck1_weights.csv
+/models/artifacts/*.bin
+/results/position/*.aag
+/results/dense/subsets.bin
+llm-request.json
+llm-response.json

@@ -1,0 +1,423 @@
+[
+  {
+    "ands": 1034,
+    "depth": 39,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null,
+    "stats": {
+      "visited": 1044,
+      "pair_windows": 495,
+      "pair": 24,
+      "wire": 10
+    },
+    "rewrites": [
+      {
+        "root": 1069,
+        "pair": [
+          2115,
+          1271,
+          0
+        ],
+        "saved": 1,
+        "care": 1015
+      },
+      {
+        "root": 1060,
+        "pair": [
+          2050,
+          4,
+          0
+        ],
+        "saved": 1,
+        "care": 1020
+      },
+      {
+        "root": 1024,
+        "pair": [
+          877,
+          277,
+          1
+        ],
+        "saved": 1,
+        "care": 106
+      },
+      {
+        "root": 1013,
+        "pair": [
+          1258,
+          1224,
+          0
+        ],
+        "saved": 1,
+        "care": 3903
+      },
+      {
+        "root": 1011,
+        "wire": 21,
+        "saved": 1,
+        "care": 11
+      },
+      {
+        "root": 975,
+        "wire": 864,
+        "saved": 1,
+        "care": 986
+      },
+      {
+        "root": 943,
+        "pair": [
+          1810,
+          617,
+          0
+        ],
+        "saved": 1,
+        "care": 1017
+      },
+      {
+        "root": 919,
+        "pair": [
+          1726,
+          1207,
+          0
+        ],
+        "saved": 1,
+        "care": 256
+      },
+      {
+        "root": 865,
+        "pair": [
+          1726,
+          1304,
+          0
+        ],
+        "saved": 1,
+        "care": 255
+      },
+      {
+        "root": 837,
+        "pair": [
+          1348,
+          8,
+          0
+        ],
+        "saved": 1,
+        "care": 250
+      },
+      {
+        "root": 791,
+        "pair": [
+          1247,
+          10,
+          0
+        ],
+        "saved": 1,
+        "care": 1002
+      },
+      {
+        "root": 787,
+        "pair": [
+          703,
+          91,
+          1
+        ],
+        "saved": 1,
+        "care": 251
+      },
+      {
+        "root": 773,
+        "pair": [
+          427,
+          207,
+          1
+        ],
+        "saved": 1,
+        "care": 46
+      },
+      {
+        "root": 759,
+        "wire": 207,
+        "saved": 1,
+        "care": 25
+      },
+      {
+        "root": 740,
+        "wire": 46,
+        "saved": 1,
+        "care": 10
+      },
+      {
+        "root": 683,
+        "wire": 314,
+        "saved": 1,
+        "care": 494
+      },
+      {
+        "root": 643,
+        "pair": [
+          1023,
+          92,
+          0
+        ],
+        "saved": 1,
+        "care": 1002
+      },
+      {
+        "root": 641,
+        "wire": 606,
+        "saved": 1,
+        "care": 246
+      },
+      {
+        "root": 640,
+        "pair": [
+          690,
+          183,
+          1
+        ],
+        "saved": 1,
+        "care": 236
+      },
+      {
+        "root": 585,
+        "pair": [
+          1103,
+          11,
+          0
+        ],
+        "saved": 1,
+        "care": 1014
+      },
+      {
+        "root": 576,
+        "wire": 288,
+        "saved": 1,
+        "care": 26
+      },
+      {
+        "root": 575,
+        "pair": [
+          896,
+          167,
+          1
+        ],
+        "saved": 1,
+        "care": 82
+      },
+      {
+        "root": 571,
+        "pair": [
+          1139,
+          426,
+          0
+        ],
+        "saved": 1,
+        "care": 2012
+      },
+      {
+        "root": 545,
+        "pair": [
+          206,
+          68,
+          0
+        ],
+        "saved": 1,
+        "care": 1485
+      },
+      {
+        "root": 541,
+        "wire": 578,
+        "saved": 1,
+        "care": 112
+      },
+      {
+        "root": 524,
+        "wire": 334,
+        "saved": 1,
+        "care": 362
+      },
+      {
+        "root": 490,
+        "pair": [
+          979,
+          814,
+          0
+        ],
+        "saved": 1,
+        "care": 2543
+      },
+      {
+        "root": 486,
+        "wire": 971,
+        "saved": 1,
+        "care": 1032
+      },
+      {
+        "root": 401,
+        "pair": [
+          757,
+          491,
+          0
+        ],
+        "saved": 1,
+        "care": 1018
+      },
+      {
+        "root": 353,
+        "pair": [
+          515,
+          228,
+          1
+        ],
+        "saved": 1,
+        "care": 6072
+      },
+      {
+        "root": 337,
+        "pair": [
+          598,
+          11,
+          0
+        ],
+        "saved": 1,
+        "care": 2010
+      },
+      {
+        "root": 299,
+        "pair": [
+          596,
+          7,
+          0
+        ],
+        "saved": 1,
+        "care": 2508
+      },
+      {
+        "root": 149,
+        "pair": [
+          289,
+          285,
+          0
+        ],
+        "saved": 1,
+        "care": 2790
+      },
+      {
+        "root": 101,
+        "pair": [
+          138,
+          82,
+          1
+        ],
+        "saved": 1,
+        "care": 30976
+      }
+    ],
+    "rows": 6100,
+    "source": "results/dyck16/round15_compress.aag",
+    "seconds": 4.434855587998754,
+    "peak_KiB": 51936
+  },
+  {
+    "ands": 1030,
+    "depth": 39,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null,
+    "stats": {
+      "visited": 1030,
+      "pair_windows": 472,
+      "pair": 4
+    },
+    "rewrites": [
+      {
+        "root": 798,
+        "pair": [
+          1130,
+          1065,
+          1
+        ],
+        "saved": 1,
+        "care": 28
+      },
+      {
+        "root": 700,
+        "pair": [
+          682,
+          187,
+          1
+        ],
+        "saved": 1,
+        "care": 258
+      },
+      {
+        "root": 556,
+        "pair": [
+          288,
+          152,
+          0
+        ],
+        "saved": 1,
+        "care": 2010
+      },
+      {
+        "root": 536,
+        "pair": [
+          1070,
+          265,
+          0
+        ],
+        "saved": 1,
+        "care": 760
+      }
+    ],
+    "rows": 5899,
+    "source": "resub/n16/round0.aag",
+    "seconds": 3.8631681819970254,
+    "peak_KiB": 51936
+  },
+  {
+    "ands": 1029,
+    "depth": 39,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null,
+    "stats": {
+      "visited": 1029,
+      "pair_windows": 469,
+      "pair": 1
+    },
+    "rewrites": [
+      {
+        "root": 956,
+        "pair": [
+          1908,
+          1109,
+          0
+        ],
+        "saved": 1,
+        "care": 256
+      }
+    ],
+    "rows": 5872,
+    "source": "resub/n16/round1.aag",
+    "seconds": 4.084854307002388,
+    "peak_KiB": 51936
+  },
+  {
+    "ands": 1029,
+    "depth": 39,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null,
+    "stats": {
+      "visited": 1029,
+      "pair_windows": 468
+    },
+    "rewrites": [],
+    "rows": 5873,
+    "source": "resub/n16/round2.aag",
+    "seconds": 4.136478092994366,
+    "peak_KiB": 51936
+  }
+]

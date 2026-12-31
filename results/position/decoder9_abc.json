@@ -1,0 +1,10 @@
+{
+  "ands": 169833,
+  "depth": 17,
+  "assignments": 512,
+  "mismatches": 0,
+  "first": null,
+  "abc_s": 15.347834309999598,
+  "peak_child_KiB": 127656,
+  "aag_sha256": "071186ea5178ff8282b4ff56e037a3e6d65c888dbd851a19d5133eee92270411"
+}

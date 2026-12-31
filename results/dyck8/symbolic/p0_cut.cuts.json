@@ -1,0 +1,51 @@
+{
+  "input": "results/dyck8/symbolic/direct_sat.aag",
+  "output": "results/dyck8/symbolic/p0_cut.aag",
+  "inputs": 7,
+  "outputs": 14,
+  "original_ands": 19,
+  "result_ands": 21,
+  "locally_removed_estimate": 3,
+  "changed_roots": 3,
+  "method": "exhaustive 3-input AIG formula enumeration",
+  "local_optima_are_formula_optima": true,
+  "global_optimum_claimed": false,
+  "rewrites": [
+    {
+      "root": 11,
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "truth_table_hex": "0xea",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 18,
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "truth_table_hex": "0x14",
+      "formula_and_optimum": 4,
+      "cone_internal_and": 5,
+      "removed": 1
+    },
+    {
+      "root": 26,
+      "cut": [
+        7,
+        17,
+        23
+      ],
+      "truth_table_hex": "0xec",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    }
+  ]
+}

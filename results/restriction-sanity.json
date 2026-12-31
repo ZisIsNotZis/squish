@@ -1,0 +1,25 @@
+[
+  {
+    "inputs": 2,
+    "depth_limit": 4,
+    "sets_by_gate_count": [
+      1,
+      4,
+      6,
+      6,
+      5
+    ],
+    "outputs_checked": 30
+  },
+  {
+    "inputs": 3,
+    "depth_limit": 3,
+    "sets_by_gate_count": [
+      1,
+      12,
+      114,
+      994
+    ],
+    "outputs_checked": 1707
+  }
+]

@@ -1,0 +1,231 @@
+{
+  "input": "results/dyck16/symbolic/p14_compress.aag",
+  "output": "results/dyck16/symbolic/p15_cut.aag",
+  "inputs": 15,
+  "outputs": 30,
+  "original_ands": 1070,
+  "result_ands": 1082,
+  "locally_removed_estimate": 19,
+  "changed_roots": 18,
+  "method": "exhaustive 3-input AIG formula enumeration",
+  "local_optima_are_formula_optima": true,
+  "global_optimum_claimed": false,
+  "rewrites": [
+    {
+      "root": 24,
+      "cut": [
+        4,
+        18,
+        21
+      ],
+      "truth_table_hex": "0xab",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 28,
+      "cut": [
+        4,
+        18,
+        21
+      ],
+      "truth_table_hex": "0x57",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 40,
+      "cut": [
+        6,
+        32,
+        38
+      ],
+      "truth_table_hex": "0x75",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 48,
+      "cut": [
+        7,
+        44,
+        46
+      ],
+      "truth_table_hex": "0x57",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 72,
+      "cut": [
+        6,
+        32,
+        38
+      ],
+      "truth_table_hex": "0xba",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 193,
+      "cut": [
+        10,
+        98,
+        115
+      ],
+      "truth_table_hex": "0x2f",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 297,
+      "cut": [
+        7,
+        63,
+        68
+      ],
+      "truth_table_hex": "0x57",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 355,
+      "cut": [
+        78,
+        98,
+        115
+      ],
+      "truth_table_hex": "0x1f",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 453,
+      "cut": [
+        8,
+        228,
+        372
+      ],
+      "truth_table_hex": "0x57",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 615,
+      "cut": [
+        217,
+        297,
+        308
+      ],
+      "truth_table_hex": "0x4f",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 618,
+      "cut": [
+        8,
+        92,
+        340
+      ],
+      "truth_table_hex": "0x75",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 631,
+      "cut": [
+        14,
+        287,
+        291
+      ],
+      "truth_table_hex": "0x37",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 640,
+      "cut": [
+        115,
+        203,
+        638
+      ],
+      "truth_table_hex": "0x5d",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 689,
+      "cut": [
+        7,
+        157,
+        586
+      ],
+      "truth_table_hex": "0x23",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 4,
+      "removed": 2
+    },
+    {
+      "root": 761,
+      "cut": [
+        8,
+        54,
+        297
+      ],
+      "truth_table_hex": "0xea",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 824,
+      "cut": [
+        96,
+        131,
+        177
+      ],
+      "truth_table_hex": "0xf4",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 928,
+      "cut": [
+        8,
+        371,
+        372
+      ],
+      "truth_table_hex": "0x5d",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 1082,
+      "cut": [
+        15,
+        292,
+        630
+      ],
+      "truth_table_hex": "0xec",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    }
+  ]
+}

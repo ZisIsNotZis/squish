@@ -1,0 +1,852 @@
+[
+  {
+    "source": "control_PV10_sat",
+    "target": "round0_dc",
+    "seconds": 0.28663688500091666,
+    "ands": 1162,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "control_PV10_sat",
+    "target": "round0_resub",
+    "seconds": 0.3601932029996533,
+    "ands": 1180,
+    "depth": 27,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "control_PV10_sat",
+    "target": "round0_gia",
+    "seconds": 0.34160591799445683,
+    "ands": 1431,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "control_PV10_sat",
+    "target": "round0_compress",
+    "seconds": 0.40803754400258185,
+    "ands": 1151,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "control_PV10_sat",
+    "target": "round0_cut",
+    "seconds": 0.14909885999804828,
+    "ands": 1245,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round0_compress",
+    "target": "round1_dc",
+    "seconds": 0.36617004300205735,
+    "ands": 1116,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round0_compress",
+    "target": "round1_resub",
+    "seconds": 0.31774261299869977,
+    "ands": 1138,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round0_compress",
+    "target": "round1_gia",
+    "seconds": 0.34336416499718325,
+    "ands": 1358,
+    "depth": 31,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round0_compress",
+    "target": "round1_compress",
+    "seconds": 0.3733174900044105,
+    "ands": 1127,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round0_compress",
+    "target": "round1_cut",
+    "seconds": 0.15261612199537922,
+    "ands": 1163,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round1_dc",
+    "target": "round2_dc",
+    "seconds": 0.26660865799931344,
+    "ands": 1106,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round1_dc",
+    "target": "round2_resub",
+    "seconds": 0.3230095250037266,
+    "ands": 1106,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round1_dc",
+    "target": "round2_gia",
+    "seconds": 0.4071456509991549,
+    "ands": 1363,
+    "depth": 31,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round1_dc",
+    "target": "round2_compress",
+    "seconds": 0.32929326899466105,
+    "ands": 1101,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round1_dc",
+    "target": "round2_cut",
+    "seconds": 0.13160860200150637,
+    "ands": 1129,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round2_compress",
+    "target": "round3_dc",
+    "seconds": 0.27553691899811383,
+    "ands": 1093,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round2_compress",
+    "target": "round3_resub",
+    "seconds": 0.28705511299631326,
+    "ands": 1099,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round2_compress",
+    "target": "round3_gia",
+    "seconds": 0.32755885199730983,
+    "ands": 1298,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round2_compress",
+    "target": "round3_compress",
+    "seconds": 0.30876085300405975,
+    "ands": 1095,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round2_compress",
+    "target": "round3_cut",
+    "seconds": 0.15070699199714,
+    "ands": 1118,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round3_dc",
+    "target": "round4_dc",
+    "seconds": 0.31023555600404507,
+    "ands": 1091,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round3_dc",
+    "target": "round4_resub",
+    "seconds": 0.3329022670004633,
+    "ands": 1091,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round3_dc",
+    "target": "round4_gia",
+    "seconds": 0.36209072999918135,
+    "ands": 1305,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round3_dc",
+    "target": "round4_compress",
+    "seconds": 0.34093910500087077,
+    "ands": 1090,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round3_dc",
+    "target": "round4_cut",
+    "seconds": 0.14613805300177773,
+    "ands": 1107,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round4_compress",
+    "target": "round5_dc",
+    "seconds": 0.29514219999691704,
+    "ands": 1090,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round4_compress",
+    "target": "round5_resub",
+    "seconds": 0.33111209199705627,
+    "ands": 1088,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round4_compress",
+    "target": "round5_gia",
+    "seconds": 0.38068367000232683,
+    "ands": 1297,
+    "depth": 27,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round4_compress",
+    "target": "round5_compress",
+    "seconds": 0.3601439819976804,
+    "ands": 1085,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round4_compress",
+    "target": "round5_cut",
+    "seconds": 0.1537217889999738,
+    "ands": 1106,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round5_compress",
+    "target": "round6_dc",
+    "seconds": 0.29214200300339144,
+    "ands": 1084,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round5_compress",
+    "target": "round6_resub",
+    "seconds": 0.3136090430052718,
+    "ands": 1083,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round5_compress",
+    "target": "round6_gia",
+    "seconds": 0.3898044099987601,
+    "ands": 1308,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round5_compress",
+    "target": "round6_compress",
+    "seconds": 0.31527791600092314,
+    "ands": 1085,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round5_compress",
+    "target": "round6_cut",
+    "seconds": 0.1333562880026875,
+    "ands": 1100,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round6_resub",
+    "target": "round7_dc",
+    "seconds": 0.310314271999232,
+    "ands": 1083,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round6_resub",
+    "target": "round7_resub",
+    "seconds": 0.33904741799779003,
+    "ands": 1080,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round6_resub",
+    "target": "round7_gia",
+    "seconds": 0.36138886799744796,
+    "ands": 1331,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round6_resub",
+    "target": "round7_compress",
+    "seconds": 0.4163570989985601,
+    "ands": 1079,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round6_resub",
+    "target": "round7_cut",
+    "seconds": 0.143852748995414,
+    "ands": 1098,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round7_compress",
+    "target": "round8_dc",
+    "seconds": 0.29285670800163643,
+    "ands": 1078,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round7_compress",
+    "target": "round8_resub",
+    "seconds": 0.3085945850034477,
+    "ands": 1079,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round7_compress",
+    "target": "round8_gia",
+    "seconds": 0.35390285599714844,
+    "ands": 1286,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round7_compress",
+    "target": "round8_compress",
+    "seconds": 0.3723405439959606,
+    "ands": 1078,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round7_compress",
+    "target": "round8_cut",
+    "seconds": 0.1357630179991247,
+    "ands": 1095,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round8_dc",
+    "target": "round9_dc",
+    "seconds": 0.32691943000099855,
+    "ands": 1076,
+    "depth": 32,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round8_dc",
+    "target": "round9_resub",
+    "seconds": 0.29239788399718236,
+    "ands": 1076,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round8_dc",
+    "target": "round9_gia",
+    "seconds": 0.3496422409953084,
+    "ands": 1313,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round8_dc",
+    "target": "round9_compress",
+    "seconds": 0.3829066430043895,
+    "ands": 1076,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round8_dc",
+    "target": "round9_cut",
+    "seconds": 0.13680183800170198,
+    "ands": 1091,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round9_resub",
+    "target": "round10_dc",
+    "seconds": 0.32433088200195925,
+    "ands": 1075,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round9_resub",
+    "target": "round10_resub",
+    "seconds": 0.41756695799995214,
+    "ands": 1076,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round9_resub",
+    "target": "round10_gia",
+    "seconds": 0.4686897159990622,
+    "ands": 1271,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round9_resub",
+    "target": "round10_compress",
+    "seconds": 0.4006487559963716,
+    "ands": 1076,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round9_resub",
+    "target": "round10_cut",
+    "seconds": 0.140101755001524,
+    "ands": 1090,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round10_dc",
+    "target": "round11_dc",
+    "seconds": 0.2869566430017585,
+    "ands": 1075,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round10_dc",
+    "target": "round11_resub",
+    "seconds": 0.29585253600089345,
+    "ands": 1073,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round10_dc",
+    "target": "round11_gia",
+    "seconds": 0.39140180600224994,
+    "ands": 1287,
+    "depth": 27,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round10_dc",
+    "target": "round11_compress",
+    "seconds": 0.3429735099998652,
+    "ands": 1073,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round10_dc",
+    "target": "round11_cut",
+    "seconds": 0.13859279700409388,
+    "ands": 1087,
+    "depth": 30,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round11_resub",
+    "target": "round12_dc",
+    "seconds": 0.35110649099806324,
+    "ands": 1072,
+    "depth": 31,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round11_resub",
+    "target": "round12_resub",
+    "seconds": 0.32427146199916024,
+    "ands": 1072,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round11_resub",
+    "target": "round12_gia",
+    "seconds": 0.34506044799491065,
+    "ands": 1284,
+    "depth": 26,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round11_resub",
+    "target": "round12_compress",
+    "seconds": 0.3486972289974801,
+    "ands": 1072,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round11_resub",
+    "target": "round12_cut",
+    "seconds": 0.12169874899700517,
+    "ands": 1086,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round12_resub",
+    "target": "round13_dc",
+    "seconds": 0.35077199900115374,
+    "ands": 1071,
+    "depth": 31,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round12_resub",
+    "target": "round13_resub",
+    "seconds": 0.3002219860063633,
+    "ands": 1072,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round12_resub",
+    "target": "round13_gia",
+    "seconds": 0.4244017699966207,
+    "ands": 1304,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round12_resub",
+    "target": "round13_compress",
+    "seconds": 0.36117375300091226,
+    "ands": 1072,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round12_resub",
+    "target": "round13_cut",
+    "seconds": 0.12819648799631977,
+    "ands": 1083,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round13_dc",
+    "target": "round14_dc",
+    "seconds": 0.31395232700015185,
+    "ands": 1071,
+    "depth": 31,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round13_dc",
+    "target": "round14_resub",
+    "seconds": 0.29830221500014886,
+    "ands": 1071,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round13_dc",
+    "target": "round14_gia",
+    "seconds": 0.3667249499994796,
+    "ands": 1299,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round13_dc",
+    "target": "round14_compress",
+    "seconds": 0.39053052099916385,
+    "ands": 1070,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round13_dc",
+    "target": "round14_cut",
+    "seconds": 0.14059212899883278,
+    "ands": 1081,
+    "depth": 31,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round14_compress",
+    "target": "round15_dc",
+    "seconds": 0.3108039330036263,
+    "ands": 1070,
+    "depth": 29,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round14_compress",
+    "target": "round15_resub",
+    "seconds": 0.35579620800126577,
+    "ands": 1069,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round14_compress",
+    "target": "round15_gia",
+    "seconds": 0.3531814790039789,
+    "ands": 1312,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round14_compress",
+    "target": "round15_compress",
+    "seconds": 0.36962812199635664,
+    "ands": 1068,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round14_compress",
+    "target": "round15_cut",
+    "seconds": 0.12650268300058087,
+    "ands": 1082,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round15_compress",
+    "target": "round16_dc",
+    "seconds": 0.33174952199624386,
+    "ands": 1068,
+    "depth": 31,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round15_compress",
+    "target": "round16_resub",
+    "seconds": 0.3102142930001719,
+    "ands": 1068,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round15_compress",
+    "target": "round16_gia",
+    "seconds": 0.37378044499928365,
+    "ands": 1278,
+    "depth": 26,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round15_compress",
+    "target": "round16_compress",
+    "seconds": 0.31838233600137755,
+    "ands": 1068,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "round15_compress",
+    "target": "round16_cut",
+    "seconds": 0.1400736260038684,
+    "ands": 1078,
+    "depth": 28,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "prefix": {
+    "inputs": 128,
+    "checked_trials": {
+      "multi": 1,
+      "exact8": 3,
+      "resub": 1
+    },
+    "equal_symbolic_outputs": 14
+  },
+  "observable": {
+    "inputs": 32768,
+    "checked_trials": {
+      "multi": 1,
+      "residual": 4,
+      "resub": 158
+    },
+    "equal_symbolic_outputs": 30
+  }
+}

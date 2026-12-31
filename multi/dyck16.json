@@ -1,0 +1,4198 @@
+{
+  "input": "results/dyck16/round15_compress.aag",
+  "output": "multi/dyck16.aag",
+  "source_sha256": "6498665caba26f8aa01d592f9a2a0bf3c236d1a61217212aa39a367350a5387c",
+  "output_sha256": "8e076a38193555b32e357dcf6435ee0619ca66f6e81fe3d08a8479acc6e12d85",
+  "inputs": 15,
+  "outputs": 30,
+  "original_ands": 1068,
+  "result_ands": 1068,
+  "delta_ands": 0,
+  "candidate_groups": 180,
+  "groups_checked": 131,
+  "local_exact_improvements": 29,
+  "globally_kept_rewrites": 0,
+  "max_gates": 4,
+  "state_cap": 250000,
+  "elapsed_seconds": 2.299,
+  "search": "complete BFS over sets of available 3-input truth functions, modulo free output polarity; bounded by gate depth and state cap",
+  "global_optimum_claimed": false,
+  "tested": [
+    {
+      "cut": [
+        4,
+        18,
+        21
+      ],
+      "roots": [
+        24,
+        28
+      ],
+      "outputs": 2,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          753
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            0,
+            0,
+            3,
+            false
+          ],
+          [
+            3,
+            85,
+            1,
+            1,
+            87,
+            true
+          ],
+          [
+            3,
+            85,
+            1,
+            0,
+            84,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        4,
+        5,
+        20
+      ],
+      "roots": [
+        32,
+        43,
+        60
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        6,
+        32,
+        38
+      ],
+      "roots": [
+        40,
+        72
+      ],
+      "outputs": 2,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          731
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            0,
+            1,
+            48,
+            false
+          ],
+          [
+            48,
+            85,
+            1,
+            0,
+            69,
+            false
+          ],
+          [
+            48,
+            85,
+            1,
+            1,
+            117,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        6,
+        7,
+        32
+      ],
+      "roots": [
+        47,
+        187,
+        215
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        6,
+        7,
+        32
+      ],
+      "roots": [
+        47,
+        187,
+        357
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        6,
+        7,
+        32
+      ],
+      "roots": [
+        47,
+        215,
+        357
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        70
+      ],
+      "roots": [
+        133,
+        214,
+        259
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        70
+      ],
+      "roots": [
+        133,
+        214,
+        672
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        70
+      ],
+      "roots": [
+        133,
+        214,
+        735
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          1548
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            1,
+            1,
+            63,
+            true
+          ],
+          [
+            85,
+            63,
+            1,
+            1,
+            127,
+            true
+          ],
+          [
+            85,
+            63,
+            0,
+            1,
+            64,
+            false
+          ],
+          [
+            64,
+            51,
+            1,
+            1,
+            115,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        10,
+        11
+      ],
+      "roots": [
+        177,
+        225,
+        267
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        10,
+        11
+      ],
+      "roots": [
+        177,
+        225,
+        515
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        10,
+        11
+      ],
+      "roots": [
+        177,
+        267,
+        515
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        6,
+        7,
+        32
+      ],
+      "roots": [
+        187,
+        215,
+        357
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        10
+      ],
+      "roots": [
+        191,
+        428,
+        524
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        10
+      ],
+      "roots": [
+        191,
+        524,
+        576
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        88
+      ],
+      "roots": [
+        207,
+        300,
+        985
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        88
+      ],
+      "roots": [
+        207,
+        300,
+        992
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        88
+      ],
+      "roots": [
+        207,
+        985,
+        992
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        10,
+        11
+      ],
+      "roots": [
+        225,
+        267,
+        335
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        10,
+        11
+      ],
+      "roots": [
+        225,
+        267,
+        515
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        10,
+        11
+      ],
+      "roots": [
+        225,
+        335,
+        515
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        9
+      ],
+      "roots": [
+        236,
+        418,
+        1023
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        9
+      ],
+      "roots": [
+        236,
+        452,
+        1023
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        9
+      ],
+      "roots": [
+        236,
+        1023
+      ],
+      "outputs": 2,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        10,
+        11
+      ],
+      "roots": [
+        267,
+        335,
+        515
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        88
+      ],
+      "roots": [
+        300,
+        985,
+        992
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        10
+      ],
+      "roots": [
+        428,
+        433,
+        524
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        10
+      ],
+      "roots": [
+        433,
+        524,
+        576
+      ],
+      "outputs": 3,
+      "old_cone_ands": 6,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "roots": [
+        18,
+        20,
+        21
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "roots": [
+        18,
+        20,
+        153
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "roots": [
+        18,
+        21,
+        153
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "roots": [
+        20,
+        21,
+        153
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        3,
+        4,
+        16
+      ],
+      "roots": [
+        22,
+        27,
+        42
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        3,
+        4,
+        16
+      ],
+      "roots": [
+        22,
+        27,
+        59
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        3,
+        4,
+        16
+      ],
+      "roots": [
+        22,
+        42,
+        59
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        3,
+        4,
+        16
+      ],
+      "roots": [
+        27,
+        42,
+        59
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        6,
+        36,
+        37
+      ],
+      "roots": [
+        39,
+        55,
+        71
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          354
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            1,
+            0,
+            12,
+            false
+          ],
+          [
+            85,
+            12,
+            0,
+            1,
+            81,
+            false
+          ],
+          [
+            81,
+            51,
+            1,
+            1,
+            115,
+            true
+          ],
+          [
+            81,
+            12,
+            1,
+            1,
+            93,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        10,
+        11
+      ],
+      "roots": [
+        177,
+        225,
+        335
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        10,
+        11
+      ],
+      "roots": [
+        177,
+        267,
+        335
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        10,
+        11
+      ],
+      "roots": [
+        177,
+        335,
+        515
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        10
+      ],
+      "roots": [
+        191,
+        428,
+        433
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        10
+      ],
+      "roots": [
+        191,
+        428,
+        576
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        10
+      ],
+      "roots": [
+        191,
+        433,
+        524
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        10
+      ],
+      "roots": [
+        191,
+        433,
+        576
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        9
+      ],
+      "roots": [
+        236,
+        418,
+        452
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        10
+      ],
+      "roots": [
+        428,
+        433,
+        576
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        10
+      ],
+      "roots": [
+        428,
+        524,
+        576
+      ],
+      "outputs": 3,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": null,
+        "proof": "complete through 4 AND nodes, no implementation found",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8291
+        ]
+      }
+    },
+    {
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "roots": [
+        18,
+        20
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          405
+        ],
+        "_witness": [
+          [
+            85,
+            15,
+            0,
+            0,
+            5,
+            false
+          ],
+          [
+            51,
+            5,
+            1,
+            0,
+            4,
+            false
+          ],
+          [
+            51,
+            5,
+            0,
+            0,
+            1,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "roots": [
+        21,
+        153
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          333
+        ],
+        "_witness": [
+          [
+            85,
+            15,
+            0,
+            1,
+            80,
+            false
+          ],
+          [
+            80,
+            51,
+            0,
+            1,
+            64,
+            false
+          ],
+          [
+            80,
+            64,
+            0,
+            1,
+            16,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        3,
+        4,
+        16
+      ],
+      "roots": [
+        22,
+        42
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          207
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            0,
+            1,
+            48,
+            false
+          ],
+          [
+            48,
+            85,
+            0,
+            1,
+            32,
+            false
+          ],
+          [
+            48,
+            32,
+            0,
+            1,
+            16,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        3,
+        4,
+        16
+      ],
+      "roots": [
+        27,
+        59
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          301
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            1,
+            1,
+            63,
+            true
+          ],
+          [
+            85,
+            63,
+            1,
+            1,
+            127,
+            true
+          ],
+          [
+            85,
+            63,
+            0,
+            1,
+            64,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        4,
+        5,
+        20
+      ],
+      "roots": [
+        32,
+        43
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          301
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            1,
+            1,
+            63,
+            true
+          ],
+          [
+            85,
+            63,
+            1,
+            1,
+            127,
+            true
+          ],
+          [
+            85,
+            63,
+            0,
+            1,
+            64,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        4,
+        5,
+        21
+      ],
+      "roots": [
+        35,
+        180
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          207
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            0,
+            1,
+            48,
+            false
+          ],
+          [
+            48,
+            85,
+            0,
+            1,
+            32,
+            false
+          ],
+          [
+            48,
+            32,
+            0,
+            1,
+            16,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        4,
+        5,
+        18
+      ],
+      "roots": [
+        37,
+        174
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          207
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            0,
+            1,
+            48,
+            false
+          ],
+          [
+            48,
+            85,
+            0,
+            1,
+            32,
+            false
+          ],
+          [
+            48,
+            32,
+            0,
+            1,
+            16,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        5,
+        6,
+        42
+      ],
+      "roots": [
+        44,
+        87
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          301
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            1,
+            1,
+            63,
+            true
+          ],
+          [
+            85,
+            63,
+            1,
+            1,
+            127,
+            true
+          ],
+          [
+            85,
+            63,
+            0,
+            1,
+            64,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        6,
+        7,
+        43
+      ],
+      "roots": [
+        45,
+        199
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          301
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            1,
+            1,
+            63,
+            true
+          ],
+          [
+            85,
+            63,
+            1,
+            1,
+            127,
+            true
+          ],
+          [
+            85,
+            63,
+            0,
+            1,
+            64,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        6,
+        7,
+        32
+      ],
+      "roots": [
+        47,
+        187
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          333
+        ],
+        "_witness": [
+          [
+            85,
+            15,
+            0,
+            1,
+            80,
+            false
+          ],
+          [
+            80,
+            51,
+            0,
+            1,
+            64,
+            false
+          ],
+          [
+            80,
+            64,
+            0,
+            1,
+            16,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        6,
+        7,
+        61
+      ],
+      "roots": [
+        63,
+        95
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          628
+        ]
+      }
+    },
+    {
+      "cut": [
+        5,
+        6,
+        24
+      ],
+      "roots": [
+        67,
+        86
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          405
+        ],
+        "_witness": [
+          [
+            85,
+            15,
+            0,
+            0,
+            5,
+            false
+          ],
+          [
+            51,
+            5,
+            1,
+            0,
+            4,
+            false
+          ],
+          [
+            51,
+            5,
+            0,
+            0,
+            1,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        99
+      ],
+      "roots": [
+        117,
+        122
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          405
+        ],
+        "_witness": [
+          [
+            85,
+            15,
+            0,
+            0,
+            5,
+            false
+          ],
+          [
+            51,
+            5,
+            1,
+            0,
+            4,
+            false
+          ],
+          [
+            51,
+            5,
+            0,
+            0,
+            1,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        10,
+        11,
+        124
+      ],
+      "roots": [
+        145,
+        148
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          1039
+        ]
+      }
+    },
+    {
+      "cut": [
+        10,
+        11,
+        116
+      ],
+      "roots": [
+        167,
+        687
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          248
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        10,
+        11
+      ],
+      "roots": [
+        177,
+        225
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          582
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        10,
+        11
+      ],
+      "roots": [
+        177,
+        267
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          239
+        ],
+        "_witness": [
+          [
+            85,
+            15,
+            1,
+            0,
+            10,
+            false
+          ],
+          [
+            51,
+            10,
+            1,
+            0,
+            8,
+            false
+          ],
+          [
+            51,
+            10,
+            0,
+            0,
+            2,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        10
+      ],
+      "roots": [
+        191,
+        428
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          209
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        10
+      ],
+      "roots": [
+        191,
+        524
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          208
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        10
+      ],
+      "roots": [
+        191,
+        576
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          435
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            1,
+            0,
+            12,
+            false
+          ],
+          [
+            85,
+            12,
+            0,
+            0,
+            4,
+            false
+          ],
+          [
+            4,
+            12,
+            1,
+            0,
+            8,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        88
+      ],
+      "roots": [
+        207,
+        300
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          435
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            1,
+            0,
+            12,
+            false
+          ],
+          [
+            85,
+            12,
+            0,
+            0,
+            4,
+            false
+          ],
+          [
+            4,
+            12,
+            1,
+            0,
+            8,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        6,
+        7,
+        32
+      ],
+      "roots": [
+        215,
+        357
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          898
+        ],
+        "_witness": [
+          [
+            85,
+            15,
+            1,
+            1,
+            95,
+            true
+          ],
+          [
+            51,
+            95,
+            0,
+            1,
+            32,
+            false
+          ],
+          [
+            32,
+            95,
+            1,
+            1,
+            127,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        10,
+        11
+      ],
+      "roots": [
+        225,
+        335
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          2236
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        10,
+        11
+      ],
+      "roots": [
+        225,
+        515
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          866
+        ],
+        "_witness": [
+          [
+            51,
+            85,
+            1,
+            0,
+            68,
+            false
+          ],
+          [
+            68,
+            15,
+            0,
+            1,
+            64,
+            false
+          ],
+          [
+            64,
+            68,
+            1,
+            0,
+            4,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        9
+      ],
+      "roots": [
+        236,
+        418
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          344
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        9
+      ],
+      "roots": [
+        236,
+        452
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          345
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        92
+      ],
+      "roots": [
+        246,
+        323
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          301
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            1,
+            1,
+            63,
+            true
+          ],
+          [
+            85,
+            63,
+            1,
+            1,
+            127,
+            true
+          ],
+          [
+            85,
+            63,
+            0,
+            1,
+            64,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        152,
+        251,
+        252
+      ],
+      "roots": [
+        254,
+        255,
+        256
+      ],
+      "outputs": 3,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          4330
+        ]
+      }
+    },
+    {
+      "cut": [
+        152,
+        251,
+        252
+      ],
+      "roots": [
+        254,
+        256
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          4330
+        ]
+      }
+    },
+    {
+      "cut": [
+        152,
+        251,
+        252
+      ],
+      "roots": [
+        255,
+        256
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          4330
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        70
+      ],
+      "roots": [
+        259,
+        672
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          511
+        ],
+        "_witness": [
+          [
+            85,
+            15,
+            0,
+            1,
+            80,
+            false
+          ],
+          [
+            80,
+            51,
+            0,
+            0,
+            16,
+            false
+          ],
+          [
+            80,
+            51,
+            1,
+            0,
+            35,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        232,
+        265,
+        271
+      ],
+      "roots": [
+        273,
+        274,
+        275
+      ],
+      "outputs": 3,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          1416
+        ]
+      }
+    },
+    {
+      "cut": [
+        232,
+        265,
+        271
+      ],
+      "roots": [
+        273,
+        275
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          1416
+        ]
+      }
+    },
+    {
+      "cut": [
+        232,
+        265,
+        271
+      ],
+      "roots": [
+        274,
+        275
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          1416
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        78
+      ],
+      "roots": [
+        322,
+        352
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          898
+        ],
+        "_witness": [
+          [
+            85,
+            15,
+            1,
+            1,
+            95,
+            true
+          ],
+          [
+            51,
+            95,
+            0,
+            1,
+            32,
+            false
+          ],
+          [
+            32,
+            95,
+            1,
+            1,
+            127,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        44
+      ],
+      "roots": [
+        328,
+        356
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          898
+        ],
+        "_witness": [
+          [
+            85,
+            15,
+            1,
+            1,
+            95,
+            true
+          ],
+          [
+            51,
+            95,
+            0,
+            1,
+            32,
+            false
+          ],
+          [
+            32,
+            95,
+            1,
+            1,
+            127,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        87
+      ],
+      "roots": [
+        344,
+        450
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          898
+        ],
+        "_witness": [
+          [
+            85,
+            15,
+            1,
+            1,
+            95,
+            true
+          ],
+          [
+            51,
+            95,
+            0,
+            1,
+            32,
+            false
+          ],
+          [
+            32,
+            95,
+            1,
+            1,
+            127,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        290,
+        367,
+        395
+      ],
+      "roots": [
+        397,
+        398,
+        399
+      ],
+      "outputs": 3,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          5633
+        ]
+      }
+    },
+    {
+      "cut": [
+        290,
+        367,
+        395
+      ],
+      "roots": [
+        397,
+        399
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          5633
+        ]
+      }
+    },
+    {
+      "cut": [
+        290,
+        367,
+        395
+      ],
+      "roots": [
+        398,
+        399
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          5633
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        9
+      ],
+      "roots": [
+        418,
+        452,
+        1023
+      ],
+      "outputs": 3,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          2646
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        9
+      ],
+      "roots": [
+        418,
+        1023
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          2646
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        10
+      ],
+      "roots": [
+        428,
+        433
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          301
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            1,
+            1,
+            63,
+            true
+          ],
+          [
+            85,
+            63,
+            1,
+            1,
+            127,
+            true
+          ],
+          [
+            85,
+            63,
+            0,
+            1,
+            64,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        9
+      ],
+      "roots": [
+        452,
+        1023
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          2646
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        215
+      ],
+      "roots": [
+        530,
+        772
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          496
+        ]
+      }
+    },
+    {
+      "cut": [
+        290,
+        627,
+        628
+      ],
+      "roots": [
+        630,
+        631,
+        632
+      ],
+      "outputs": 3,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8026
+        ]
+      }
+    },
+    {
+      "cut": [
+        290,
+        627,
+        628
+      ],
+      "roots": [
+        630,
+        632
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8026
+        ]
+      }
+    },
+    {
+      "cut": [
+        290,
+        627,
+        628
+      ],
+      "roots": [
+        631,
+        632
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8026
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        157,
+        589
+      ],
+      "roots": [
+        685,
+        686
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          778
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            0,
+            0,
+            3,
+            false
+          ],
+          [
+            3,
+            85,
+            1,
+            0,
+            84,
+            false
+          ],
+          [
+            51,
+            84,
+            0,
+            1,
+            35,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        289,
+        561,
+        601
+      ],
+      "roots": [
+        710,
+        711,
+        712
+      ],
+      "outputs": 3,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          5633
+        ]
+      }
+    },
+    {
+      "cut": [
+        289,
+        561,
+        601
+      ],
+      "roots": [
+        710,
+        712
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          5633
+        ]
+      }
+    },
+    {
+      "cut": [
+        289,
+        561,
+        601
+      ],
+      "roots": [
+        711,
+        712
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          5633
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        88
+      ],
+      "roots": [
+        985,
+        992
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          475
+        ],
+        "_witness": [
+          [
+            51,
+            15,
+            0,
+            0,
+            3,
+            false
+          ],
+          [
+            3,
+            85,
+            0,
+            1,
+            2,
+            false
+          ],
+          [
+            2,
+            3,
+            1,
+            0,
+            1,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        290,
+        1078,
+        1079
+      ],
+      "roots": [
+        1081,
+        1082,
+        1083
+      ],
+      "outputs": 3,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8026
+        ]
+      }
+    },
+    {
+      "cut": [
+        290,
+        1078,
+        1079
+      ],
+      "roots": [
+        1081,
+        1083
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8026
+        ]
+      }
+    },
+    {
+      "cut": [
+        290,
+        1078,
+        1079
+      ],
+      "roots": [
+        1082,
+        1083
+      ],
+      "outputs": 2,
+      "old_cone_ands": 4,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          8026
+        ]
+      }
+    },
+    {
+      "cut": [
+        3,
+        4,
+        17
+      ],
+      "roots": [
+        23,
+        26
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          333
+        ]
+      }
+    },
+    {
+      "cut": [
+        6,
+        20,
+        31
+      ],
+      "roots": [
+        33,
+        70
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          301
+        ]
+      }
+    },
+    {
+      "cut": [
+        5,
+        22,
+        23
+      ],
+      "roots": [
+        34,
+        85
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          753
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        65,
+        68
+      ],
+      "roots": [
+        103,
+        105
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          817
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        91,
+        92
+      ],
+      "roots": [
+        106,
+        110
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          437
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        103,
+        106
+      ],
+      "roots": [
+        108,
+        128
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          752
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        109,
+        110
+      ],
+      "roots": [
+        112,
+        119
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          752
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        9,
+        94
+      ],
+      "roots": [
+        115,
+        120
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          305
+        ]
+      }
+    },
+    {
+      "cut": [
+        10,
+        127,
+        128
+      ],
+      "roots": [
+        135,
+        138
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          753
+        ]
+      }
+    },
+    {
+      "cut": [
+        152,
+        251,
+        252
+      ],
+      "roots": [
+        254,
+        255
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          185
+        ]
+      }
+    },
+    {
+      "cut": [
+        9,
+        70,
+        235
+      ],
+      "roots": [
+        260,
+        292
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          299
+        ]
+      }
+    },
+    {
+      "cut": [
+        232,
+        265,
+        271
+      ],
+      "roots": [
+        273,
+        274
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          791
+        ]
+      }
+    },
+    {
+      "cut": [
+        171,
+        273,
+        274
+      ],
+      "roots": [
+        276,
+        277
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          481
+        ]
+      }
+    },
+    {
+      "cut": [
+        12,
+        13,
+        147
+      ],
+      "roots": [
+        281,
+        286
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          105
+        ]
+      }
+    },
+    {
+      "cut": [
+        142,
+        351,
+        353
+      ],
+      "roots": [
+        355,
+        373
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          210
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        46,
+        60
+      ],
+      "roots": [
+        368,
+        988
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          301
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        18,
+        156
+      ],
+      "roots": [
+        376,
+        683
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          301
+        ]
+      }
+    },
+    {
+      "cut": [
+        290,
+        367,
+        395
+      ],
+      "roots": [
+        397,
+        398
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          752
+        ]
+      }
+    },
+    {
+      "cut": [
+        7,
+        8,
+        9
+      ],
+      "roots": [
+        418,
+        452
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          538
+        ]
+      }
+    },
+    {
+      "cut": [
+        12,
+        191,
+        297
+      ],
+      "roots": [
+        486,
+        1067
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          817
+        ]
+      }
+    },
+    {
+      "cut": [
+        12,
+        225,
+        337
+      ],
+      "roots": [
+        556,
+        887
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          919
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        76,
+        78
+      ],
+      "roots": [
+        562,
+        563
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          481
+        ]
+      }
+    },
+    {
+      "cut": [
+        290,
+        627,
+        628
+      ],
+      "roots": [
+        630,
+        631
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          406
+        ]
+      }
+    },
+    {
+      "cut": [
+        289,
+        561,
+        601
+      ],
+      "roots": [
+        710,
+        711
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          752
+        ]
+      }
+    },
+    {
+      "cut": [
+        709,
+        710,
+        711
+      ],
+      "roots": [
+        713,
+        714
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          752
+        ]
+      }
+    },
+    {
+      "cut": [
+        116,
+        685,
+        766
+      ],
+      "roots": [
+        768,
+        798
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          791
+        ]
+      }
+    },
+    {
+      "cut": [
+        8,
+        226,
+        295
+      ],
+      "roots": [
+        782,
+        918
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          731
+        ]
+      }
+    },
+    {
+      "cut": [
+        290,
+        1078,
+        1079
+      ],
+      "roots": [
+        1081,
+        1082
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          406
+        ]
+      }
+    }
+  ],
+  "global_trials": [
+    {
+      "roots": [
+        24,
+        28
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        40,
+        72
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        133,
+        214,
+        735
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        39,
+        55,
+        71
+      ],
+      "global_ands_with_trial": 1068,
+      "global_delta_from_current": 0,
+      "kept": false
+    },
+    {
+      "roots": [
+        18,
+        20
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        21,
+        153
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        22,
+        42
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        27,
+        59
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        32,
+        43
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        35,
+        180
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        37,
+        174
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        44,
+        87
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        45,
+        199
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        47,
+        187
+      ],
+      "global_ands_with_trial": 1068,
+      "global_delta_from_current": 0,
+      "kept": false
+    },
+    {
+      "roots": [
+        67,
+        86
+      ],
+      "global_ands_with_trial": 1068,
+      "global_delta_from_current": 0,
+      "kept": false
+    },
+    {
+      "roots": [
+        117,
+        122
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        177,
+        267
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        191,
+        576
+      ],
+      "global_ands_with_trial": 1068,
+      "global_delta_from_current": 0,
+      "kept": false
+    },
+    {
+      "roots": [
+        207,
+        300
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        215,
+        357
+      ],
+      "global_ands_with_trial": 1068,
+      "global_delta_from_current": 0,
+      "kept": false
+    },
+    {
+      "roots": [
+        225,
+        515
+      ],
+      "global_ands_with_trial": 1068,
+      "global_delta_from_current": 0,
+      "kept": false
+    },
+    {
+      "roots": [
+        246,
+        323
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        259,
+        672
+      ],
+      "global_ands_with_trial": 1068,
+      "global_delta_from_current": 0,
+      "kept": false
+    },
+    {
+      "roots": [
+        322,
+        352
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        328,
+        356
+      ],
+      "global_ands_with_trial": 1068,
+      "global_delta_from_current": 0,
+      "kept": false
+    },
+    {
+      "roots": [
+        344,
+        450
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    },
+    {
+      "roots": [
+        428,
+        433
+      ],
+      "global_ands_with_trial": 1068,
+      "global_delta_from_current": 0,
+      "kept": false
+    },
+    {
+      "roots": [
+        685,
+        686
+      ],
+      "global_ands_with_trial": 1068,
+      "global_delta_from_current": 0,
+      "kept": false
+    },
+    {
+      "roots": [
+        985,
+        992
+      ],
+      "global_ands_with_trial": 1069,
+      "global_delta_from_current": 1,
+      "kept": false
+    }
+  ],
+  "rewrites": []
+}

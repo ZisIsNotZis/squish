@@ -1,0 +1,16 @@
+{
+  "ands": 1311231,
+  "depth": 17,
+  "assignments": 512,
+  "mismatches": 0,
+  "first": null,
+  "build_s": 2.5562943009972514,
+  "total_s": 5.490025405997585,
+  "peak_process_KiB": 591288,
+  "outputs": 6144,
+  "distinct_rows": 512,
+  "unique_bit_columns": 3938,
+  "tensor_sha256": "61bd21dae3926212a3e6f8dab5530121ebe855afe9c3988af913e63c31652ff8",
+  "aag_sha256": "7e4a597fd29d02016fb97e36b0852357bd75cd081d59b835d03e43bc192d982c",
+  "python": "3.15.2 (main, Nov 11 2026, 00:19:20) [Clang 23.1.3 ]"
+}

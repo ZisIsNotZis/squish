@@ -1,0 +1,37 @@
+{
+  "status": "sat",
+  "ands": 30,
+  "depth": 9,
+  "solve_s": 0.0035444509994704276,
+  "peak_process_KiB": 58600,
+  "witness": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1
+  ],
+  "statistics": {
+    "sat mk clause 2ary": 426,
+    "sat mk clause nary": 1031,
+    "sat mk var": 324,
+    "sat del clause": 4,
+    "sat conflicts": 15,
+    "sat decisions": 87,
+    "sat propagations 2ary": 348,
+    "sat propagations nary": 689,
+    "sat subs resolution dyn": 1,
+    "sat units": 1,
+    "sat backjumps": 15,
+    "sat elim clauses": 2,
+    "sat elim literals": 3,
+    "num allocs": 63202,
+    "rlimit count": 16474,
+    "max memory": 17.93,
+    "memory": 17.54,
+    "time": 0.002
+  }
+}

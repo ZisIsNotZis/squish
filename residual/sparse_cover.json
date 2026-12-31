@@ -1,0 +1,26 @@
+{
+  "method": "greedy shared prime-implicant cover",
+  "input_variables": 15,
+  "active_outputs": [
+    18,
+    19,
+    20,
+    22,
+    23,
+    24,
+    26,
+    27,
+    28
+  ],
+  "cubes": 1024,
+  "literals": 14077,
+  "generation_seconds": 1.945159873997909,
+  "pre_abc": {
+    "ands": 5400,
+    "depth": 595,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  "truth_table_sha256": "edf22efa242313d3d33e6504372bcdd654893efc68d663e1838292dc84a13912"
+}

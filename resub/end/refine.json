@@ -1,0 +1,254 @@
+[
+  {
+    "round": 0,
+    "source": "resub/final/round0.aag",
+    "candidates": [
+      [
+        960,
+        37,
+        "resub/end/0_dc.aag"
+      ],
+      [
+        960,
+        34,
+        "resub/end/0_resub.aag"
+      ],
+      [
+        960,
+        34,
+        "resub/end/0_compress.aag"
+      ],
+      [
+        960,
+        34,
+        "resub/end/0_resubst.aag"
+      ]
+    ],
+    "seconds": 5.823181551000744,
+    "odc": {
+      "ands": 960,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 960,
+        "pair_windows": 431
+      },
+      "rewrites": [],
+      "rows": 0
+    }
+  },
+  {
+    "round": 1,
+    "source": "resub/end/0_compress.aag",
+    "candidates": [
+      [
+        960,
+        37,
+        "resub/end/1_dc.aag"
+      ],
+      [
+        960,
+        34,
+        "resub/end/1_resub.aag"
+      ],
+      [
+        960,
+        34,
+        "resub/end/1_compress.aag"
+      ],
+      [
+        959,
+        34,
+        "resub/end/1_resubst.aag"
+      ]
+    ],
+    "seconds": 5.336939859997074,
+    "odc": {
+      "ands": 959,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 959,
+        "pair_windows": 433,
+        "pair": 1
+      },
+      "rewrites": [
+        {
+          "root": 254,
+          "pair": [
+            505,
+            265,
+            0
+          ],
+          "saved": 1,
+          "care": 32
+        }
+      ],
+      "rows": 0
+    }
+  },
+  {
+    "round": 2,
+    "source": "resub/end/1_resubst.aag",
+    "candidates": [
+      [
+        959,
+        38,
+        "resub/end/2_dc.aag"
+      ],
+      [
+        959,
+        34,
+        "resub/end/2_resub.aag"
+      ],
+      [
+        959,
+        34,
+        "resub/end/2_compress.aag"
+      ],
+      [
+        959,
+        34,
+        "resub/end/2_resubst.aag"
+      ]
+    ],
+    "seconds": 4.551730792001763,
+    "odc": {
+      "ands": 959,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 959,
+        "pair_windows": 428
+      },
+      "rewrites": [],
+      "rows": 0
+    }
+  },
+  {
+    "round": 3,
+    "source": "resub/end/1_resubst.aag",
+    "candidates": [
+      [
+        959,
+        38,
+        "resub/end/3_dc.aag"
+      ],
+      [
+        959,
+        34,
+        "resub/end/3_resub.aag"
+      ],
+      [
+        959,
+        34,
+        "resub/end/3_compress.aag"
+      ],
+      [
+        959,
+        34,
+        "resub/end/3_resubst.aag"
+      ]
+    ],
+    "seconds": 5.177425044996198,
+    "odc": {
+      "ands": 959,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 959,
+        "pair_windows": 428
+      },
+      "rewrites": [],
+      "rows": 0
+    }
+  },
+  {
+    "round": 4,
+    "source": "resub/end/1_resubst.aag",
+    "candidates": [
+      [
+        959,
+        38,
+        "resub/end/4_dc.aag"
+      ],
+      [
+        959,
+        34,
+        "resub/end/4_resub.aag"
+      ],
+      [
+        959,
+        34,
+        "resub/end/4_compress.aag"
+      ],
+      [
+        959,
+        34,
+        "resub/end/4_resubst.aag"
+      ]
+    ],
+    "seconds": 4.360773751999659,
+    "odc": {
+      "ands": 959,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 959,
+        "pair_windows": 428
+      },
+      "rewrites": [],
+      "rows": 0
+    }
+  },
+  {
+    "round": 5,
+    "source": "resub/end/1_resubst.aag",
+    "candidates": [
+      [
+        959,
+        38,
+        "resub/end/5_dc.aag"
+      ],
+      [
+        959,
+        34,
+        "resub/end/5_resub.aag"
+      ],
+      [
+        959,
+        34,
+        "resub/end/5_compress.aag"
+      ],
+      [
+        959,
+        34,
+        "resub/end/5_resubst.aag"
+      ]
+    ],
+    "seconds": 4.392735918998369,
+    "odc": {
+      "ands": 959,
+      "depth": 34,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "stats": {
+        "visited": 959,
+        "pair_windows": 428
+      },
+      "rewrites": [],
+      "rows": 0
+    }
+  }
+]

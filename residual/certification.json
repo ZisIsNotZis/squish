@@ -1,0 +1,68 @@
+{
+  "oracle_sha256": "7ab04656adbb44939ed352a0cf41f8e22accbad1dc269f86eba5798a55f48098",
+  "assignments": 32768,
+  "candidates": {
+    "sparse_cover": {
+      "path": "sparse_cover.aag",
+      "ands": 5400,
+      "depth": 595,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "7aa2a9344ce788bbb9f889a969ac9596adb4809e038c23529d5461acc791bae7"
+    },
+    "sparse_cover_sat": {
+      "path": "sparse_cover_sat.aag",
+      "ands": 2722,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "9021c87db1d0bdda0c0e1dc266af2476357e12461db0c38a61a727f71848f38f"
+    },
+    "pattern_partition": {
+      "path": "pattern_partition.aag",
+      "ands": 6011,
+      "depth": 665,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "5177da7250b2dc7679125851c71ee888180b88523b2fe916b4425b05892d3403"
+    },
+    "pattern_partition_sat": {
+      "path": "pattern_partition_sat.aag",
+      "ands": 2805,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "a7ec6da5a28c66b8cdb208fc0fff3401f15830ba441a11ad3c3ad47281662b97"
+    }
+  },
+  "abc_sat_runs": {
+    "sparse_cover_sat": {
+      "path": "sparse_cover_sat.aag",
+      "ands": 2722,
+      "depth": 28,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "9021c87db1d0bdda0c0e1dc266af2476357e12461db0c38a61a727f71848f38f",
+      "abc_sat_seconds_including_cec": 2.1087064020030084,
+      "child_peak_KiB": 34044,
+      "abc_log": "sparse_cover_sat.log"
+    },
+    "pattern_partition_sat": {
+      "path": "pattern_partition_sat.aag",
+      "ands": 2805,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "a7ec6da5a28c66b8cdb208fc0fff3401f15830ba441a11ad3c3ad47281662b97",
+      "abc_sat_seconds_including_cec": 2.4882337210001424,
+      "child_peak_KiB": 34044,
+      "abc_log": "pattern_partition_sat.log"
+    }
+  }
+}

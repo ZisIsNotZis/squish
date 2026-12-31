@@ -1,0 +1,219 @@
+{
+  "input": "results/dyck16/round10_dc.aag",
+  "output": "results/dyck16/round11_cut.aag",
+  "inputs": 15,
+  "outputs": 30,
+  "original_ands": 1075,
+  "result_ands": 1087,
+  "locally_removed_estimate": 18,
+  "changed_roots": 17,
+  "method": "exhaustive 3-input AIG formula enumeration",
+  "local_optima_are_formula_optima": true,
+  "global_optimum_claimed": false,
+  "rewrites": [
+    {
+      "root": 24,
+      "cut": [
+        4,
+        18,
+        21
+      ],
+      "truth_table_hex": "0xab",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 28,
+      "cut": [
+        4,
+        18,
+        21
+      ],
+      "truth_table_hex": "0x57",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 40,
+      "cut": [
+        6,
+        32,
+        38
+      ],
+      "truth_table_hex": "0x75",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 146,
+      "cut": [
+        10,
+        78,
+        104
+      ],
+      "truth_table_hex": "0x2f",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 184,
+      "cut": [
+        117,
+        122,
+        141
+      ],
+      "truth_table_hex": "0xd5",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 321,
+      "cut": [
+        65,
+        114,
+        318
+      ],
+      "truth_table_hex": "0x73",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 355,
+      "cut": [
+        75,
+        78,
+        104
+      ],
+      "truth_table_hex": "0x1f",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 375,
+      "cut": [
+        8,
+        74,
+        251
+      ],
+      "truth_table_hex": "0x75",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 515,
+      "cut": [
+        283,
+        284,
+        331
+      ],
+      "truth_table_hex": "0x5d",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 546,
+      "cut": [
+        6,
+        42,
+        50
+      ],
+      "truth_table_hex": "0x57",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 632,
+      "cut": [
+        14,
+        277,
+        281
+      ],
+      "truth_table_hex": "0x1f",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 643,
+      "cut": [
+        104,
+        200,
+        641
+      ],
+      "truth_table_hex": "0x5d",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 655,
+      "cut": [
+        85,
+        283,
+        331
+      ],
+      "truth_table_hex": "0x37",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 686,
+      "cut": [
+        7,
+        162,
+        451
+      ],
+      "truth_table_hex": "0x23",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 4,
+      "removed": 2
+    },
+    {
+      "root": 884,
+      "cut": [
+        73,
+        129,
+        203
+      ],
+      "truth_table_hex": "0xf4",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 937,
+      "cut": [
+        8,
+        70,
+        284
+      ],
+      "truth_table_hex": "0xea",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 965,
+      "cut": [
+        8,
+        151,
+        251
+      ],
+      "truth_table_hex": "0x75",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    }
+  ]
+}

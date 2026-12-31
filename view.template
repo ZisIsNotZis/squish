@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Squish · 精确电路实验</title>
+<style>
+*{box-sizing:border-box}body{background:#f6f5ee;color:#163632;font:16px/1.65 system-ui;margin:0}main{max-width:1080px;margin:auto;padding:4vw 4vw 64px}header,.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}header{border-bottom:2px solid;padding-bottom:15px;letter-spacing:2px}h1{font-size:clamp(28px,5vw,58px);line-height:1.25;letter-spacing:-1px;margin:30px 0 12px}h2{font-size:21px;margin:0 0 10px}p{margin:8px 0;color:#46635d}button,select{background:#fffef9;border:1px solid #9aafa5;color:inherit;font:inherit;border-radius:5px;cursor:pointer;padding:5px 12px}button:hover{background:#d9eae2}section{border-top:1px solid #9aafa5;margin-top:28px;padding-top:22px}#pad{display:grid;gap:4px;align-items:center;min-width:610px}#pad button{padding:6px 0;font:600 22px monospace}#pad span{text-align:center;font:16px/1.9 monospace}.scroll{overflow:auto;margin-top:15px}strong,a{color:#056b5c}a{font-weight:600}.bad{background:#ffd9c1;color:#8b3613;border-radius:4px}.plot{display:grid;grid-template-columns:1fr 1fr;gap:18px}.hist{display:flex;align-items:end;height:120px;gap:1px;border-bottom:1px solid #888;margin-top:12px}.hist i{flex:1;background:#087462;min-width:0}.hist.raw i{background:#6f827e}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #d0dad2;text-align:right;padding:8px 4px}td:first-child,th:first-child{text-align:left}small{color:#566e67}#verdict{font-weight:600;margin-top:10px}@media(max-width:600px){.plot{grid-template-columns:1fr}}
+</style>
+<main>
+<header><b>SQUISH　/　DYCK-1</b><label>上下文　<select id="size"><option value="1">16 token</option><option value="0">8 token</option></select></label></header>
+<h1 id="headline"></h1><p id="claim"></p>
+<section><div class="row"><h2>改一个括号，看三种结果</h2><button id="reset">恢复示例</button></div>
+<p>起始符固定。点按任一括号，电路会重新计算每个前缀的预测。橙色表示模型和理想答案有分歧。</p>
+<div class="scroll"><div id="pad"></div></div><div id="verdict"></div>
+<small>P 表示前缀合法且还有未闭合的括号，T 表示已经平衡，F 表示出现过多余的右括号。</small></section>
+<section id="support"><h2>37 个读出通道，哪些必须保留？</h2><p>所有位置共用同一份通道清单，允许按位置重写分类逻辑。最少需要 21 个通道。下面这对输入在最后一个位置只有第 1 层的注意力头 attn_0_1 取值不同，预测也随之改变。</p><div class="row"><button onclick="example(888)">输入 888 · 末位 F</button><button onclick="example(120)">输入 120 · 末位 P</button><a href="INTERNAL.md">查看 21 组互不重叠的证据 ↗</a></div><p>只用 21 个通道重建分类器，实测仍需 2,027 门。允许跨越中间表示的电路只用 959 门。</p></section>
+<section><div class="row"><h2>每层逻辑用了多少个 AND 门</h2><a id="network" target="_blank">查看优化后逐门连线 ↗</a></div>
+<div class="plot" id="plots"></div><small>从左到右为逻辑深度。各图按各自最高门数缩放，悬停查看精确数量。</small>
+</section><section><h2>哪些方法省下了门</h2><table><thead><tr><th>实验分支</th><th>AND</th><th>深度</th></tr></thead><tbody id="stages"></tbody></table>
+<p>各分支使用同一个冻结模型。AND 为二输入门，反相、扇出和常量免费。表中的最小实测值是上界。</p>
+<div class="row"><a id="proof">逐电路验证记录 ↗</a><a href="LOWER.md">下界证明 ↗</a><a href="REPRODUCE.md">复验说明 ↗</a><a href="AGENTS.md">模型与研究边界 ↗</a></div></section></main>
+<script>
+const data=__DATA__
+function evaluate(d,x){
+ const wires=[0,...Array.from({length:d.n-1},(_,i)=>(x>>i)&1)]
+ const read=t=>wires[t>>1]^(t&1)
+ for(const [a,b] of d.nodes)wires.push(read(a)&read(b))
+ let model='',ideal='',balance=0,failed=false
+ for(let i=0;i<d.n-1;i++){
+  model+='FPT?'[read(d.outs[i*2])+2*read(d.outs[i*2+1])]
+  balance+=((x>>i)&1)?-1:1
+  failed=failed||balance<0
+  ideal+=failed?'F':balance?'P':'T'
+ }
+ return {model,ideal}
+}
+const el=id=>document.getElementById(id),num=x=>x.toLocaleString('en-US')
+let d,x
+function update(){
+ const {model,ideal}=evaluate(d,x),row=d.rows[x]
+ el('pad').style.gridTemplateColumns='70px repeat('+(d.n-1)+',1fr)'
+ el('pad').innerHTML='<b>输入</b>'+[...row].map((_,i)=>'<button aria-label="切换第 '+(i+1)+' 个括号" onclick="flip('+i+')">'+(((x>>i)&1)?')':'(')+'</button>').join('')+
+ [['原模型',row],['电路',model],['理想',ideal]].map(([name,s])=>'<b>'+name+'</b>'+[...s].map((c,i)=>'<span class="'+(c!=row[i]?'bad':'')+'">'+c+'</span>').join('')).join('')
+ el('verdict').textContent='输入 '+x+'　'+(model===row?'电路逐位复现模型':'发现电路错误')+'　'+(ideal===row?'模型与理想答案一致':'模型预测有误，电路保留了原行为')
+}
+function example(value){x=value;update()}
+function flip(i){x^=1<<i;update()}
+function load(){
+ d=data[+el('size').value];x=d.n===16?120:20
+ el("support").hidden=d.n!==16
+ el('headline').textContent=num(d.stages[0][1])+' → '+num(d.upper)+' 个 AND 门'
+ el('claim').textContent='三层分类 Transformer 在全部 '+num(d.rows.length)+' 条输入上通过验证。电路下界为 '+d.lower+' 门。原模型有 '+num(d.taskErrors)+' 条输入的预测与理想括号规则不同。'
+ const root='results/dyck'+d.n+'/'
+ el('network').href=root+d.best+'.svg';el('proof').href=root+'certificate.json'
+ el('plots').innerHTML=[['算术展开',d.raw],['最小实测电路',d.optimized]].map(([name,a],i)=>'<div><b>'+name+'</b> · 深度 '+a.length+' · 峰值 '+num(Math.max(...a))+'<div class="hist '+(i?'':'raw')+'">'+a.map((c,j)=>'<i title="深度 '+(j+1)+'，'+c+' 门" style="height:'+Math.max(1,100*c/Math.max(...a))+'%"></i>').join('')+'</div></div>').join('')
+ const names={round0_compress:'常规综合后',round15_compress:'多轮综合后',observable:'全局可观测性重写',prefix:'共享前缀状态',raw:'原始空间展开',fold:'仅常量和简单恒等式',raw_local:'原始展开后 ABC',raw_sat:'原始展开后 ABC 加 SAT',structured:'结构化算术展开',local:'结构化后 ABC',sat:'结构化后 ABC 加 SAT 扫描',reverse:'逆序共享 BDD',reverse_sat:'逆序 BDD 再综合',delta_backward_sat:'理想规则加精确残差',llm_sat:'模型建议的相邻残差编码',control_PV10_sat:'变换输出编码再修正残差'}
+ el('stages').innerHTML=d.stages.map(([k,count,depth])=>'<tr><td><a href="'+root+k+'.aag">'+(names[k]||'最小实测电路')+'</a></td><td>'+num(count)+'</td><td>'+depth+'</td></tr>').join('')
+ update()
+}
+el('size').onchange=load;el('reset').onclick=load;load()
+</script></html>

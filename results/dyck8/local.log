@@ -1,0 +1,2 @@
+======== ABC command line "read_aiger <tmp>/src.aig; strash; rewrite; refactor; balance; rewrite; refactor; balance; resub; rewrite; balance; print_stats; write_aiger -s <tmp>/out.aig"
+[1;37m<tmp>/src          :[0m i/o =    7/   14  lat =    0  and =  27477  lev =117

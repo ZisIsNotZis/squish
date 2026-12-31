@@ -1,0 +1,26 @@
+{
+  "input": "results/dyck8/natural_sat.aag",
+  "output": "results/dyck8/natural_sat_exact.aag",
+  "inputs": 7,
+  "outputs": 14,
+  "original_ands": 26,
+  "result_ands": 26,
+  "locally_removed_estimate": 1,
+  "changed_roots": 1,
+  "method": "exhaustive 3-input AIG formula enumeration",
+  "local_optima_are_formula_optima": true,
+  "global_optimum_claimed": false,
+  "rewrites": [
+    {
+      "root": 9,
+      "cut": [
+        1,
+        2
+      ],
+      "truth_table_hex": "0x1",
+      "formula_and_optimum": 1,
+      "cone_internal_and": 2,
+      "removed": 1
+    }
+  ]
+}

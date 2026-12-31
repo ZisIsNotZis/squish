@@ -1,0 +1,107 @@
+{
+  "attn": {
+    "outputs": 1023,
+    "checks": {
+      "attn_raw.aag": {
+        "ands": 10641,
+        "depth": 57,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      "attn_raw_sat.aag": {
+        "ands": 572,
+        "depth": 18,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      "attn_bdd.aag": {
+        "ands": 851,
+        "depth": 28,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      "attn_bdd_sat.aag": {
+        "ands": 420,
+        "depth": 12,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    },
+    "seconds": 0.8245284140002695,
+    "peak_KiB": 77792
+  },
+  "mlp": {
+    "outputs": 403,
+    "checks": {
+      "mlp_raw.aag": {
+        "ands": 8967,
+        "depth": 72,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      "mlp_raw_sat.aag": {
+        "ands": 262,
+        "depth": 20,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      "mlp_bdd.aag": {
+        "ands": 491,
+        "depth": 28,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      "mlp_bdd_sat.aag": {
+        "ands": 236,
+        "depth": 13,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    },
+    "seconds": 0.6683917919999658,
+    "peak_KiB": 78560
+  },
+  "all": {
+    "outputs": 1426,
+    "checks": {
+      "all_raw.aag": {
+        "ands": 11631,
+        "depth": 72,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      "all_raw_sat.aag": {
+        "ands": 627,
+        "depth": 24,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      "all_bdd.aag": {
+        "ands": 1216,
+        "depth": 28,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      },
+      "all_bdd_sat.aag": {
+        "ands": 548,
+        "depth": 14,
+        "assignments": 32768,
+        "mismatches": 0,
+        "first": null
+      }
+    },
+    "seconds": 0.947995715000161,
+    "peak_KiB": 84512
+  }
+}

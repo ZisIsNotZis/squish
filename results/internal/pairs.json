@@ -1,0 +1,250 @@
+[
+  {
+    "position": 15,
+    "x": 888,
+    "y": 120,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_0_1_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 14274,
+    "y": 13186,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_0_2_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 15268,
+    "y": 15108,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_0_3_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 5464,
+    "y": 1112,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_0_4_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 32648,
+    "y": 32640,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_0_5_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 2424,
+    "y": 120,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_0_7_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 15064,
+    "y": 14872,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_1_0_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 32656,
+    "y": 32640,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_1_1_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 32642,
+    "y": 32640,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_1_3_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 28762,
+    "y": 28698,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_1_4_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 14,
+    "x": 13652,
+    "y": 13636,
+    "first": "T",
+    "second": "P",
+    "different": [
+      "attn_1_5_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 21488,
+    "y": 21344,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_2_3_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 12756,
+    "y": 12676,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_2_4_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 24472,
+    "y": 24328,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_2_5_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 16096,
+    "y": 15904,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_2_6_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 32644,
+    "y": 32640,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_2_7_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 9688,
+    "y": 1496,
+    "first": "P",
+    "second": "F",
+    "different": [
+      "attn_0_6_outputs",
+      "mlp_0_1_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 28954,
+    "y": 28698,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_1_7_outputs",
+      "mlp_1_1_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 28826,
+    "y": 28698,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_1_2_outputs",
+      "mlp_1_2_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 15,
+    "x": 22472,
+    "y": 22344,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_1_6_outputs",
+      "mlp_1_2_outputs"
+    ],
+    "disjoint": false
+  },
+  {
+    "position": 15,
+    "x": 24304,
+    "y": 24160,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "attn_2_0_outputs",
+      "mlp_2_2_outputs"
+    ],
+    "disjoint": true
+  },
+  {
+    "position": 14,
+    "x": 15460,
+    "y": 7268,
+    "first": "F",
+    "second": "P",
+    "different": [
+      "mlp_0_0_outputs",
+      "tokens"
+    ],
+    "disjoint": true
+  }
+]

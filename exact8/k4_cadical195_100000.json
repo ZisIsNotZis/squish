@@ -1,0 +1,17 @@
+{
+  "hidden": 4,
+  "total": 13,
+  "targets": 9,
+  "status": "UNSAT",
+  "backend": "cadical195",
+  "limit": 100000,
+  "variables": 5726,
+  "solver_stats": {
+    "restarts": 1958,
+    "conflicts": 50355,
+    "decisions": 134775,
+    "propagations": 19442489
+  },
+  "seconds": 2.841677664000599,
+  "peak_KiB": 55640
+}

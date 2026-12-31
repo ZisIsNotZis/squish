@@ -1,0 +1,22 @@
+{
+  "candidate": {
+    "reason": "Group variables by their signed-output pattern so that shared subfunctions are reused across roots; place the common (1,1,-1) block first, then the mixed-sign pair, then the remaining (\u22121,\u22121,1) block.",
+    "order": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      3,
+      6
+    ]
+  },
+  "check": {
+    "ands": 90,
+    "depth": 14,
+    "assignments": 256,
+    "mismatches": 0,
+    "first": null
+  }
+}

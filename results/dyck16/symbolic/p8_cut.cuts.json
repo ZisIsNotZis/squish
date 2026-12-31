@@ -1,0 +1,279 @@
+{
+  "input": "results/dyck16/symbolic/p7_compress.aag",
+  "output": "results/dyck16/symbolic/p8_cut.aag",
+  "inputs": 15,
+  "outputs": 30,
+  "original_ands": 1079,
+  "result_ands": 1095,
+  "locally_removed_estimate": 23,
+  "changed_roots": 22,
+  "method": "exhaustive 3-input AIG formula enumeration",
+  "local_optima_are_formula_optima": true,
+  "global_optimum_claimed": false,
+  "rewrites": [
+    {
+      "root": 24,
+      "cut": [
+        4,
+        18,
+        21
+      ],
+      "truth_table_hex": "0xab",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 28,
+      "cut": [
+        4,
+        18,
+        21
+      ],
+      "truth_table_hex": "0x57",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 40,
+      "cut": [
+        6,
+        32,
+        38
+      ],
+      "truth_table_hex": "0x75",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 48,
+      "cut": [
+        7,
+        44,
+        46
+      ],
+      "truth_table_hex": "0x57",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 79,
+      "cut": [
+        6,
+        32,
+        38
+      ],
+      "truth_table_hex": "0xba",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 184,
+      "cut": [
+        7,
+        46,
+        182
+      ],
+      "truth_table_hex": "0xab",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 189,
+      "cut": [
+        10,
+        96,
+        118
+      ],
+      "truth_table_hex": "0x2f",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 298,
+      "cut": [
+        8,
+        92,
+        252
+      ],
+      "truth_table_hex": "0x75",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 303,
+      "cut": [
+        93,
+        96,
+        118
+      ],
+      "truth_table_hex": "0x1f",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 491,
+      "cut": [
+        211,
+        216,
+        382
+      ],
+      "truth_table_hex": "0x5d",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 519,
+      "cut": [
+        214,
+        311,
+        329
+      ],
+      "truth_table_hex": "0x73",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 527,
+      "cut": [
+        8,
+        84,
+        373
+      ],
+      "truth_table_hex": "0x75",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 581,
+      "cut": [
+        8,
+        225,
+        289
+      ],
+      "truth_table_hex": "0x57",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 634,
+      "cut": [
+        14,
+        280,
+        284
+      ],
+      "truth_table_hex": "0x1f",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 642,
+      "cut": [
+        118,
+        202,
+        640
+      ],
+      "truth_table_hex": "0x5d",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 692,
+      "cut": [
+        7,
+        154,
+        436
+      ],
+      "truth_table_hex": "0x23",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 4,
+      "removed": 2
+    },
+    {
+      "root": 763,
+      "cut": [
+        8,
+        54,
+        329
+      ],
+      "truth_table_hex": "0xea",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 815,
+      "cut": [
+        8,
+        288,
+        289
+      ],
+      "truth_table_hex": "0x5d",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 925,
+      "cut": [
+        91,
+        128,
+        174
+      ],
+      "truth_table_hex": "0xf4",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 971,
+      "cut": [
+        84,
+        351,
+        969
+      ],
+      "truth_table_hex": "0x73",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 995,
+      "cut": [
+        8,
+        183,
+        252
+      ],
+      "truth_table_hex": "0x75",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 1091,
+      "cut": [
+        15,
+        285,
+        633
+      ],
+      "truth_table_hex": "0xec",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    }
+  ]
+}

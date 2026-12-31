@@ -1,0 +1,100 @@
+{
+  "input": "results/linear/llm.aag",
+  "output": "results/linear/exact/llm.aag",
+  "inputs": 8,
+  "outputs": 3,
+  "original_ands": 90,
+  "result_ands": 91,
+  "locally_removed_estimate": 8,
+  "changed_roots": 7,
+  "method": "exhaustive 3-input AIG formula enumeration",
+  "local_optima_are_formula_optima": true,
+  "global_optimum_claimed": false,
+  "rewrites": [
+    {
+      "root": 10,
+      "cut": [
+        4,
+        7
+      ],
+      "truth_table_hex": "0x1",
+      "formula_and_optimum": 1,
+      "cone_internal_and": 2,
+      "removed": 1
+    },
+    {
+      "root": 11,
+      "cut": [
+        4,
+        7,
+        8
+      ],
+      "truth_table_hex": "0x10",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 15,
+      "cut": [
+        4,
+        7,
+        8
+      ],
+      "truth_table_hex": "0xe",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 53,
+      "cut": [
+        4,
+        7,
+        8
+      ],
+      "truth_table_hex": "0x1",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 4,
+      "removed": 2
+    },
+    {
+      "root": 54,
+      "cut": [
+        6,
+        8,
+        10
+      ],
+      "truth_table_hex": "0x20",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 55,
+      "cut": [
+        4,
+        7,
+        8
+      ],
+      "truth_table_hex": "0xe0",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 58,
+      "cut": [
+        6,
+        8,
+        10
+      ],
+      "truth_table_hex": "0x45",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    }
+  ],
+  "mismatches": 0,
+  "verify_assignments": 256
+}

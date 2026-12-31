@@ -1,0 +1,356 @@
+{
+  "oracle_sha256": "36bea148d8e18f63245aebdbdb8c4464a493fe720f590bacef9ada83ad458ee3",
+  "stages": {
+    "delta_backward": {
+      "ands": 45,
+      "depth": 14,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "32ae6a0db633f659a9e35f8cfadca5093771492c2d7ee03b53407498973fbea2"
+    },
+    "delta_backward_sat": {
+      "ands": 25,
+      "depth": 10,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "325b76e51b51e933cd5383d3d671def66e2cc111030230f71f0182d43e2de2a5"
+    },
+    "delta_forward": {
+      "ands": 45,
+      "depth": 14,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "32ae6a0db633f659a9e35f8cfadca5093771492c2d7ee03b53407498973fbea2"
+    },
+    "delta_forward_sat": {
+      "ands": 25,
+      "depth": 10,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "325b76e51b51e933cd5383d3d671def66e2cc111030230f71f0182d43e2de2a5"
+    },
+    "fold": {
+      "ands": 167327,
+      "depth": 139,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "072312a577cb71b8c58021f834c14add1313c521d8fac74bb0d34dea933d3118"
+    },
+    "head": {
+      "ands": 142055,
+      "depth": 136,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "325a2258a32c0a42f9124b3ebdb48a310565c16cb6a0c63b5c3d606bf58aaa6a"
+    },
+    "layer": {
+      "ands": 141453,
+      "depth": 136,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "3bd7b11995254048e21f2fe2ab6cc497ccc247e19fe2a19fefc516649b5e40b2"
+    },
+    "local": {
+      "ands": 27477,
+      "depth": 117,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "7f640a0ff74e41ca4f1a13fd109d1f253ab865f637c48fdcc4d0922ef57abdb5"
+    },
+    "natural": {
+      "ands": 69,
+      "depth": 11,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "b2a190cf61a4ea5a8015195165846870aa71b215f793888aee47c6c95e9bef48"
+    },
+    "natural_abc": {
+      "ands": 28,
+      "depth": 6,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "e61c7db348946ba728160b79542bad9f4e0c26120df57fd27dde69d3da7a6fc4"
+    },
+    "natural_sat": {
+      "ands": 26,
+      "depth": 6,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "76ca2adfe6a6944a108fc12432f479e9f6219357f8c3f864343e460be49e216d"
+    },
+    "natural_sat_exact": {
+      "ands": 26,
+      "depth": 6,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "e8329eb03fef82b2a57a1cd724f9c32375c45b1281533e8eef63ec884f373cc6"
+    },
+    "prefix": {
+      "ands": 18,
+      "depth": 11,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "c337fbe4c9d427fe300ec9956039082f46ba4e489175f2b8ad006df40e8d18af"
+    },
+    "raw": {
+      "ands": 386802,
+      "depth": 184,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "fe813b5e2be6367df86f4cdc529db654e557c540601756fa67d9a39dcb6baaa8"
+    },
+    "raw_local": {
+      "ands": 27477,
+      "depth": 117,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "7f640a0ff74e41ca4f1a13fd109d1f253ab865f637c48fdcc4d0922ef57abdb5"
+    },
+    "raw_sat": {
+      "ands": 10003,
+      "depth": 216,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "34a51e1db2626cf4142ec9910fe0a7a5fdc31cba0f81111bdad29f15dcabb28f"
+    },
+    "reverse": {
+      "ands": 36,
+      "depth": 12,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "973f1df2a92a4744a23d6a8ed89680436ca56fa6451bce0a89de525cc80c615c"
+    },
+    "reverse_sat": {
+      "ands": 19,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "0428574949a6d7874bbc29e4716e7a8b6b64679f78d29dec2d5c1c45518c9ccb"
+    },
+    "reverse_sat_exact": {
+      "ands": 21,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "f148228ec0c31acb0d60103d292552f80389c2f9b60503562cc1e0f18ff9edfd"
+    },
+    "round0_compress": {
+      "ands": 19,
+      "depth": 8,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "6ba4bc98ce7317f07a605e924567b5ee07528e6f460a5213811c2c61a5d2bb40"
+    },
+    "round0_cut": {
+      "ands": 21,
+      "depth": 7,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "7ef934369200d8228560adb9238e84b862dea043a604614d037bfc1c73fdc212"
+    },
+    "round0_dc": {
+      "ands": 19,
+      "depth": 8,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "86d53a0445245122ba163b674e2476c45cbe4298451dafe881cf4d1cc64a79f1"
+    },
+    "round0_gia": {
+      "ands": 26,
+      "depth": 7,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "de7f69289f3aa12e7707a2544209f6f05ec35ffe81907b5e443a4e7b8c333a59"
+    },
+    "round0_resub": {
+      "ands": 19,
+      "depth": 8,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "c4190fba8be8dba8d2eadf175928e8ba456172bb0c4828a29314f9697484b810"
+    },
+    "sat": {
+      "ands": 10003,
+      "depth": 216,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "34a51e1db2626cf4142ec9910fe0a7a5fdc31cba0f81111bdad29f15dcabb28f"
+    },
+    "sift0": {
+      "ands": 35,
+      "depth": 12,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "ce76b801f9db5650b2e655c67079aa8bd96226c9badc39cfd2bc19e34ec4976b"
+    },
+    "sift0_sat": {
+      "ands": 19,
+      "depth": 10,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "b22cff94fb3fc5bd14403db64e41e71414a56b1aa4f856be3ff94a4f939ba627"
+    },
+    "sift1": {
+      "ands": 36,
+      "depth": 12,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "973f1df2a92a4744a23d6a8ed89680436ca56fa6451bce0a89de525cc80c615c"
+    },
+    "sift1_sat": {
+      "ands": 19,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "0428574949a6d7874bbc29e4716e7a8b6b64679f78d29dec2d5c1c45518c9ccb"
+    },
+    "sift2": {
+      "ands": 37,
+      "depth": 12,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "9d2a485b29f926bde4ae5f42371645654e7b7c84e25fd412df1257a6a9d6619a"
+    },
+    "sift2_sat": {
+      "ands": 19,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "1ff97f65fa84eb8614361c1899abd7fa4f0971d13432cc1a3d0df5e97678a1ab"
+    },
+    "sift3": {
+      "ands": 37,
+      "depth": 12,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "2205be863f04d4bd97411ad30f19e0059c60abc833b14867d732dc3e06a5cbcc"
+    },
+    "sift3_sat": {
+      "ands": 20,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "3cbb8977e764d1ce985eb2f766b1601933fee76cf59abcf41560e86ae82d0f35"
+    },
+    "sift4": {
+      "ands": 37,
+      "depth": 12,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "c8a8c0a887a15c7b68f740dcefb4e930e592e3ce71bcdfb03f238a7da044f8ec"
+    },
+    "sift4_sat": {
+      "ands": 20,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "3cbb8977e764d1ce985eb2f766b1601933fee76cf59abcf41560e86ae82d0f35"
+    },
+    "sift5": {
+      "ands": 37,
+      "depth": 12,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "487fe7d15e4fda4fc9315598e5911fdd0786cf5dfb280bd431ded1b8ab9e67e9"
+    },
+    "sift5_sat": {
+      "ands": 21,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "f99f89ee7e3f811cc258ec7519803aeb968a4a96ecd919add01aaedaf9ed97cf"
+    },
+    "sift6": {
+      "ands": 38,
+      "depth": 12,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "7955059e9088992ef090883c6d9a35116512133316b997a36c35cb0d720c4709"
+    },
+    "sift6_sat": {
+      "ands": 19,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "0428574949a6d7874bbc29e4716e7a8b6b64679f78d29dec2d5c1c45518c9ccb"
+    },
+    "sift7": {
+      "ands": 38,
+      "depth": 12,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "2cd1d7adfca3c8fbabdbac05148da33039ce4194f14e61297c62ede2dd3219e3"
+    },
+    "sift7_sat": {
+      "ands": 19,
+      "depth": 8,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "6ba4bc98ce7317f07a605e924567b5ee07528e6f460a5213811c2c61a5d2bb40"
+    },
+    "structured": {
+      "ands": 141210,
+      "depth": 136,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "ab1d28c281ffd19cb180f4069d8ace7176de93287d0b4608f83bebbea8bbb900"
+    },
+    "token": {
+      "ands": 143568,
+      "depth": 136,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "1a7bc3c7675603d654c699d4ca33c7aa6189c869ebccab9b0970e7b068f62d40"
+    }
+  },
+  "lower": 16,
+  "elimination_bound": 13,
+  "nontrivial_outputs": 9,
+  "hidden_bound": 4,
+  "best": "prefix",
+  "task_errors": 0,
+  "first_errors": []
+}

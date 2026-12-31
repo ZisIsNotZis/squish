@@ -1,0 +1,5 @@
+======== ABC command line "read_aiger <tmp>/in.aig; strash; rewrite; refactor; balance; rewrite; refactor; balance; resub; rewrite; balance; dch; ifraig; print_stats; write_aiger -s <tmp>/out.aig"
+Warning: The choice nodes in the initial AIG are removed by strashing.
+[1;37m<tmp>/in           :[0m i/o =   15/   30  lat =    0  and =   1396  lev = 25
+======== ABC command line "cec <tmp>/in.aig <tmp>/out.aig"
+Networks are equivalent.  Time =     0.16 sec

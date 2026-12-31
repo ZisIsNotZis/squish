@@ -1,0 +1,9 @@
+{
+  "ands": 64424,
+  "depth": 216,
+  "assignments": 32768,
+  "mismatches": 0,
+  "first": null,
+  "total_s": 24.63910390199453,
+  "child_peak_KiB": 592972
+}

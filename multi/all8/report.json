@@ -1,0 +1,168 @@
+[
+  {
+    "round": 0,
+    "source": "exact8/prefix.aag",
+    "before": 18,
+    "best": 18,
+    "library_states": 9412,
+    "max_gates": 4,
+    "seconds": 0.0017650869995122775,
+    "trials": [
+      {
+        "leaves": [
+          1,
+          2,
+          3
+        ],
+        "roots": [
+          11,
+          12
+        ],
+        "allowed": [
+          234,
+          20,
+          234,
+          1
+        ],
+        "minimum": 3,
+        "targets": [
+          21,
+          3
+        ],
+        "global_size": 18
+      },
+      {
+        "leaves": [
+          3,
+          4,
+          8
+        ],
+        "roots": [
+          13,
+          18
+        ],
+        "allowed": [
+          107,
+          142,
+          26,
+          142
+        ],
+        "minimum": 3,
+        "targets": [
+          140,
+          16
+        ],
+        "global_size": 18
+      },
+      {
+        "leaves": [
+          1,
+          10,
+          13
+        ],
+        "roots": [
+          14,
+          15
+        ],
+        "allowed": [
+          238,
+          16,
+          1,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          16,
+          1
+        ],
+        "global_size": 18
+      },
+      {
+        "leaves": [
+          4,
+          11,
+          12
+        ],
+        "roots": [
+          14,
+          15
+        ],
+        "allowed": [
+          51,
+          56,
+          244,
+          48
+        ],
+        "minimum": 3,
+        "targets": [
+          8,
+          196
+        ],
+        "global_size": 18
+      },
+      {
+        "leaves": [
+          4,
+          11,
+          12
+        ],
+        "roots": [
+          14,
+          19
+        ],
+        "allowed": [
+          115,
+          56,
+          180,
+          48
+        ]
+      },
+      {
+        "leaves": [
+          4,
+          11,
+          12
+        ],
+        "roots": [
+          15,
+          19
+        ],
+        "allowed": [
+          59,
+          112,
+          48,
+          180
+        ],
+        "minimum": 4,
+        "targets": [
+          196,
+          132
+        ],
+        "global_size": 18
+      },
+      {
+        "leaves": [
+          5,
+          11,
+          13
+        ],
+        "roots": [
+          16,
+          17
+        ],
+        "allowed": [
+          12,
+          64,
+          179,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          64,
+          179
+        ],
+        "global_size": 19
+      }
+    ]
+  }
+]

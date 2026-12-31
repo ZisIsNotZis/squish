@@ -1,0 +1,128 @@
+"""Lower bound for signed-edge AND DAGs by deleting hidden gates under restrictions."""
+import json
+from pathlib import Path
+from functools import lru_cache
+from aig import tables
+from bench import truth
+
+@lru_cache(None)
+def basis(n):
+    mask,inputs=tables(n)
+    return mask,tuple(inputs),{0,*inputs,mask,*(x^mask for x in inputs)}
+
+
+def normalize(n,rows):
+    mask,_,free=basis(n)
+    return tuple(sorted({min(x,x^mask) for x in rows if x not in free}))
+
+
+def split(n,rows,j):
+    mask,cols,_=basis(n)
+    # Move j to the most significant axis, then take contiguous halves.
+    k=(1<<(n-1))-(1<<j)
+    lanes=cols[j] & (mask^cols[-1])
+    half=(1<<(1<<(n-1)))-1
+    branches=[[],[]]
+    changed=direct=0
+    unate=False
+    count=0
+    for y in rows:
+        diff=(y^(y>>k))&lanes
+        y ^= diff^(diff<<k)
+        u,v=y&half,y>>(1<<(n-1))
+        branches[0].append(u)
+        branches[1].append(v)
+        if u==v:
+            continue
+        count+=1
+        changed |= u^v
+        if u in (0,half) or v in (0,half):
+            direct |= u^v
+        if u&v in (u,v):
+            unate=True
+    mandatory=int(bool(changed & ~direct))
+    extra=int(bool(changed) and not unate)
+    return [normalize(n-1,b) for b in branches],mandatory,extra,count
+
+
+def search(n,rows,width=18):
+    # A witness where direct target gates do not change forces a hidden child.
+    # Every restriction deletes this child. Keep a beam of distinct cofactors.
+    beam=[(rows,[])]
+    best=[]
+    for k in range(n,1,-1):
+        seen={}
+        for state,path in beam:
+            for j in range(k):
+                sub,forced,_,_=split(k,state,j)
+                if not forced:
+                    continue
+                for bit,branch in enumerate(sub):
+                    if branch not in seen:
+                        seen[branch]=path+[(j,bit)]
+        if not seen:
+            break
+        beam=sorted(seen.items(),key=lambda item:-len(item[0]))[:width]
+        best=beam[0][1]
+    return best
+
+
+def load(n):
+    labels=Path(f"models/dyck/oracle{n+1}.txt").read_text().splitlines()
+    assert len(labels)==1<<n
+    def oracle(bits):
+        row=labels[sum(b<<i for i,b in enumerate(bits))]
+        return [int(c==label) for c in row for label in "PT"]
+    return normalize(n,truth(n,oracle))
+
+
+def check(n,rows,path):
+    active=list(range(n))
+    records=[]
+    for j,bit in path:
+        branches,forced,extra,count=split(n,rows,j)
+        assert forced and bit in (0,1)
+        records.append(dict(variable=active[j],bit=bit,nonfree_targets=len(rows),affected=count))
+        active[j]=active[-1]
+        active.pop()
+        rows=branches[bit]
+        n-=1
+    return records
+
+if __name__=="__main__":
+    for n in (7,15):
+        rows=load(n)
+        path=search(n,rows)
+        certificate=check(n,rows,path)
+        data=dict(targets=len(rows),hidden=len(path),lower=len(rows)+len(path),steps=certificate)
+        Path(f"results/dyck{n+1}/hidden.json").write_text(json.dumps(data,indent=2))
+        print(data,flush=True)
+
+
+def adaptive(n,rows):
+    """Require both cofactor certificates when the controlling polarity is unknown."""
+    path=search(n,rows)
+    best=len(path)
+    proof={"path":path}
+    if n<=2:
+        return best,proof
+    for j in reversed(range(n)):
+        branches,forced,extra,_=split(n,rows,j)
+        if not extra:
+            continue
+        assert forced
+        children=[adaptive(n-1,branch) for branch in branches]
+        bound=2+min(x[0] for x in children)
+        if bound>best:
+            best=bound
+            proof={"variable":j,"children":[x[1] for x in children]}
+    return best,proof
+
+
+if __name__=="__main__":
+    for n in (7,15):
+        rows=load(n)
+        count,proof=adaptive(n,rows)
+        data=dict(targets=len(rows),hidden=count,lower=len(rows)+count,proof=proof)
+        Path(f"results/dyck{n+1}/adaptive.json").write_text(json.dumps(data,indent=2))
+        print(n,count,data["lower"],flush=True)

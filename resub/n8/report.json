@@ -1,0 +1,18 @@
+[
+  {
+    "ands": 19,
+    "depth": 8,
+    "assignments": 128,
+    "mismatches": 0,
+    "first": null,
+    "stats": {
+      "visited": 19,
+      "pair_windows": 5
+    },
+    "rewrites": [],
+    "rows": 34,
+    "source": "results/dyck8/round0_compress.aag",
+    "seconds": 0.01899465599854011,
+    "peak_KiB": 24100
+  }
+]

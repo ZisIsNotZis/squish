@@ -1,0 +1,65 @@
+{
+  "natural": {
+    "ands": 69,
+    "depth": 11,
+    "assignments": 128,
+    "mismatches": 0,
+    "first": null,
+    "seconds": 0.0070668929984094575,
+    "process_peak_KiB": 62404
+  },
+  "reverse": {
+    "ands": 36,
+    "depth": 12,
+    "assignments": 128,
+    "mismatches": 0,
+    "first": null,
+    "seconds": 0.007053909997921437,
+    "process_peak_KiB": 62404
+  },
+  "natural_abc": {
+    "ands": 28,
+    "depth": 6,
+    "assignments": 128,
+    "mismatches": 0,
+    "first": null,
+    "seconds": 0.12397336600042763,
+    "process_peak_KiB": 62404
+  },
+  "natural_sat": {
+    "ands": 26,
+    "depth": 6,
+    "assignments": 128,
+    "mismatches": 0,
+    "first": null,
+    "seconds": 0.12140280699895811,
+    "process_peak_KiB": 62404
+  },
+  "reverse_sat": {
+    "ands": 19,
+    "depth": 9,
+    "assignments": 128,
+    "mismatches": 0,
+    "first": null,
+    "seconds": 0.11719682300099521,
+    "process_peak_KiB": 62404
+  },
+  "natural_sat_exact": {
+    "ands": 26,
+    "depth": 6,
+    "assignments": 128,
+    "mismatches": 0,
+    "first": null,
+    "seconds": 0.00960004199805553,
+    "process_peak_KiB": 62404
+  },
+  "reverse_sat_exact": {
+    "ands": 21,
+    "depth": 9,
+    "assignments": 128,
+    "mismatches": 0,
+    "first": null,
+    "seconds": 0.008173775997420307,
+    "process_peak_KiB": 62404
+  }
+}

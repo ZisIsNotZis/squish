@@ -1,0 +1,85 @@
+{
+  "targets": 21,
+  "hidden": 13,
+  "lower": 34,
+  "steps": [
+    {
+      "variable": 3,
+      "bit": 1,
+      "nonfree_targets": 21,
+      "affected": 18
+    },
+    {
+      "variable": 14,
+      "bit": 0,
+      "nonfree_targets": 21,
+      "affected": 1
+    },
+    {
+      "variable": 13,
+      "bit": 1,
+      "nonfree_targets": 21,
+      "affected": 3
+    },
+    {
+      "variable": 12,
+      "bit": 0,
+      "nonfree_targets": 21,
+      "affected": 4
+    },
+    {
+      "variable": 11,
+      "bit": 1,
+      "nonfree_targets": 21,
+      "affected": 6
+    },
+    {
+      "variable": 10,
+      "bit": 1,
+      "nonfree_targets": 21,
+      "affected": 7
+    },
+    {
+      "variable": 9,
+      "bit": 1,
+      "nonfree_targets": 21,
+      "affected": 9
+    },
+    {
+      "variable": 4,
+      "bit": 0,
+      "nonfree_targets": 21,
+      "affected": 16
+    },
+    {
+      "variable": 6,
+      "bit": 1,
+      "nonfree_targets": 20,
+      "affected": 12
+    },
+    {
+      "variable": 5,
+      "bit": 0,
+      "nonfree_targets": 19,
+      "affected": 14
+    },
+    {
+      "variable": 2,
+      "bit": 0,
+      "nonfree_targets": 17,
+      "affected": 15
+    },
+    {
+      "variable": 7,
+      "bit": 1,
+      "nonfree_targets": 12,
+      "affected": 10
+    },
+    {
+      "variable": 8,
+      "bit": 0,
+      "nonfree_targets": 6,
+      "affected": 4
+    }
+  ]
+}

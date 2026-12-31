@@ -1,0 +1,115 @@
+{
+  "input": "results/dyck8/round0_compress.aag",
+  "output": "multi/dyck8.aag",
+  "source_sha256": "6ba4bc98ce7317f07a605e924567b5ee07528e6f460a5213811c2c61a5d2bb40",
+  "output_sha256": "511cbc191b6043c998790050c9d1a828f0960f239e417390c6419c8ffb8450e1",
+  "inputs": 7,
+  "outputs": 14,
+  "original_ands": 19,
+  "result_ands": 19,
+  "delta_ands": 0,
+  "candidate_groups": 2,
+  "groups_checked": 2,
+  "local_exact_improvements": 1,
+  "globally_kept_rewrites": 0,
+  "max_gates": 4,
+  "state_cap": 250000,
+  "elapsed_seconds": 0.016,
+  "search": "complete BFS over sets of available 3-input truth functions, modulo free output polarity; bounded by gate depth and state cap",
+  "global_optimum_claimed": false,
+  "tested": [
+    {
+      "cut": [
+        1,
+        2,
+        3
+      ],
+      "roots": [
+        11,
+        12
+      ],
+      "outputs": 2,
+      "old_cone_ands": 5,
+      "exact_search": {
+        "minimum": 4,
+        "proof": "complete BFS exhausted all states at depths < 4",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          994,
+          343
+        ],
+        "_witness": [
+          [
+            85,
+            15,
+            0,
+            0,
+            5,
+            false
+          ],
+          [
+            51,
+            15,
+            1,
+            1,
+            63,
+            true
+          ],
+          [
+            51,
+            5,
+            0,
+            0,
+            1,
+            false
+          ],
+          [
+            85,
+            63,
+            0,
+            0,
+            21,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "cut": [
+        4,
+        11,
+        12
+      ],
+      "roots": [
+        14,
+        15
+      ],
+      "outputs": 2,
+      "old_cone_ands": 3,
+      "exact_search": {
+        "minimum": 3,
+        "proof": "complete BFS exhausted all states at depths < 3",
+        "states_by_depth": [
+          1,
+          12,
+          114,
+          94
+        ]
+      }
+    }
+  ],
+  "global_trials": [
+    {
+      "roots": [
+        11,
+        12
+      ],
+      "global_ands_with_trial": 20,
+      "global_delta_from_current": 1,
+      "kept": false
+    }
+  ],
+  "rewrites": []
+}

@@ -1,0 +1,39 @@
+{
+  "input": "results/linear/sat.aag",
+  "output": "results/linear/sat_exact.aag",
+  "inputs": 8,
+  "outputs": 3,
+  "original_ands": 53,
+  "result_ands": 55,
+  "locally_removed_estimate": 2,
+  "changed_roots": 2,
+  "method": "exhaustive 3-input AIG formula enumeration",
+  "local_optima_are_formula_optima": true,
+  "global_optimum_claimed": false,
+  "rewrites": [
+    {
+      "root": 25,
+      "cut": [
+        3,
+        9,
+        10
+      ],
+      "truth_table_hex": "0xd",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    },
+    {
+      "root": 35,
+      "cut": [
+        15,
+        18,
+        25
+      ],
+      "truth_table_hex": "0x1f",
+      "formula_and_optimum": 2,
+      "cone_internal_and": 3,
+      "removed": 1
+    }
+  ]
+}

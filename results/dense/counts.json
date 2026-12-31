@@ -1,0 +1,69 @@
+{
+  "trained": {
+    "unshared_sums": 2348928,
+    "shared_sums": 535156,
+    "max_sum_depth": 12,
+    "distinct_vectors": 6144,
+    "readout_add_sub": 5376,
+    "centering": 768
+  },
+  "blocks": {
+    "0": 581515,
+    "6": 581515,
+    "7": 616503,
+    "8": 584260,
+    "9": 548752,
+    "10": 535156,
+    "11": 550411,
+    "12": 581515,
+    "13": 605913,
+    "14": 606799,
+    "15": 600366,
+    "16": 579318
+  },
+  "best": 10,
+  "shuffled": [
+    {
+      "unshared_sums": 2348928,
+      "shared_sums": 535994,
+      "max_sum_depth": 12,
+      "distinct_vectors": 6144,
+      "readout_add_sub": 5376,
+      "centering": 768
+    },
+    {
+      "unshared_sums": 2348928,
+      "shared_sums": 535952,
+      "max_sum_depth": 12,
+      "distinct_vectors": 6144,
+      "readout_add_sub": 5376,
+      "centering": 768
+    },
+    {
+      "unshared_sums": 2348928,
+      "shared_sums": 535999,
+      "max_sum_depth": 12,
+      "distinct_vectors": 6144,
+      "readout_add_sub": 5376,
+      "centering": 768
+    },
+    {
+      "unshared_sums": 2348928,
+      "shared_sums": 536140,
+      "max_sum_depth": 12,
+      "distinct_vectors": 6144,
+      "readout_add_sub": 5376,
+      "centering": 768
+    },
+    {
+      "unshared_sums": 2348928,
+      "shared_sums": 536129,
+      "max_sum_depth": 12,
+      "distinct_vectors": 6144,
+      "readout_add_sub": 5376,
+      "centering": 768
+    }
+  ],
+  "seconds": 12.326109397999971,
+  "peak_KiB": 196904
+}

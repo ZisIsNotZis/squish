@@ -1,0 +1,37 @@
+{
+  "states": [
+    2,
+    3,
+    5,
+    9,
+    16,
+    28,
+    50,
+    86,
+    126,
+    170,
+    190,
+    155,
+    46,
+    4,
+    1
+  ],
+  "checks": [
+    {
+      "ands": 2475,
+      "depth": 41,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    },
+    {
+      "ands": 1565,
+      "depth": 29,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null
+    }
+  ],
+  "seconds": 1.8429724749998968,
+  "peak_KiB": 43960
+}

@@ -1,0 +1,7 @@
+c turning on binary mode checking
+c parsing input formula with 6345 variables and 175529 clauses
+c finished parsing, read 16455423 bytes from proof file
+c ERROR: no conflict
+
+s NOT VERIFIED
+c verification time: 2.494 seconds

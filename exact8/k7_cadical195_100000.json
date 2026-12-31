@@ -1,0 +1,17 @@
+{
+  "hidden": 7,
+  "total": 16,
+  "targets": 9,
+  "status": "UNKNOWN",
+  "backend": "cadical195",
+  "limit": 100000,
+  "variables": 7610,
+  "solver_stats": {
+    "restarts": 6235,
+    "conflicts": 100003,
+    "decisions": 501520,
+    "propagations": 39395978
+  },
+  "seconds": 7.176312909999979,
+  "peak_KiB": 78616
+}

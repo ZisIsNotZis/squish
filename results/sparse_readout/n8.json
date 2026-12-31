@@ -1,0 +1,120 @@
+{
+  "n": 8,
+  "assignments": 128,
+  "inputs": 7,
+  "outputs": 14,
+  "scale": 100000000000,
+  "feature_nodes_constructed": 1945,
+  "nodes_constructed": 73863,
+  "ands": 72486,
+  "structured_baseline_ands": 141210,
+  "reduction_vs_structured_percent": 48.66794136392607,
+  "depth": 136,
+  "mismatches": 0,
+  "first": null,
+  "elapsed_seconds": 0.25387724300526315,
+  "peak_process_KiB": 58932,
+  "circuit_sha256": "972f0fdaed7f26003e8a4d698c9b75958850a29420d6c1e667a95430f877e2ff",
+  "oracle_sha256": "36bea148d8e18f63245aebdbdb8c4464a493fe720f590bacef9ada83ad458ee3",
+  "per_token": [
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 53,
+        "partial_words": 28
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 53,
+        "partial_words": 26
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 51,
+        "partial_words": 26
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 51,
+        "partial_words": 28
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 62,
+        "partial_words": 32
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 62,
+        "partial_words": 32
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 59,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 59,
+        "partial_words": 32
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 64,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 64,
+        "partial_words": 32
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 59,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 59,
+        "partial_words": 32
+      }
+    ],
+    [
+      {
+        "pair": "0-1",
+        "width": 45,
+        "nonzero_categories": 63,
+        "partial_words": 33
+      },
+      {
+        "pair": "1-2",
+        "width": 45,
+        "nonzero_categories": 63,
+        "partial_words": 33
+      }
+    ]
+  ],
+  "method": "baseline-offset exact one-hot conditional partial sums, pairwise score differences"
+}

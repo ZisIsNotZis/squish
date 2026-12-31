@@ -1,0 +1,7 @@
+{
+  "three_input_complement_classes": 128,
+  "max_three_input_formula_ands": 9,
+  "functions_reconstructed": "all 128 complement classes",
+  "xor_and_optimum": 3,
+  "mult_output_roundtrip": "pass"
+}

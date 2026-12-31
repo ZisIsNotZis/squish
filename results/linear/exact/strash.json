@@ -1,0 +1,16 @@
+{
+  "input": "results/linear/strash.aag",
+  "output": "results/linear/exact/strash.aag",
+  "inputs": 8,
+  "outputs": 3,
+  "original_ands": 195,
+  "result_ands": 195,
+  "locally_removed_estimate": 0,
+  "changed_roots": 0,
+  "method": "exhaustive 3-input AIG formula enumeration",
+  "local_optima_are_formula_optima": true,
+  "global_optimum_claimed": false,
+  "rewrites": [],
+  "mismatches": 0,
+  "verify_assignments": 256
+}

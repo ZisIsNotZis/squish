@@ -1,0 +1,52 @@
+[
+  {
+    "source": "sift7_sat",
+    "target": "round0_dc",
+    "seconds": 0.12431996899977094,
+    "ands": 19,
+    "depth": 8,
+    "assignments": 128,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "sift7_sat",
+    "target": "round0_resub",
+    "seconds": 0.11444669400225393,
+    "ands": 19,
+    "depth": 8,
+    "assignments": 128,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "sift7_sat",
+    "target": "round0_gia",
+    "seconds": 0.11315086600370705,
+    "ands": 26,
+    "depth": 7,
+    "assignments": 128,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "sift7_sat",
+    "target": "round0_compress",
+    "seconds": 0.1374329270038288,
+    "ands": 19,
+    "depth": 8,
+    "assignments": 128,
+    "mismatches": 0,
+    "first": null
+  },
+  {
+    "source": "sift7_sat",
+    "target": "round0_cut",
+    "seconds": 0.012290419996134005,
+    "ands": 21,
+    "depth": 7,
+    "assignments": 128,
+    "mismatches": 0,
+    "first": null
+  }
+]

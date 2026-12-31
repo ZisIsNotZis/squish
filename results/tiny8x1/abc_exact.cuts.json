@@ -1,0 +1,14 @@
+{
+  "input": "results/tiny8x1/abc.aag",
+  "output": "results/tiny8x1/abc_exact.aag",
+  "inputs": 8,
+  "outputs": 8,
+  "original_ands": 6,
+  "result_ands": 6,
+  "locally_removed_estimate": 0,
+  "changed_roots": 0,
+  "method": "exhaustive 3-input AIG formula enumeration",
+  "local_optima_are_formula_optima": true,
+  "global_optimum_claimed": false,
+  "rewrites": []
+}

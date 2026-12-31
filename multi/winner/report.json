@@ -1,0 +1,3023 @@
+[
+  {
+    "round": 0,
+    "source": "results/dyck16/observable.aag",
+    "before": 959,
+    "best": 959,
+    "library_states": 9412,
+    "max_gates": 4,
+    "seconds": 1.7695867750007892,
+    "trials": [
+      {
+        "leaves": [
+          1,
+          2,
+          3
+        ],
+        "roots": [
+          18,
+          21
+        ],
+        "allowed": [
+          235,
+          4,
+          16,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          4,
+          16
+        ],
+        "global_size": 961
+      },
+      {
+        "leaves": [
+          1,
+          2,
+          3
+        ],
+        "roots": [
+          18,
+          28
+        ],
+        "allowed": [
+          250,
+          4,
+          1,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          4,
+          1
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          1,
+          2,
+          3
+        ],
+        "roots": [
+          18,
+          90
+        ],
+        "allowed": [
+          17,
+          4,
+          234,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          4,
+          234
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          1,
+          2,
+          3
+        ],
+        "roots": [
+          18,
+          259
+        ],
+        "allowed": [
+          187,
+          4,
+          64,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          4,
+          64
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          1,
+          2,
+          3
+        ],
+        "roots": [
+          21,
+          28
+        ],
+        "allowed": [
+          238,
+          16,
+          1,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          16,
+          1
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          1,
+          2,
+          3
+        ],
+        "roots": [
+          21,
+          90
+        ],
+        "allowed": [
+          5,
+          16,
+          234,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          16,
+          234
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          1,
+          2,
+          3
+        ],
+        "roots": [
+          21,
+          259
+        ],
+        "allowed": [
+          175,
+          16,
+          64,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          16,
+          64
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          1,
+          2,
+          3
+        ],
+        "roots": [
+          28,
+          90
+        ],
+        "allowed": [
+          20,
+          1,
+          234,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          1,
+          234
+        ],
+        "global_size": 961
+      },
+      {
+        "leaves": [
+          1,
+          2,
+          3
+        ],
+        "roots": [
+          28,
+          259
+        ],
+        "allowed": [
+          190,
+          1,
+          64,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          1,
+          64
+        ],
+        "global_size": 961
+      },
+      {
+        "leaves": [
+          1,
+          2,
+          3
+        ],
+        "roots": [
+          90,
+          259
+        ],
+        "allowed": [
+          21,
+          170,
+          0,
+          64
+        ],
+        "minimum": 3,
+        "targets": [
+          234,
+          64
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          3,
+          4,
+          20
+        ],
+        "roots": [
+          22,
+          29
+        ],
+        "allowed": [
+          207,
+          32,
+          16,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          32,
+          16
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          3,
+          4,
+          20
+        ],
+        "roots": [
+          22,
+          91
+        ],
+        "allowed": [
+          91,
+          32,
+          142,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          32,
+          140
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          3,
+          4,
+          20
+        ],
+        "roots": [
+          29,
+          91
+        ],
+        "allowed": [
+          107,
+          16,
+          142,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          16,
+          140
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          7,
+          23,
+          24
+        ],
+        "roots": [
+          26,
+          81
+        ],
+        "allowed": [
+          207,
+          16,
+          32,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          16,
+          32
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          7,
+          16,
+          25
+        ],
+        "roots": [
+          27,
+          643
+        ],
+        "allowed": [
+          63,
+          64,
+          128,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          64,
+          128
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          8,
+          9,
+          26
+        ],
+        "roots": [
+          27,
+          149
+        ],
+        "allowed": [
+          63,
+          64,
+          128,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          64,
+          128
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          4,
+          5,
+          28
+        ],
+        "roots": [
+          30,
+          36
+        ],
+        "allowed": [
+          159,
+          64,
+          32,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          64,
+          32
+        ],
+        "global_size": 961
+      },
+      {
+        "leaves": [
+          4,
+          5,
+          28
+        ],
+        "roots": [
+          30,
+          55
+        ],
+        "allowed": [
+          63,
+          64,
+          128,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          64,
+          128
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          4,
+          5,
+          28
+        ],
+        "roots": [
+          30,
+          77
+        ],
+        "allowed": [
+          32,
+          64,
+          159,
+          0
+        ]
+      },
+      {
+        "leaves": [
+          4,
+          5,
+          28
+        ],
+        "roots": [
+          36,
+          55
+        ],
+        "allowed": [
+          95,
+          32,
+          128,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          32,
+          128
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          4,
+          5,
+          28
+        ],
+        "roots": [
+          36,
+          77
+        ],
+        "allowed": [
+          64,
+          32,
+          159,
+          0
+        ]
+      },
+      {
+        "leaves": [
+          4,
+          5,
+          28
+        ],
+        "roots": [
+          55,
+          77
+        ],
+        "allowed": [
+          96,
+          0,
+          31,
+          128
+        ]
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          30
+        ],
+        "roots": [
+          34,
+          73
+        ],
+        "allowed": [
+          31,
+          96,
+          128,
+          0
+        ]
+      },
+      {
+        "leaves": [
+          3,
+          20,
+          35
+        ],
+        "roots": [
+          36,
+          62
+        ],
+        "allowed": [
+          63,
+          64,
+          128,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          64,
+          128
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          36
+        ],
+        "roots": [
+          37,
+          49
+        ],
+        "allowed": [
+          159,
+          64,
+          32,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          64,
+          32
+        ],
+        "global_size": 961
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          36
+        ],
+        "roots": [
+          37,
+          233
+        ],
+        "allowed": [
+          175,
+          64,
+          16,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          64,
+          16
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          36
+        ],
+        "roots": [
+          49,
+          233
+        ],
+        "allowed": [
+          207,
+          32,
+          16,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          32,
+          16
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          4,
+          5,
+          21
+        ],
+        "roots": [
+          41,
+          62
+        ],
+        "allowed": [
+          207,
+          16,
+          32,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          16,
+          32
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          4,
+          5,
+          18
+        ],
+        "roots": [
+          42,
+          60
+        ],
+        "allowed": [
+          207,
+          16,
+          32,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          16,
+          32
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          5,
+          19,
+          22
+        ],
+        "roots": [
+          43,
+          65
+        ],
+        "allowed": [
+          212,
+          195,
+          192,
+          232
+        ],
+        "minimum": 3,
+        "targets": [
+          171,
+          168
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          8,
+          9,
+          10
+        ],
+        "roots": [
+          47,
+          239
+        ],
+        "allowed": [
+          63,
+          128,
+          64,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          128,
+          64
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          8,
+          9,
+          10
+        ],
+        "roots": [
+          47,
+          457
+        ],
+        "allowed": [
+          119,
+          128,
+          8,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          128,
+          8
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          8,
+          9,
+          10
+        ],
+        "roots": [
+          239,
+          457
+        ],
+        "allowed": [
+          183,
+          64,
+          8,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          64,
+          8
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          5,
+          6,
+          29
+        ],
+        "roots": [
+          53,
+          86
+        ],
+        "allowed": [
+          63,
+          128,
+          64,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          128,
+          64
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          6,
+          28,
+          54
+        ],
+        "roots": [
+          56,
+          137
+        ],
+        "allowed": [
+          63,
+          64,
+          128,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          64,
+          128
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          63
+        ],
+        "roots": [
+          64,
+          140
+        ],
+        "allowed": [
+          249,
+          2,
+          4,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          2,
+          4
+        ],
+        "global_size": 961
+      },
+      {
+        "leaves": [
+          4,
+          5,
+          67
+        ],
+        "roots": [
+          68,
+          183
+        ],
+        "allowed": [
+          95,
+          32,
+          128,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          32,
+          128
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          55
+        ],
+        "roots": [
+          74,
+          110
+        ],
+        "allowed": [
+          175,
+          64,
+          16,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          64,
+          16
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          55
+        ],
+        "roots": [
+          74,
+          138
+        ],
+        "allowed": [
+          159,
+          64,
+          32,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          64,
+          32
+        ],
+        "global_size": 961
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          55
+        ],
+        "roots": [
+          74,
+          173
+        ],
+        "allowed": [
+          159,
+          0,
+          32,
+          64
+        ]
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          55
+        ],
+        "roots": [
+          74,
+          515
+        ],
+        "allowed": [
+          63,
+          64,
+          128,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          64,
+          128
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          55
+        ],
+        "roots": [
+          110,
+          138
+        ],
+        "allowed": [
+          207,
+          16,
+          32,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          16,
+          32
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          55
+        ],
+        "roots": [
+          110,
+          173
+        ],
+        "allowed": [
+          143,
+          16,
+          96,
+          0
+        ]
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          55
+        ],
+        "roots": [
+          110,
+          515
+        ],
+        "allowed": [
+          111,
+          16,
+          128,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          16,
+          128
+        ],
+        "global_size": 961
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          55
+        ],
+        "roots": [
+          138,
+          173
+        ],
+        "allowed": [
+          159,
+          0,
+          64,
+          32
+        ]
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          55
+        ],
+        "roots": [
+          138,
+          515
+        ],
+        "allowed": [
+          95,
+          32,
+          128,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          32,
+          128
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          55
+        ],
+        "roots": [
+          173,
+          515
+        ],
+        "allowed": [
+          31,
+          96,
+          128,
+          0
+        ]
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          77
+        ],
+        "roots": [
+          78,
+          118
+        ],
+        "allowed": [
+          246,
+          8,
+          1,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          8,
+          1
+        ],
+        "global_size": 961
+      },
+      {
+        "leaves": [
+          8,
+          80,
+          81
+        ],
+        "roots": [
+          83,
+          85
+        ],
+        "allowed": [
+          60,
+          178,
+          113,
+          48
+        ],
+        "minimum": 3,
+        "targets": [
+          162,
+          81
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          4,
+          28,
+          90
+        ],
+        "roots": [
+          92,
+          881
+        ],
+        "allowed": [
+          240,
+          194,
+          205,
+          192
+        ],
+        "minimum": 3,
+        "targets": [
+          2,
+          13
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          18,
+          20,
+          91
+        ],
+        "roots": [
+          92,
+          881
+        ],
+        "allowed": [
+          153,
+          232,
+          142,
+          136
+        ],
+        "minimum": 3,
+        "targets": [
+          224,
+          14
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          5,
+          40,
+          92
+        ],
+        "roots": [
+          94,
+          519
+        ],
+        "allowed": [
+          63,
+          64,
+          128,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          64,
+          128
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          6,
+          60,
+          66
+        ],
+        "roots": [
+          99,
+          244
+        ],
+        "allowed": [
+          60,
+          77,
+          142,
+          12
+        ],
+        "minimum": 3,
+        "targets": [
+          69,
+          138
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          6,
+          55,
+          98
+        ],
+        "roots": [
+          100,
+          451
+        ],
+        "allowed": [
+          12,
+          142,
+          77,
+          60
+        ],
+        "minimum": 3,
+        "targets": [
+          186,
+          117
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          8,
+          26,
+          103
+        ],
+        "roots": [
+          105,
+          116
+        ],
+        "allowed": [
+          60,
+          142,
+          77,
+          12
+        ],
+        "minimum": 3,
+        "targets": [
+          138,
+          69
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          9,
+          85,
+          105
+        ],
+        "roots": [
+          107,
+          115
+        ],
+        "allowed": [
+          195,
+          232,
+          212,
+          192
+        ],
+        "minimum": 3,
+        "targets": [
+          168,
+          84
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          8,
+          40,
+          55
+        ],
+        "roots": [
+          111,
+          219
+        ],
+        "allowed": [
+          106,
+          128,
+          53,
+          128
+        ],
+        "minimum": 3,
+        "targets": [
+          128,
+          21
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          8,
+          40,
+          55
+        ],
+        "roots": [
+          111,
+          484
+        ],
+        "allowed": [
+          63,
+          128,
+          64,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          128,
+          64
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          8,
+          40,
+          55
+        ],
+        "roots": [
+          111,
+          672
+        ],
+        "allowed": [
+          93,
+          128,
+          46,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          128,
+          34
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          8,
+          40,
+          55
+        ],
+        "roots": [
+          219,
+          484
+        ],
+        "allowed": [
+          170,
+          181,
+          64,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          21,
+          64
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          8,
+          40,
+          55
+        ],
+        "roots": [
+          219,
+          672
+        ],
+        "allowed": [
+          200,
+          149,
+          42,
+          36
+        ],
+        "minimum": 3,
+        "targets": [
+          21,
+          34
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          8,
+          40,
+          55
+        ],
+        "roots": [
+          484,
+          672
+        ],
+        "allowed": [
+          157,
+          64,
+          46,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          64,
+          34
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          9,
+          10,
+          11
+        ],
+        "roots": [
+          135,
+          295
+        ],
+        "allowed": [
+          187,
+          64,
+          4,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          64,
+          4
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          9,
+          10,
+          11
+        ],
+        "roots": [
+          135,
+          297
+        ],
+        "allowed": [
+          189,
+          64,
+          2,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          64,
+          2
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          9,
+          10,
+          11
+        ],
+        "roots": [
+          135,
+          455
+        ],
+        "allowed": [
+          183,
+          64,
+          8,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          64,
+          8
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          9,
+          10,
+          11
+        ],
+        "roots": [
+          135,
+          533
+        ],
+        "allowed": [
+          159,
+          64,
+          32,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          64,
+          32
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          9,
+          10,
+          11
+        ],
+        "roots": [
+          295,
+          297
+        ],
+        "allowed": [
+          249,
+          4,
+          2,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          4,
+          2
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          9,
+          10,
+          11
+        ],
+        "roots": [
+          295,
+          455
+        ],
+        "allowed": [
+          243,
+          4,
+          8,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          4,
+          8
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          9,
+          10,
+          11
+        ],
+        "roots": [
+          295,
+          533
+        ],
+        "allowed": [
+          219,
+          4,
+          32,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          4,
+          32
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          9,
+          10,
+          11
+        ],
+        "roots": [
+          297,
+          455
+        ],
+        "allowed": [
+          245,
+          2,
+          8,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          2,
+          8
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          9,
+          10,
+          11
+        ],
+        "roots": [
+          297,
+          533
+        ],
+        "allowed": [
+          221,
+          2,
+          32,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          2,
+          32
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          9,
+          10,
+          11
+        ],
+        "roots": [
+          455,
+          533
+        ],
+        "allowed": [
+          215,
+          8,
+          32,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          8,
+          32
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          8,
+          9,
+          134
+        ],
+        "roots": [
+          136,
+          320
+        ],
+        "allowed": [
+          175,
+          16,
+          64,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          16,
+          64
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          6,
+          7,
+          167
+        ],
+        "roots": [
+          168,
+          511
+        ],
+        "allowed": [
+          243,
+          8,
+          4,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          8,
+          4
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          8,
+          9,
+          159
+        ],
+        "roots": [
+          175,
+          513
+        ],
+        "allowed": [
+          111,
+          0,
+          84,
+          128
+        ],
+        "minimum": 3,
+        "targets": [
+          128,
+          208
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          8,
+          9,
+          159
+        ],
+        "roots": [
+          175,
+          575
+        ],
+        "allowed": [
+          15,
+          128,
+          112,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          128,
+          112
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          8,
+          9,
+          159
+        ],
+        "roots": [
+          513,
+          575
+        ],
+        "allowed": [
+          15,
+          132,
+          96,
+          80
+        ],
+        "minimum": 4,
+        "targets": [
+          208,
+          112
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          10,
+          11,
+          46
+        ],
+        "roots": [
+          175,
+          575
+        ],
+        "allowed": [
+          238,
+          16,
+          1,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          16,
+          1
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          5,
+          90,
+          91
+        ],
+        "roots": [
+          181,
+          452
+        ],
+        "allowed": [
+          204,
+          32,
+          19,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          32,
+          19
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          7,
+          8,
+          88
+        ],
+        "roots": [
+          204,
+          355
+        ],
+        "allowed": [
+          202,
+          57,
+          4,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          49,
+          4
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          7,
+          8,
+          88
+        ],
+        "roots": [
+          204,
+          530
+        ],
+        "allowed": [
+          198,
+          49,
+          8,
+          8
+        ],
+        "minimum": 3,
+        "targets": [
+          49,
+          8
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          7,
+          8,
+          88
+        ],
+        "roots": [
+          204,
+          658
+        ],
+        "allowed": [
+          206,
+          56,
+          0,
+          1
+        ],
+        "minimum": 3,
+        "targets": [
+          49,
+          1
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          7,
+          8,
+          88
+        ],
+        "roots": [
+          355,
+          530
+        ],
+        "allowed": [
+          243,
+          4,
+          8,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          4,
+          8
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          7,
+          8,
+          88
+        ],
+        "roots": [
+          355,
+          658
+        ],
+        "allowed": [
+          250,
+          4,
+          1,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          4,
+          1
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          7,
+          8,
+          88
+        ],
+        "roots": [
+          530,
+          658
+        ],
+        "allowed": [
+          246,
+          8,
+          1,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          8,
+          1
+        ],
+        "global_size": 961
+      },
+      {
+        "leaves": [
+          7,
+          8,
+          86
+        ],
+        "roots": [
+          216,
+          778
+        ],
+        "allowed": [
+          95,
+          128,
+          32,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          128,
+          32
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          9,
+          111,
+          235
+        ],
+        "roots": [
+          250,
+          385
+        ],
+        "allowed": [
+          214,
+          232,
+          193,
+          232
+        ],
+        "minimum": 3,
+        "targets": [
+          168,
+          1
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          8,
+          9,
+          59
+        ],
+        "roots": [
+          266,
+          365
+        ],
+        "allowed": [
+          159,
+          32,
+          64,
+          0
+        ],
+        "minimum": 4,
+        "targets": [
+          32,
+          64
+        ],
+        "global_size": 961
+      },
+      {
+        "leaves": [
+          8,
+          9,
+          73
+        ],
+        "roots": [
+          271,
+          620
+        ],
+        "allowed": [
+          207,
+          16,
+          32,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          16,
+          32
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          10,
+          11,
+          108
+        ],
+        "roots": [
+          312,
+          326
+        ],
+        "allowed": [
+          248,
+          6,
+          1,
+          0
+        ]
+      },
+      {
+        "leaves": [
+          10,
+          11,
+          316
+        ],
+        "roots": [
+          317,
+          324
+        ],
+        "allowed": [
+          241,
+          8,
+          6,
+          0
+        ]
+      },
+      {
+        "leaves": [
+          7,
+          8,
+          137
+        ],
+        "roots": [
+          349,
+          926
+        ],
+        "allowed": [
+          207,
+          16,
+          32,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          16,
+          32
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          8,
+          110,
+          216
+        ],
+        "roots": [
+          407,
+          408
+        ],
+        "allowed": [
+          248,
+          209,
+          208,
+          214
+        ],
+        "minimum": 4,
+        "targets": [
+          87,
+          86
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          291,
+          440,
+          447
+        ],
+        "roots": [
+          448,
+          449
+        ],
+        "allowed": [
+          158,
+          233,
+          233,
+          233
+        ],
+        "minimum": 3,
+        "targets": [
+          1,
+          224
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          291,
+          440,
+          447
+        ],
+        "roots": [
+          448,
+          450
+        ],
+        "allowed": [
+          233,
+          233,
+          158,
+          158
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          30
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          291,
+          440,
+          447
+        ],
+        "roots": [
+          449,
+          450
+        ],
+        "allowed": [
+          233,
+          233,
+          158,
+          158
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          30
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          441,
+          442,
+          446
+        ],
+        "roots": [
+          448,
+          449
+        ],
+        "allowed": [
+          214,
+          233,
+          233,
+          233
+        ],
+        "minimum": 3,
+        "targets": [
+          1,
+          168
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          441,
+          442,
+          446
+        ],
+        "roots": [
+          448,
+          450
+        ],
+        "allowed": [
+          233,
+          233,
+          214,
+          214
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          86
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          441,
+          442,
+          446
+        ],
+        "roots": [
+          449,
+          450
+        ],
+        "allowed": [
+          233,
+          233,
+          214,
+          214
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          86
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          8,
+          9,
+          110
+        ],
+        "roots": [
+          461,
+          485
+        ],
+        "allowed": [
+          51,
+          64,
+          156,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          64,
+          140
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          318,
+          497,
+          499
+        ],
+        "roots": [
+          501,
+          502
+        ],
+        "allowed": [
+          249,
+          249,
+          182,
+          182
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          166
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          460,
+          488,
+          502
+        ],
+        "roots": [
+          503,
+          504
+        ],
+        "allowed": [
+          158,
+          233,
+          233,
+          233
+        ],
+        "minimum": 3,
+        "targets": [
+          1,
+          224
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          489,
+          498,
+          501
+        ],
+        "roots": [
+          503,
+          504
+        ],
+        "allowed": [
+          214,
+          249,
+          249,
+          249
+        ],
+        "minimum": 3,
+        "targets": [
+          1,
+          168
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          12,
+          489,
+          502
+        ],
+        "roots": [
+          505,
+          506
+        ],
+        "allowed": [
+          125,
+          125,
+          130,
+          130
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          130
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          10,
+          11,
+          522
+        ],
+        "roots": [
+          523,
+          922
+        ],
+        "allowed": [
+          119,
+          8,
+          135,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          8,
+          128
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          134,
+          520,
+          521
+        ],
+        "roots": [
+          523,
+          922
+        ],
+        "allowed": [
+          213,
+          232,
+          214,
+          224
+        ],
+        "minimum": 3,
+        "targets": [
+          168,
+          2
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          8,
+          74,
+          277
+        ],
+        "roots": [
+          577,
+          769
+        ],
+        "allowed": [
+          13,
+          140,
+          124,
+          14
+        ]
+      },
+      {
+        "leaves": [
+          8,
+          9,
+          690
+        ],
+        "roots": [
+          691,
+          848
+        ],
+        "allowed": [
+          248,
+          1,
+          142,
+          0
+        ],
+        "minimum": 3,
+        "targets": [
+          1,
+          14
+        ],
+        "global_size": 960
+      },
+      {
+        "leaves": [
+          251,
+          687,
+          689
+        ],
+        "roots": [
+          691,
+          848
+        ],
+        "allowed": [
+          60,
+          178,
+          113,
+          176
+        ],
+        "minimum": 3,
+        "targets": [
+          162,
+          81
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          9,
+          10,
+          699
+        ],
+        "roots": [
+          700,
+          816
+        ],
+        "allowed": [
+          248,
+          1,
+          6,
+          0
+        ]
+      },
+      {
+        "leaves": [
+          446,
+          552,
+          870
+        ],
+        "roots": [
+          871,
+          872
+        ],
+        "allowed": [
+          233,
+          158,
+          158,
+          158
+        ],
+        "minimum": 3,
+        "targets": [
+          14,
+          16
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          446,
+          552,
+          870
+        ],
+        "roots": [
+          871,
+          873
+        ],
+        "allowed": [
+          158,
+          158,
+          233,
+          233
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          225
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          446,
+          552,
+          870
+        ],
+        "roots": [
+          872,
+          873
+        ],
+        "allowed": [
+          158,
+          158,
+          233,
+          233
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          225
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          553,
+          671,
+          869
+        ],
+        "roots": [
+          871,
+          872
+        ],
+        "allowed": [
+          233,
+          214,
+          214,
+          214
+        ],
+        "minimum": 3,
+        "targets": [
+          2,
+          84
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          553,
+          671,
+          869
+        ],
+        "roots": [
+          871,
+          873
+        ],
+        "allowed": [
+          214,
+          214,
+          233,
+          233
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          169
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          553,
+          671,
+          869
+        ],
+        "roots": [
+          872,
+          873
+        ],
+        "allowed": [
+          214,
+          214,
+          233,
+          233
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          169
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          443,
+          444,
+          877
+        ],
+        "roots": [
+          878,
+          879
+        ],
+        "allowed": [
+          214,
+          109,
+          109,
+          109
+        ],
+        "minimum": 3,
+        "targets": [
+          13,
+          32
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          443,
+          444,
+          877
+        ],
+        "roots": [
+          878,
+          880
+        ],
+        "allowed": [
+          109,
+          109,
+          214,
+          214
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          210
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          443,
+          444,
+          877
+        ],
+        "roots": [
+          879,
+          880
+        ],
+        "allowed": [
+          109,
+          109,
+          214,
+          214
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          210
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          445,
+          874,
+          876
+        ],
+        "roots": [
+          878,
+          879
+        ],
+        "allowed": [
+          233,
+          214,
+          214,
+          214
+        ],
+        "minimum": 3,
+        "targets": [
+          2,
+          84
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          445,
+          874,
+          876
+        ],
+        "roots": [
+          878,
+          880
+        ],
+        "allowed": [
+          214,
+          214,
+          233,
+          233
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          169
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          445,
+          874,
+          876
+        ],
+        "roots": [
+          879,
+          880
+        ],
+        "allowed": [
+          214,
+          214,
+          233,
+          233
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          169
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          329,
+          445,
+          930
+        ],
+        "roots": [
+          931,
+          932
+        ],
+        "allowed": [
+          135,
+          120,
+          120,
+          120
+        ],
+        "minimum": 3,
+        "targets": [
+          8,
+          112
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          329,
+          445,
+          930
+        ],
+        "roots": [
+          931,
+          933
+        ],
+        "allowed": [
+          120,
+          120,
+          135,
+          135
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          135
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          329,
+          445,
+          930
+        ],
+        "roots": [
+          932,
+          933
+        ],
+        "allowed": [
+          120,
+          120,
+          135,
+          135
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          135
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          446,
+          913,
+          929
+        ],
+        "roots": [
+          931,
+          932
+        ],
+        "allowed": [
+          214,
+          233,
+          233,
+          233
+        ],
+        "minimum": 3,
+        "targets": [
+          1,
+          168
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          446,
+          913,
+          929
+        ],
+        "roots": [
+          931,
+          933
+        ],
+        "allowed": [
+          233,
+          233,
+          214,
+          214
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          86
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          446,
+          913,
+          929
+        ],
+        "roots": [
+          932,
+          933
+        ],
+        "allowed": [
+          233,
+          233,
+          214,
+          214
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          86
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          319,
+          328,
+          968
+        ],
+        "roots": [
+          969,
+          970
+        ],
+        "allowed": [
+          233,
+          158,
+          158,
+          158
+        ],
+        "minimum": 3,
+        "targets": [
+          14,
+          16
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          319,
+          328,
+          968
+        ],
+        "roots": [
+          969,
+          971
+        ],
+        "allowed": [
+          158,
+          158,
+          233,
+          233
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          225
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          319,
+          328,
+          968
+        ],
+        "roots": [
+          970,
+          971
+        ],
+        "allowed": [
+          158,
+          158,
+          233,
+          233
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          225
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          329,
+          956,
+          967
+        ],
+        "roots": [
+          969,
+          970
+        ],
+        "allowed": [
+          233,
+          214,
+          214,
+          214
+        ],
+        "minimum": 3,
+        "targets": [
+          2,
+          84
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          329,
+          956,
+          967
+        ],
+        "roots": [
+          969,
+          971
+        ],
+        "allowed": [
+          214,
+          214,
+          233,
+          233
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          169
+        ],
+        "global_size": 959
+      },
+      {
+        "leaves": [
+          329,
+          956,
+          967
+        ],
+        "roots": [
+          970,
+          971
+        ],
+        "allowed": [
+          214,
+          214,
+          233,
+          233
+        ],
+        "minimum": 4,
+        "targets": [
+          255,
+          169
+        ],
+        "global_size": 959
+      }
+    ]
+  }
+]

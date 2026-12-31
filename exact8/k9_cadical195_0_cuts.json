@@ -1,0 +1,26 @@
+{
+  "hidden": 9,
+  "total": 18,
+  "targets": 9,
+  "status": "SAT",
+  "witness": "exact8/prefix.aag",
+  "cuts": true,
+  "backend": "cadical195",
+  "limit": 0,
+  "variables": 10031,
+  "solver_stats": {
+    "restarts": 0,
+    "conflicts": 0,
+    "decisions": 0,
+    "propagations": 9097
+  },
+  "seconds": 0.5216812190046767,
+  "peak_KiB": 74148,
+  "verified": {
+    "ands": 18,
+    "depth": 11,
+    "assignments": 128,
+    "mismatches": 0,
+    "first": null
+  }
+}

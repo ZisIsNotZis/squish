@@ -1,0 +1,62 @@
+{
+  "abc": {
+    "source": "raw",
+    "seconds_including_cec": 0.40661328799978946,
+    "child_peak_KiB": 44672,
+    "ands": 1297,
+    "depth": 29,
+    "assignments": 65536,
+    "mismatches": 0,
+    "first": null
+  },
+  "sat": {
+    "source": "raw",
+    "seconds_including_cec": 0.5052107629999227,
+    "child_peak_KiB": 44672,
+    "ands": 377,
+    "depth": 20,
+    "assignments": 65536,
+    "mismatches": 0,
+    "first": null
+  },
+  "abc_exact": {
+    "source": "abc",
+    "seconds_including_cec": 0.1622976880025817,
+    "child_peak_KiB": 44672,
+    "ands": 1306,
+    "depth": 29,
+    "assignments": 65536,
+    "mismatches": 0,
+    "first": null
+  },
+  "sat_exact": {
+    "source": "sat",
+    "seconds_including_cec": 0.024628356000903295,
+    "child_peak_KiB": 44672,
+    "ands": 374,
+    "depth": 21,
+    "assignments": 65536,
+    "mismatches": 0,
+    "first": null
+  },
+  "compact_sat": {
+    "source": "compact",
+    "seconds_including_cec": 0.1718364369990013,
+    "child_peak_KiB": 44672,
+    "ands": 68,
+    "depth": 20,
+    "assignments": 65536,
+    "mismatches": 0,
+    "first": null
+  },
+  "bdd_sat": {
+    "source": "bdd",
+    "seconds_including_cec": 0.14612101699822233,
+    "child_peak_KiB": 44672,
+    "ands": 115,
+    "depth": 13,
+    "assignments": 65536,
+    "mismatches": 0,
+    "first": null
+  }
+}

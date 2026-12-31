@@ -1,0 +1,25 @@
+{
+  "hidden": 10,
+  "total": 19,
+  "targets": 9,
+  "status": "SAT",
+  "witness": "results/dyck8/round0_compress.aag",
+  "backend": "cadical195",
+  "limit": 0,
+  "variables": 9575,
+  "solver_stats": {
+    "restarts": 0,
+    "conflicts": 0,
+    "decisions": 0,
+    "propagations": 9541
+  },
+  "seconds": 0.2885348519994295,
+  "peak_KiB": 60696,
+  "verified": {
+    "ands": 19,
+    "depth": 8,
+    "assignments": 128,
+    "mismatches": 0,
+    "first": null
+  }
+}

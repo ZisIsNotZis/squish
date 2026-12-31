@@ -1,0 +1,150 @@
+{
+  "trials": [
+    {
+      "index": 0,
+      "order": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        0,
+        1
+      ],
+      "raw": 35,
+      "ands": 19,
+      "depth": 10,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null
+    },
+    {
+      "index": 1,
+      "order": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "raw": 36,
+      "ands": 19,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null
+    },
+    {
+      "index": 2,
+      "order": [
+        6,
+        5,
+        4,
+        3,
+        1,
+        0,
+        2
+      ],
+      "raw": 37,
+      "ands": 19,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null
+    },
+    {
+      "index": 3,
+      "order": [
+        6,
+        5,
+        4,
+        3,
+        0,
+        2,
+        1
+      ],
+      "raw": 37,
+      "ands": 20,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null
+    },
+    {
+      "index": 4,
+      "order": [
+        6,
+        5,
+        4,
+        3,
+        0,
+        1,
+        2
+      ],
+      "raw": 37,
+      "ands": 20,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null
+    },
+    {
+      "index": 5,
+      "order": [
+        5,
+        6,
+        4,
+        3,
+        2,
+        0,
+        1
+      ],
+      "raw": 37,
+      "ands": 21,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null
+    },
+    {
+      "index": 6,
+      "order": [
+        6,
+        5,
+        4,
+        3,
+        1,
+        2,
+        0
+      ],
+      "raw": 38,
+      "ands": 19,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null
+    },
+    {
+      "index": 7,
+      "order": [
+        6,
+        5,
+        3,
+        4,
+        2,
+        0,
+        1
+      ],
+      "raw": 38,
+      "ands": 19,
+      "depth": 8,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null
+    }
+  ],
+  "evaluated": 5040,
+  "seconds": 1.9329919410010916
+}
