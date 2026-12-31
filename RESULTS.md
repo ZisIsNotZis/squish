@@ -1,5 +1,7 @@
 # Squish 研究结果与证据
 
+[原委托研究地图与共享对照](RESEARCH.md) · [分组电路](results/partition/report.json)
+
 先看[离线实验页](index.html)。点按括号会同时显示模型、实际门电路和理想识别器的输出。默认示例 120 能直接看到模型出错时，等价电路也必须保留这一错误。全域复验和从原模型重建见 [REPRODUCE.md](REPRODUCE.md)。
 
 主模型采用 Princeton 发布的 [Dyck-1 分类 Transformer Program](https://github.com/princeton-nlp/TransformerPrograms/tree/59970de542e14406d8f3d01bbd30097276959865/programs/rasp_categorical_only/dyck1)。这是训练得到的 3 层、24 个分类注意力头、12 个分类 MLP 的完整小模型。它预测每个括号前缀是否非法、待闭合或已经平衡。固定起始符，后面每位可任取左右括号。输出是原程序返回的所有预测标签，未要求复现内部浮点 logits。原程序用浮点权重做最终分类。电路以 CSV 十进制常量的精确整数分差求类别，**只在下列输入域以全量对照证明了输出标签逐位相等**。不据此假设不同上下文或浮点实现也相等。

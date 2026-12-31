@@ -6,7 +6,7 @@
 <main>
 <header><b>SQUISH　/　DYCK-1</b><label>上下文　<select id="size"><option value="1">16 token</option><option value="0">8 token</option></select></label></header>
 <h1 id="headline"></h1><p id="claim"></p>
-<section><h2>目前能确认什么</h2><p id="summary"></p><p id="open"></p><div class="row"><a href="RESULTS.md">完整结果、方法边界与证据索引 ↗</a><a href="UNORDERED.md">最新重写对照与复验记录 ↗</a><a href="FORMULAS.md">跨长度布尔递推实验 ↗</a></div></section>
+<section><h2>目前能确认什么</h2><p id="summary"></p><p id="open"></p><div class="row"><a href="RESEARCH.md">原始问题、共享实验与研究缺口 ↗</a><a href="RESULTS.md">完整结果、方法边界与证据索引 ↗</a><a href="UNORDERED.md">最新重写对照与复验记录 ↗</a><a href="FORMULAS.md">跨长度布尔递推实验 ↗</a></div></section>
 <section><div class="row"><h2>改一个括号，看三种结果</h2><button id="reset">恢复示例</button></div>
 <p>起始符固定。点按任一括号，电路会重新计算每个前缀的预测。橙色表示模型和理想答案有分歧。</p>
 <div class="scroll"><div id="pad"></div></div><div id="verdict"></div>

@@ -1,0 +1,570 @@
+{
+  "labels8_joint": {
+    "parts": [
+      [
+        0,
+        14,
+        19
+      ]
+    ],
+    "separate": {
+      "ands": 19,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "919a1816104ead10874aeb60045ca1b62f1e92022e6e203e56e75f41eda78b2c"
+    },
+    "rehash": {
+      "ands": 19,
+      "depth": 9,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "919a1816104ead10874aeb60045ca1b62f1e92022e6e203e56e75f41eda78b2c"
+    },
+    "seconds": 0.1397207209993212
+  },
+  "labels8_position": {
+    "parts": [
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        10
+      ],
+      [
+        4,
+        2,
+        6
+      ],
+      [
+        5,
+        2,
+        13
+      ],
+      [
+        6,
+        2,
+        12
+      ]
+    ],
+    "separate": {
+      "ands": 45,
+      "depth": 5,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "efa37707fcbda017a41526d9633d5c7c4b9da32b1a41b1eea09f2783a3b15d11"
+    },
+    "rehash": {
+      "ands": 30,
+      "depth": 5,
+      "assignments": 128,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "4ebca700fbfc7c84da5d9137eae870230883f7004e0ecf40c782d116d54e3749"
+    },
+    "seconds": 0.7745245090009121
+  },
+  "labels16_joint": {
+    "parts": [
+      [
+        0,
+        30,
+        1410
+      ]
+    ],
+    "separate": {
+      "ands": 1410,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "38b527ccc9db6ef50d08e7c8a0204b8b5c8a25401c711e21d28b067c8f9f81da"
+    },
+    "rehash": {
+      "ands": 1410,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "38b527ccc9db6ef50d08e7c8a0204b8b5c8a25401c711e21d28b067c8f9f81da"
+    },
+    "seconds": 0.432401177000429
+  },
+  "labels16_position": {
+    "parts": [
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        10
+      ],
+      [
+        4,
+        2,
+        6
+      ],
+      [
+        5,
+        2,
+        13
+      ],
+      [
+        6,
+        2,
+        12
+      ],
+      [
+        7,
+        2,
+        36
+      ],
+      [
+        8,
+        2,
+        20
+      ],
+      [
+        9,
+        2,
+        66
+      ],
+      [
+        10,
+        2,
+        82
+      ],
+      [
+        11,
+        2,
+        221
+      ],
+      [
+        12,
+        2,
+        239
+      ],
+      [
+        13,
+        2,
+        658
+      ],
+      [
+        14,
+        2,
+        689
+      ]
+    ],
+    "separate": {
+      "ands": 2056,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "ac9daaf228f39b119281494c9642bac54ec51d7f11b44fed9dbc0c1c0db9c3cf"
+    },
+    "rehash": {
+      "ands": 1944,
+      "depth": 24,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "c9792b9f1553d0c472ade0fd0c8eebdab2b101e3044e877268b681939f9f97c7"
+    },
+    "seconds": 2.0507550189995527
+  },
+  "internal_joint": {
+    "parts": [
+      [
+        0,
+        1426,
+        548
+      ]
+    ],
+    "separate": {
+      "ands": 548,
+      "depth": 14,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "420bab9d794f1780b2753970460b4918f98896b490efd11376b3b897c1d5162c"
+    },
+    "rehash": {
+      "ands": 548,
+      "depth": 14,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "420bab9d794f1780b2753970460b4918f98896b490efd11376b3b897c1d5162c"
+    },
+    "seconds": 0.30956258100013656
+  },
+  "internal_position": {
+    "parts": [
+      [
+        0,
+        36,
+        0
+      ],
+      [
+        1,
+        88,
+        0
+      ],
+      [
+        2,
+        86,
+        2
+      ],
+      [
+        3,
+        97,
+        14
+      ],
+      [
+        4,
+        94,
+        18
+      ],
+      [
+        5,
+        99,
+        37
+      ],
+      [
+        6,
+        94,
+        40
+      ],
+      [
+        7,
+        98,
+        68
+      ],
+      [
+        8,
+        93,
+        60
+      ],
+      [
+        9,
+        94,
+        81
+      ],
+      [
+        10,
+        91,
+        77
+      ],
+      [
+        11,
+        91,
+        107
+      ],
+      [
+        12,
+        91,
+        107
+      ],
+      [
+        13,
+        91,
+        154
+      ],
+      [
+        14,
+        91,
+        133
+      ],
+      [
+        15,
+        92,
+        195
+      ]
+    ],
+    "separate": {
+      "ands": 1093,
+      "depth": 11,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "a26890476442696921580bce2c5df18b92fa1271f7e5dfa1376273826561b672"
+    },
+    "rehash": {
+      "ands": 719,
+      "depth": 11,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "27831349ee5a1a24c383799542ed53216a46d67cc18418ce3c0ba97c7208f857"
+    },
+    "seconds": 2.1456727410004532
+  },
+  "internal_layer": {
+    "parts": [
+      [
+        0,
+        408,
+        72
+      ],
+      [
+        1,
+        500,
+        252
+      ],
+      [
+        2,
+        518,
+        307
+      ]
+    ],
+    "separate": {
+      "ands": 631,
+      "depth": 12,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "5e5a4b8803d4a666a537250d4ea97f63d5e9b9887b25d485f269da5f55ef2fda"
+    },
+    "rehash": {
+      "ands": 570,
+      "depth": 12,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "409ae9c6c7614e4b12670063bbc5b0421979e8a3ad1d3e87a48fbfdf07442509"
+    },
+    "seconds": 0.4731059399982769
+  },
+  "internal_module": {
+    "parts": [
+      [
+        "attn_0_0_outputs",
+        38,
+        0
+      ],
+      [
+        "attn_0_1_outputs",
+        35,
+        0
+      ],
+      [
+        "attn_0_2_outputs",
+        33,
+        0
+      ],
+      [
+        "attn_0_3_outputs",
+        37,
+        0
+      ],
+      [
+        "attn_0_4_outputs",
+        36,
+        0
+      ],
+      [
+        "attn_0_5_outputs",
+        35,
+        38
+      ],
+      [
+        "attn_0_6_outputs",
+        34,
+        0
+      ],
+      [
+        "attn_0_7_outputs",
+        38,
+        0
+      ],
+      [
+        "attn_1_0_outputs",
+        43,
+        33
+      ],
+      [
+        "attn_1_1_outputs",
+        46,
+        25
+      ],
+      [
+        "attn_1_2_outputs",
+        46,
+        24
+      ],
+      [
+        "attn_1_3_outputs",
+        43,
+        2
+      ],
+      [
+        "attn_1_4_outputs",
+        37,
+        27
+      ],
+      [
+        "attn_1_5_outputs",
+        46,
+        13
+      ],
+      [
+        "attn_1_6_outputs",
+        46,
+        52
+      ],
+      [
+        "attn_1_7_outputs",
+        39,
+        25
+      ],
+      [
+        "attn_2_0_outputs",
+        46,
+        27
+      ],
+      [
+        "attn_2_1_outputs",
+        46,
+        47
+      ],
+      [
+        "attn_2_2_outputs",
+        46,
+        53
+      ],
+      [
+        "attn_2_3_outputs",
+        45,
+        78
+      ],
+      [
+        "attn_2_4_outputs",
+        46,
+        104
+      ],
+      [
+        "attn_2_5_outputs",
+        70,
+        43
+      ],
+      [
+        "attn_2_6_outputs",
+        46,
+        3
+      ],
+      [
+        "attn_2_7_outputs",
+        46,
+        2
+      ],
+      [
+        "mlp_0_0_outputs",
+        31,
+        0
+      ],
+      [
+        "mlp_0_1_outputs",
+        44,
+        35
+      ],
+      [
+        "mlp_0_2_outputs",
+        31,
+        7
+      ],
+      [
+        "mlp_0_3_outputs",
+        16,
+        0
+      ],
+      [
+        "mlp_1_0_outputs",
+        31,
+        8
+      ],
+      [
+        "mlp_1_1_outputs",
+        37,
+        31
+      ],
+      [
+        "mlp_1_2_outputs",
+        70,
+        125
+      ],
+      [
+        "mlp_1_3_outputs",
+        16,
+        0
+      ],
+      [
+        "mlp_2_0_outputs",
+        16,
+        0
+      ],
+      [
+        "mlp_2_1_outputs",
+        16,
+        0
+      ],
+      [
+        "mlp_2_2_outputs",
+        40,
+        67
+      ],
+      [
+        "mlp_2_3_outputs",
+        55,
+        0
+      ]
+    ],
+    "separate": {
+      "ands": 869,
+      "depth": 12,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "f23da503e1b788256f3fce1579d83c89471c37a9136b40de3cb59cae2942bd9d"
+    },
+    "rehash": {
+      "ands": 628,
+      "depth": 12,
+      "assignments": 32768,
+      "mismatches": 0,
+      "first": null,
+      "sha256": "5cfd3a897e2c8e756d97ddf56048a08c35ead37b38bfb6b8bd39b807ca6c4aa7"
+    },
+    "seconds": 3.0166234290009015
+  }
+}

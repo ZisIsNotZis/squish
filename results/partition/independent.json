@@ -1,0 +1,58 @@
+{
+  "internal_joint_rehash.aag": {
+    "ands": 548,
+    "depth": 14,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  "internal_joint_separate.aag": {
+    "ands": 548,
+    "depth": 14,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  "internal_layer_rehash.aag": {
+    "ands": 570,
+    "depth": 12,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  "internal_layer_separate.aag": {
+    "ands": 631,
+    "depth": 12,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  "internal_module_rehash.aag": {
+    "ands": 628,
+    "depth": 12,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  "internal_module_separate.aag": {
+    "ands": 869,
+    "depth": 12,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  "internal_position_rehash.aag": {
+    "ands": 719,
+    "depth": 11,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  },
+  "internal_position_separate.aag": {
+    "ands": 1093,
+    "depth": 11,
+    "assignments": 32768,
+    "mismatches": 0,
+    "first": null
+  }
+}

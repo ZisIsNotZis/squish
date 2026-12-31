@@ -43,6 +43,13 @@ if __name__=="__main__":
             result=verify(a,15,ref)
             if result["mismatches"]: raise ValueError(a,result)
             report[a.name]=result
+    partition = {}
+    for a in sorted(Path("results/partition").glob("internal_*.aag")):
+        result=verify(a,15,packed)
+        if result["mismatches"]: raise ValueError(a,result)
+        partition[a.name]=result
+    if partition:
+        Path("results/partition/independent.json").write_text(json.dumps(partition,indent=2))
     report["seconds"]=time.monotonic()-start
     (root/"independent.json").write_text(json.dumps(report,indent=2))
     print(len(report)-1,report["seconds"])

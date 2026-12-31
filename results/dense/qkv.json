@@ -1,0 +1,300 @@
+{
+  "sha256": "85bd16e8a193cff6bc2fe330e96e6dcaf56332c59b05616dd4129a6d5b1e5a08",
+  "numpy": "2.6.0",
+  "layers": [
+    {
+      "node": "Attention_0_quant",
+      "source": "input.8_Attention_0_QuantizeLinear",
+      "weight": "Attention_0_qkv_weight_quantized",
+      "weight_sha256": "91d40cb6a52121f27b9640b1ee3434408f550f3ab8f0c8b4457d8e013e639a8f",
+      "input_zero": 184,
+      "bound": 36034560,
+      "seed": 1742,
+      "original": {
+        "8": {
+          "separate": 71136,
+          "joint": 23712,
+          "combine": 1741326,
+          "saved": 47424
+        },
+        "12": {
+          "separate": 583972,
+          "joint": 251522,
+          "combine": 1160749,
+          "saved": 332450
+        },
+        "16": {
+          "separate": 1399655,
+          "joint": 997533,
+          "combine": 866282,
+          "saved": 402122
+        }
+      },
+      "shuffle": {
+        "8": {
+          "separate": 71136,
+          "joint": 23712,
+          "combine": 1741081,
+          "saved": 47424
+        },
+        "12": {
+          "separate": 584407,
+          "joint": 251657,
+          "combine": 1160707,
+          "saved": 332750
+        },
+        "16": {
+          "separate": 1400651,
+          "joint": 997975,
+          "combine": 866278,
+          "saved": 402676
+        }
+      }
+    },
+    {
+      "node": "Attention_1_quant",
+      "source": "onnx::Shape_266_Attention_1_QuantizeLinear",
+      "weight": "Attention_1_qkv_weight_quantized",
+      "weight_sha256": "a43cba3859784be25e53684961879f21e9fb9762e4fcb275381c3490bd5e337a",
+      "input_zero": 191,
+      "bound": 37405440,
+      "seed": 1743,
+      "original": {
+        "8": {
+          "separate": 71136,
+          "joint": 23712,
+          "combine": 1742755,
+          "saved": 47424
+        },
+        "12": {
+          "separate": 622969,
+          "joint": 255875,
+          "combine": 1160815,
+          "saved": 367094
+        },
+        "16": {
+          "separate": 1599360,
+          "joint": 1119561,
+          "combine": 866274,
+          "saved": 479799
+        }
+      },
+      "shuffle": {
+        "8": {
+          "separate": 71136,
+          "joint": 23712,
+          "combine": 1742651,
+          "saved": 47424
+        },
+        "12": {
+          "separate": 623116,
+          "joint": 255842,
+          "combine": 1160843,
+          "saved": 367274
+        },
+        "16": {
+          "separate": 1601015,
+          "joint": 1120746,
+          "combine": 866269,
+          "saved": 480269
+        }
+      }
+    },
+    {
+      "node": "Attention_2_quant",
+      "source": "onnx::Shape_399_Attention_2_QuantizeLinear",
+      "weight": "Attention_2_qkv_weight_quantized",
+      "weight_sha256": "0110e0d96b05d2b4ea0ed3f59584301ebe9f09517a4c6b9205b1f0e66f6e7356",
+      "input_zero": 201,
+      "bound": 39363840,
+      "seed": 1744,
+      "original": {
+        "8": {
+          "separate": 71136,
+          "joint": 23712,
+          "combine": 1743405,
+          "saved": 47424
+        },
+        "12": {
+          "separate": 641780,
+          "joint": 257309,
+          "combine": 1160823,
+          "saved": 384471
+        },
+        "16": {
+          "separate": 1707806,
+          "joint": 1182769,
+          "combine": 866282,
+          "saved": 525037
+        }
+      },
+      "shuffle": {
+        "8": {
+          "separate": 71136,
+          "joint": 23712,
+          "combine": 1743127,
+          "saved": 47424
+        },
+        "12": {
+          "separate": 642604,
+          "joint": 257472,
+          "combine": 1160834,
+          "saved": 385132
+        },
+        "16": {
+          "separate": 1710235,
+          "joint": 1185557,
+          "combine": 866276,
+          "saved": 524678
+        }
+      }
+    },
+    {
+      "node": "Attention_3_quant",
+      "source": "onnx::Shape_532_Attention_3_QuantizeLinear",
+      "weight": "Attention_3_qkv_weight_quantized",
+      "weight_sha256": "48135c00252b8de52bb13c97f036d820af78353b2445939c6396712226fe5cdc",
+      "input_zero": 195,
+      "bound": 38188800,
+      "seed": 1745,
+      "original": {
+        "8": {
+          "separate": 71136,
+          "joint": 23712,
+          "combine": 1743286,
+          "saved": 47424
+        },
+        "12": {
+          "separate": 634444,
+          "joint": 256768,
+          "combine": 1160876,
+          "saved": 377676
+        },
+        "16": {
+          "separate": 1664137,
+          "joint": 1157237,
+          "combine": 866281,
+          "saved": 506900
+        }
+      },
+      "shuffle": {
+        "8": {
+          "separate": 71136,
+          "joint": 23712,
+          "combine": 1743144,
+          "saved": 47424
+        },
+        "12": {
+          "separate": 634554,
+          "joint": 256843,
+          "combine": 1160879,
+          "saved": 377711
+        },
+        "16": {
+          "separate": 1663089,
+          "joint": 1156993,
+          "combine": 866278,
+          "saved": 506096
+        }
+      }
+    },
+    {
+      "node": "Attention_4_quant",
+      "source": "onnx::Shape_665_Attention_4_QuantizeLinear",
+      "weight": "Attention_4_qkv_weight_quantized",
+      "weight_sha256": "da38b58c80443194f715d386f9164665af945e1bf9f4330b2a039e2a80fc3696",
+      "input_zero": 214,
+      "bound": 41909760,
+      "seed": 1746,
+      "original": {
+        "8": {
+          "separate": 71136,
+          "joint": 23712,
+          "combine": 1742396,
+          "saved": 47424
+        },
+        "12": {
+          "separate": 619301,
+          "joint": 255531,
+          "combine": 1160755,
+          "saved": 363770
+        },
+        "16": {
+          "separate": 1578198,
+          "joint": 1106561,
+          "combine": 866268,
+          "saved": 471637
+        }
+      },
+      "shuffle": {
+        "8": {
+          "separate": 71136,
+          "joint": 23712,
+          "combine": 1742447,
+          "saved": 47424
+        },
+        "12": {
+          "separate": 619068,
+          "joint": 255472,
+          "combine": 1160716,
+          "saved": 363596
+        },
+        "16": {
+          "separate": 1576068,
+          "joint": 1105856,
+          "combine": 866271,
+          "saved": 470212
+        }
+      }
+    },
+    {
+      "node": "Attention_5_quant",
+      "source": "onnx::Shape_798_Attention_5_QuantizeLinear",
+      "weight": "Attention_5_qkv_weight_quantized",
+      "weight_sha256": "010674068fa1e0f4c598b0ea8a630eb05009c1304c1a34c7bb45c2610f7a11ae",
+      "input_zero": 220,
+      "bound": 43084800,
+      "seed": 1747,
+      "original": {
+        "8": {
+          "separate": 71136,
+          "joint": 23712,
+          "combine": 1742501,
+          "saved": 47424
+        },
+        "12": {
+          "separate": 621660,
+          "joint": 255745,
+          "combine": 1160738,
+          "saved": 365915
+        },
+        "16": {
+          "separate": 1588764,
+          "joint": 1113063,
+          "combine": 866270,
+          "saved": 475701
+        }
+      },
+      "shuffle": {
+        "8": {
+          "separate": 71136,
+          "joint": 23712,
+          "combine": 1742419,
+          "saved": 47424
+        },
+        "12": {
+          "separate": 621371,
+          "joint": 255713,
+          "combine": 1160849,
+          "saved": 365658
+        },
+        "16": {
+          "separate": 1589662,
+          "joint": 1113446,
+          "combine": 866267,
+          "saved": 476216
+        }
+      }
+    }
+  ]
+}
