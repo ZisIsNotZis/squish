@@ -27,8 +27,10 @@ def step(g, count, age, hit):
 
 
 class Front(Graph):
-    def __init__(self, n):
+    def __init__(self, n, limit=120000, share_controls=False):
         super().__init__(n)
+        self.limit = limit
+        self.controls = {} if share_controls else None
         self.nodes = array('I')
 
     def and_(self, a, b):
@@ -38,7 +40,7 @@ class Front(Graph):
             return 0
         if b == 1 or a == b:
             return a
-        if len(self.cache) > 120000:
+        if len(self.cache) > self.limit:
             self.cache.clear()
         k = (a << 32) | b
         if k not in self.cache:
@@ -72,7 +74,7 @@ def positions(g, queries, values, pred):
     return out
 
 
-def dynamic(g, keys, queries, values, pred):
+def dynamic(g, keys, queries, values, pred, transition=step):
     n = len(keys)
     w = (n-1).bit_length()
     domain = sorted(set().union(*keys))
@@ -82,18 +84,31 @@ def dynamic(g, keys, queries, values, pred):
         groups.setdefault(subset, []).append(t)
     out = [{} for _ in keys]
     for subset, ts in groups.items():
+        # Across heads, keys can be identical while query and payload
+        # differ. Only match and selection depend exclusively on keys.
+        cache_key = (id(keys), subset)
+        control = None if g.controls is None else g.controls.get(cache_key)
+        fresh = control is None
+        if fresh and g.controls is not None:
+            control = g.controls[cache_key] = array('I')
         count = age = [0]*w
         last = values[0]
         for i, (key, q, v) in enumerate(zip(keys, queries, values)):
-            hit = active = 0
-            for k in subset:
-                hit = g.or_(hit, key.get(k, 0))
+            active = 0
+            if fresh:
+                hit = 0
+                for k in subset:
+                    hit = g.or_(hit, key.get(k, 0))
+            else:
+                hit,take = control[2*i:2*i+2]
             for t in ts:
                 active = g.or_(active, q.get(t, 0))
-            if subset:
-                count, age, take = step(g, count, age, hit)
-            else:
+            if fresh:
                 take = 0
+                if subset:
+                    count, age, take = transition(g, count, age, hit)
+                if control is not None:
+                    control.extend((hit,take))
             if active:
                 for k, x in pick(g, take, v, last).items():
                     merge(g, out[i], k, g.and_(x, active))
@@ -101,8 +116,8 @@ def dynamic(g, keys, queries, values, pred):
     return out
 
 
-def compile_front(n, run, fn):
-    g = Front(n-1)
+def compile_front(n, run, fn, *, limit=120000, share_controls=False, transition=step):
+    g = Front(n-1, limit, share_controls)
     h = {'tokens':[{'<s>':1}]+[{'(':x^1,')':x} for x in g.inputs],
          'positions':[{i%16:1} for i in range(n)],'ones':[{'_':1}]*n}
     for v in run.body:
@@ -118,7 +133,7 @@ def compile_front(n, run, fn):
                     h[key] = positions(g, h[queries], vals, fn[pred])
                 else:
                     assert keys == 'mlp_0_1_outputs'
-                    h[key] = dynamic(g, h[keys], h[queries], vals, fn[pred])
+                    h[key] = dynamic(g, h[keys], h[queries], vals, fn[pred], transition)
             else:
                 source = v.value.generators[0].iter
                 cols = [source] if isinstance(source, ast.Name) else source.args
