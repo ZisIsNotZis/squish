@@ -45,7 +45,7 @@ def replay(path,tree,rows):
             tree=tree['children'][b]
             need-=2
         rows=restrict(rows,j)[b]
-    assert len(rows)==64
+    assert len(rows)==(32768>>len(path))
     return rows,need
 
 if __name__=='__main__':
