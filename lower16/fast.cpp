@@ -33,7 +33,10 @@ void undo(size_t m){
     }
 }
 // Pairs among the old pins were already closed by the caller.
-bool dfs(int left,size_t start){
+// Disjoint adjacent helper definitions commute. Order their gate
+// descriptions by their largest parent index, then second pin and phase.
+// A helper using a newly unlocked signal already has a larger index.
+bool dfs(int left,size_t start,size_t first=1,size_t second=0,int phase=0){
     for(size_t i=start;i<avail.size();i++)for(size_t j=0;j<i;j++){
         T a=avail[i],b=avail[j];
         for(T x:{canon(a&b),canon(a&~b),canon(~a&b),canon(~a&~b)})
@@ -42,12 +45,14 @@ bool dfs(int left,size_t start){
     if(!missing)return true;
     if(!left)return false;
     size_t m=avail.size();
-    for(size_t i=1;i<m;i++)for(size_t j=0;j<i;j++){
+    for(size_t i=first;i<m;i++)for(size_t j=i==first?second:0;j<i;j++){
         T a=avail[i],b=avail[j];
-        for(T x:{canon(a&b),canon(a&~b),canon(~a&b),canon(~a&~b)}){
+        T cand[]={canon(a&b),canon(a&~b),canon(~a&b),canon(~a&~b)};
+        for(int q=(i==first && j==second)?phase:0;q<4;q++){
+            T x=cand[q];
             if(!x||known.has(x))continue;
             add(x);
-            bool yes=dfs(left-1,m);
+            bool yes=dfs(left-1,m,i,j,q+1);
             undo(m);
             if(yes)return true;
         }
