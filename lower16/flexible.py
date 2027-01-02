@@ -90,12 +90,15 @@ if __name__=='__main__':
         prev=json.loads((ROOT/'residual.json').read_text())
         paths=sorted({p[:7] for p in prev})
     else:
-        assert depth in (6,7)
-        prev=json.loads((ROOT/('repair.json' if depth==7 else 'flex7.json')).read_text())
+        assert depth in (5,6,7)
+        prev=json.loads((ROOT/('repair.json' if depth==7 else f'flex{depth+1}.json')).read_text())
         paths=sorted({p[:depth] for p,r in prev.items() if not r})
+    if len(sys.argv)>2:
+        assert depth==5 and set(sys.argv[2:])<=set(paths)
+        paths=sorted(set(sys.argv[2:]))
     with tempfile.TemporaryDirectory() as d:
         exe=d+'/fast'
         subprocess.run(['g++','-O3','-std=c++17',ROOT/'fast.cpp','-o',exe],check=True)
         with ThreadPoolExecutor(8) as pool:result=dict(pool.map(repair,paths))
     print(len(result),[p for p,v in result.items() if not v],leaf.cache_info())
-    (ROOT/('repair.json' if baseline else f'flex{depth}.json')).write_text(json.dumps(result,separators=(',',':'))+'\n')
+    (ROOT/('repair.json' if baseline else f'flex{depth}.json' if len(sys.argv)==2 else 'flex5_'+ '_'.join(paths)+'.json')).write_text(json.dumps(result,separators=(',',':'))+'\n')

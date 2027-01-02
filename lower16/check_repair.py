@@ -26,13 +26,16 @@ if __name__=='__main__':
     rows=[[c==t for c in r for t in 'PT'] for r in labels]
     tree=json.loads((ROOT/'cover44.json').read_text())
     obligations=set()
+    remaining=json.loads((ROOT/"residual.json").read_text())
     for name in sys.argv[1:] or ['repair']:
         data=json.loads((ROOT/(name+'.json')).read_text())
         for path,node in data.items():
             if not node:continue
             local,need=replay(path,tree,rows)
             assert visit(local,node)>=need
-        print(name,len(data),sum(map(bool,data.values())),flush=True)
+        prefixes=tuple(p for p,v in data.items() if v)
+        remaining={p:r for p,r in remaining.items() if not p.startswith(prefixes)}
+        print(name,len(data),sum(map(bool,data.values())), 'remaining',len(remaining),flush=True)
     def verify(line):
         assert subprocess.check_output([exe],input=line,text=True)=='0\n'
     with tempfile.TemporaryDirectory() as d:
@@ -40,3 +43,4 @@ if __name__=='__main__':
         subprocess.run(['g++','-O3','-std=c++17',ROOT/'five_check.cpp','-o',exe],check=True)
         with ThreadPoolExecutor(8) as pool:list(pool.map(verify,sorted(obligations,reverse=True)))
     print('verified',len(obligations))
+    print('uncovered', {p:r['status'] for p,r in remaining.items()})

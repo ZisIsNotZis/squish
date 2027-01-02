@@ -25,7 +25,7 @@ if __name__=='__main__':
         f.exe=d+'/fast'
         subprocess.run(['g++','-std=c++17','-O3',ROOT/'fast.cpp','-o',f.exe],check=True)
         with ThreadPoolExecutor(8) as pool:
-            for path,proof in pool.map(attempt,tasks):
-                if proof:result[path].append(proof)
-    print(len(tasks),{p:len(x) for p,x in result.items()},f.leaf.cache_info())
+            for (_,j,b,_),(path,proof) in zip(tasks,pool.map(attempt,tasks),strict=True):
+                result[path].append(dict(pin=j,value=b,proof=proof))
+    print(len(tasks),{p:sum(bool(t["proof"]) for t in x) for p,x in result.items()},f.leaf.cache_info())
     (ROOT/'early_single.json').write_text(json.dumps(result,separators=(',',':'))+'\n')
