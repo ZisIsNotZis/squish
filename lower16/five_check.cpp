@@ -98,6 +98,6 @@ int main() {
         for (int i=0;i<n;++i) { unsigned long x; std::cin>>x; W y=canon(W(x)); s.goals.push_back(y); s.goalset.insert(y); }
         std::sort(s.goals.begin(),s.goals.end());
         s.goals.erase(std::unique(s.goals.begin(),s.goals.end()),s.goals.end());
-        std::cout<<(s.solve(k)?'1':'0')<<'\n';
+        std::cout<<(s.solve(k)?'1':'0')<<'\n'<<std::flush;
     }
 }
