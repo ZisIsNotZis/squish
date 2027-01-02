@@ -5,9 +5,9 @@ from frontier import ROOT,load,split
 from exact8 import synthesize as syn
 from aig import tables
 
-def generate(task):
+def generate(task, *, family="twins", limit=0):
     path,t,k=task
-    out=ROOT/'twins'/path
+    out=ROOT/family/path
     out.mkdir(parents=True,exist_ok=True)
     syn.N=6
     syn.MASK,syn.X=tables(6)
@@ -17,8 +17,13 @@ def generate(task):
         work.mkdir(parents=True)
         subprocess.run(['gcc','-O2',ROOT.parent/'exact8/checker/drat-trim.c','-o',work/'check'],check=True)
         syn.ROOT=Path(tmp)
-        with contextlib.redirect_stdout(None):syn.solve(k,0,'cadical195',proof=True)
+        with contextlib.redirect_stdout(None):syn.solve(k,limit,'cadical195',proof=True)
         r=json.loads(next(Path(tmp).glob('*.json')).read_text())
+        if r["status"]!="UNSAT":
+            if r["status"]=="SAT":r["aag"]=Path(f"k{k}.aag").read_text()
+            (out/f"k{k}.json").write_text(json.dumps(r,indent=1)+"\n")
+            print(path,k,r["status"],flush=True)
+            return
         assert r['drat_verified']
         for ext in ('cnf','trim'):
             name=f'k{k}.{ext}'

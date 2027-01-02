@@ -45,7 +45,11 @@ def check(path,rows,tree,base):
     t=sorted(min(x,x^((1<<64)-1)) for x in
              (sum(int(bit)<<i for i,bit in enumerate(c)) for c in cols))
     folder=ROOT/'twins'/path
-    for k in range(7):
+    verify_files(t,folder,7,base)
+
+def verify_files(t,folder,need,base):
+    path=folder.name
+    for k in range(need):
         cnf=encode(t,k)
         assert gzip.decompress((folder/f'k{k}.cnf.gz').read_bytes())==cnf
         (base/'input').write_bytes(cnf)

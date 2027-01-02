@@ -32,11 +32,12 @@ def certify(n):
         from prefix_opt.bound import check as lifted
         stronger=max(check(),lifted())
     elif n==16:
-        from lower16.replay import verified, ROOT
-        m,h,new=verified(ROOT/'cover44.json',strong='cover')
-        assert m==targets and new==m+h
-        stronger=max(stronger,new)
-        hidden=stronger-targets
+        import subprocess
+        result=subprocess.run(['uv','run','--python','3.13','--with','python-sat==1.8.dev24',
+                               'lower16/check45.py','3120','302'],check=True,text=True,capture_output=True)
+        if result.stdout.splitlines()[-1] != f'verified {targets} 24 45':
+            raise ValueError('45-gate proof did not verify')
+        stronger=max(stronger,45)
     stages = {}
     for path in sorted(root.glob("*.aag")):
         check = verify(path,n-1,expected)
