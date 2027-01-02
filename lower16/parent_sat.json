@@ -1,0 +1,65 @@
+{
+ "00000101": {
+  "hidden": 7,
+  "total": 21,
+  "targets": 14,
+  "status": "UNKNOWN",
+  "witness": null,
+  "cuts": false,
+  "subsetcuts": false,
+  "backend": "cadical195",
+  "limit": 400000,
+  "variables": 10655,
+  "clauses": 260820,
+  "solver_stats": {
+   "restarts": 23921,
+   "conflicts": 400000,
+   "decisions": 1859069,
+   "propagations": 164338382
+  },
+  "seconds": 31.17953402598505,
+  "peak_KiB": 116884
+ },
+ "01100011": {
+  "hidden": 7,
+  "total": 21,
+  "targets": 14,
+  "status": "UNKNOWN",
+  "witness": null,
+  "cuts": false,
+  "subsetcuts": false,
+  "backend": "cadical195",
+  "limit": 400000,
+  "variables": 10655,
+  "clauses": 297994,
+  "solver_stats": {
+   "restarts": 20959,
+   "conflicts": 400000,
+   "decisions": 1676906,
+   "propagations": 167129571
+  },
+  "seconds": 30.19707837997703,
+  "peak_KiB": 106152
+ },
+ "10000101": {
+  "hidden": 7,
+  "total": 20,
+  "targets": 13,
+  "status": "UNKNOWN",
+  "witness": null,
+  "cuts": false,
+  "subsetcuts": false,
+  "backend": "cadical195",
+  "limit": 400000,
+  "variables": 10012,
+  "clauses": 236237,
+  "solver_stats": {
+   "restarts": 22326,
+   "conflicts": 400000,
+   "decisions": 1583221,
+   "propagations": 158541639
+  },
+  "seconds": 29.556350753991865,
+  "peak_KiB": 106164
+ }
+}
