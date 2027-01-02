@@ -1,0 +1,24 @@
+{
+ "hidden": 5,
+ "total": 15,
+ "targets": 10,
+ "status": "UNSAT",
+ "witness": null,
+ "cuts": false,
+ "subsetcuts": false,
+ "backend": "cadical195",
+ "limit": 0,
+ "variables": 4526,
+ "clauses": 60006,
+ "solver_stats": {
+  "restarts": 4173,
+  "conflicts": 93342,
+  "decisions": 219811,
+  "propagations": 20296902
+ },
+ "seconds": 3.83962266301387,
+ "peak_KiB": 59624,
+ "drat_verified": true,
+ "cnf_digest": "78cefbd85240ac828fa714da90c35ef69829f4def6eb4940a485ff5337bf7cae",
+ "trim_digest": "b47104460bf0d7b9338629ff0961c3686f9f66af27794734fed2e57d6102fdea"
+}

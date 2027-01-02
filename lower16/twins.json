@@ -1,0 +1,846 @@
+[
+ {
+  "cases": [
+   [
+    "00000101",
+    0,
+    0
+   ]
+  ],
+  "hidden": 6,
+  "total": 18,
+  "targets": 12,
+  "status": "UNKNOWN",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 6519,
+  "clauses": 117786,
+  "solver_stats": {
+   "restarts": 12433,
+   "conflicts": 300000,
+   "decisions": 893089,
+   "propagations": 78947004
+  },
+  "seconds": 17.159957349998876,
+  "peak_KiB": 83552
+ },
+ {
+  "cases": [
+   [
+    "00000101",
+    1,
+    0
+   ]
+  ],
+  "hidden": 6,
+  "total": 17,
+  "targets": 11,
+  "status": "UNKNOWN",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 6067,
+  "clauses": 109754,
+  "solver_stats": {
+   "restarts": 13064,
+   "conflicts": 300001,
+   "decisions": 907938,
+   "propagations": 73620224
+  },
+  "seconds": 15.84813945100177,
+  "peak_KiB": 74156
+ },
+ {
+  "cases": [
+   [
+    "00000101",
+    1,
+    1
+   ],
+   [
+    "10000101",
+    1,
+    1
+   ]
+  ],
+  "hidden": 6,
+  "total": 15,
+  "targets": 9,
+  "status": "SAT",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 5273,
+  "clauses": 119586,
+  "solver_stats": {
+   "restarts": 148,
+   "conflicts": 2619,
+   "decisions": 15347,
+   "propagations": 611995
+  },
+  "seconds": 0.2666162359819282,
+  "peak_KiB": 60160,
+  "verified": {
+   "ands": 15,
+   "depth": 8,
+   "assignments": 64,
+   "mismatches": 0,
+   "first": null
+  },
+  "aag": "aag 21 6 0 9 15\n2\n4\n6\n8\n10\n12\n24\n33\n22\n40\n37\n20\n18\n16\n43\n14 7 3\n16 14 11\n18 16 12\n20 18 8\n22 21 16\n24 22 13\n26 22 8\n28 27 24\n30 22 5\n32 31 29\n34 18 5\n36 35 23\n38 37 31\n40 38 29\n42 39 15\n"
+ },
+ {
+  "cases": [
+   [
+    "00000101",
+    2,
+    0
+   ]
+  ],
+  "hidden": 6,
+  "total": 17,
+  "targets": 11,
+  "status": "UNKNOWN",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 6067,
+  "clauses": 111664,
+  "solver_stats": {
+   "restarts": 14331,
+   "conflicts": 300000,
+   "decisions": 886405,
+   "propagations": 73970494
+  },
+  "seconds": 16.175153219985077,
+  "peak_KiB": 75712,
+  "extended": {
+   "hidden": 6,
+   "total": 17,
+   "targets": 11,
+   "status": "UNSAT",
+   "witness": null,
+   "cuts": true,
+   "subsetcuts": true,
+   "backend": "cadical195",
+   "limit": 1800000,
+   "variables": 6067,
+   "clauses": 72011,
+   "solver_stats": {
+    "restarts": 29862,
+    "conflicts": 905859,
+    "decisions": 1873643,
+    "propagations": 209212963
+   },
+   "seconds": 54.898666200984735,
+   "peak_KiB": 74760
+  }
+ },
+ {
+  "cases": [
+   [
+    "00000101",
+    2,
+    1
+   ],
+   [
+    "10000101",
+    2,
+    1
+   ]
+  ],
+  "hidden": 6,
+  "total": 16,
+  "targets": 10,
+  "status": "SAT",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 5695,
+  "clauses": 97236,
+  "solver_stats": {
+   "restarts": 810,
+   "conflicts": 7028,
+   "decisions": 53354,
+   "propagations": 2264958
+  },
+  "seconds": 0.5854810960008763,
+  "peak_KiB": 67584,
+  "verified": {
+   "ands": 16,
+   "depth": 10,
+   "assignments": 64,
+   "mismatches": 0,
+   "first": null
+  },
+  "aag": "aag 22 6 0 10 16\n2\n4\n6\n8\n10\n12\n28\n36\n22\n42\n39\n20\n18\n16\n14\n44\n14 5 3\n16 14 11\n18 16 12\n20 18 8\n22 21 16\n24 22 3\n26 24 14\n28 26 19\n30 19 9\n32 31 6\n34 33 16\n36 34 26\n38 35 23\n40 39 37\n42 40 31\n44 15 3\n"
+ },
+ {
+  "cases": [
+   [
+    "00000101",
+    3,
+    0
+   ],
+   [
+    "10000101",
+    3,
+    0
+   ]
+  ],
+  "hidden": 5,
+  "total": 15,
+  "targets": 10,
+  "status": "SAT",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 5025,
+  "clauses": 66828,
+  "solver_stats": {
+   "restarts": 628,
+   "conflicts": 9652,
+   "decisions": 45422,
+   "propagations": 3676413
+  },
+  "seconds": 0.6526127099932637,
+  "peak_KiB": 58396,
+  "verified": {
+   "ands": 15,
+   "depth": 9,
+   "assignments": 64,
+   "mismatches": 0,
+   "first": null
+  },
+  "aag": "aag 21 6 0 10 15\n2\n4\n6\n8\n10\n12\n35\n40\n38\n16\n36\n25\n14\n30\n20\n42\n14 5 3\n16 14 7\n18 6 4\n20 19 3\n22 20 11\n24 23 17\n26 19 13\n28 26 25\n30 20 17\n32 31 22\n34 33 29\n36 34 25\n38 36 8\n40 39 25\n42 4 3\n"
+ },
+ {
+  "cases": [
+   [
+    "00000101",
+    3,
+    1
+   ]
+  ],
+  "hidden": 5,
+  "total": 17,
+  "targets": 12,
+  "status": "UNSAT",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 5839,
+  "clauses": 73433,
+  "solver_stats": {
+   "restarts": 8847,
+   "conflicts": 202217,
+   "decisions": 498910,
+   "propagations": 51741714
+  },
+  "seconds": 9.953129339992302,
+  "peak_KiB": 70096,
+  "higher": {
+   "hidden": 6,
+   "total": 18,
+   "targets": 12,
+   "status": "UNKNOWN",
+   "witness": null,
+   "cuts": true,
+   "subsetcuts": true,
+   "backend": "cadical195",
+   "limit": 300000,
+   "variables": 6523,
+   "clauses": 120328,
+   "solver_stats": {
+    "restarts": 15082,
+    "conflicts": 300000,
+    "decisions": 974436,
+    "propagations": 83031786
+   },
+   "seconds": 14.291458952997345,
+   "peak_KiB": 96516
+  },
+  "extended": {
+   "hidden": 6,
+   "total": 18,
+   "targets": 12,
+   "status": "UNSAT",
+   "witness": null,
+   "cuts": true,
+   "subsetcuts": true,
+   "backend": "cadical195",
+   "limit": 1800000,
+   "variables": 6523,
+   "clauses": 88476,
+   "solver_stats": {
+    "restarts": 52157,
+    "conflicts": 1409966,
+    "decisions": 2836619,
+    "propagations": 363040411
+   },
+   "seconds": 93.46033781400183,
+   "peak_KiB": 83388
+  }
+ },
+ {
+  "cases": [
+   [
+    "00000101",
+    4,
+    0
+   ],
+   [
+    "10000101",
+    4,
+    0
+   ]
+  ],
+  "hidden": 5,
+  "total": 17,
+  "targets": 12,
+  "status": "UNSAT",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 5833,
+  "clauses": 89707,
+  "solver_stats": {
+   "restarts": 6399,
+   "conflicts": 126215,
+   "decisions": 306752,
+   "propagations": 31911962
+  },
+  "seconds": 5.990424442017684,
+  "peak_KiB": 71276,
+  "higher": {
+   "hidden": 6,
+   "total": 18,
+   "targets": 12,
+   "status": "SAT",
+   "witness": null,
+   "cuts": true,
+   "subsetcuts": true,
+   "backend": "cadical195",
+   "limit": 300000,
+   "variables": 6515,
+   "clauses": 98763,
+   "solver_stats": {
+    "restarts": 873,
+    "conflicts": 14422,
+    "decisions": 66815,
+    "propagations": 4956981
+   },
+   "seconds": 0.9868585780204739,
+   "peak_KiB": 83304,
+   "verified": {
+    "ands": 18,
+    "depth": 11,
+    "assignments": 64,
+    "mismatches": 0,
+    "first": null
+   },
+   "aag": "aag 24 6 0 12 18\n2\n4\n6\n8\n10\n12\n43\n18\n38\n48\n30\n47\n16\n28\n26\n24\n22\n14\n14 4 3\n16 15 3\n18 16 7\n20 14 6\n22 21 3\n24 22 19\n26 24 12\n28 26 8\n30 29 22\n32 30 11\n34 18 13\n36 35 33\n38 27 22\n40 38 9\n42 41 36\n44 26 11\n46 45 31\n48 47 42\n"
+  }
+ },
+ {
+  "cases": [
+   [
+    "00000101",
+    4,
+    1
+   ],
+   [
+    "10000101",
+    4,
+    1
+   ]
+  ],
+  "hidden": 5,
+  "total": 17,
+  "targets": 12,
+  "status": "SAT",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 5880,
+  "clauses": 140206,
+  "solver_stats": {
+   "restarts": 138,
+   "conflicts": 2191,
+   "decisions": 13464,
+   "propagations": 561575
+  },
+  "seconds": 0.33226527299848385,
+  "peak_KiB": 72936,
+  "verified": {
+   "ands": 17,
+   "depth": 7,
+   "assignments": 64,
+   "mismatches": 0,
+   "first": null
+  },
+  "aag": "aag 23 6 0 12 17\n2\n4\n6\n8\n10\n12\n18\n24\n30\n34\n33\n28\n26\n36\n44\n46\n40\n42\n14 7 5\n16 14 3\n18 16 13\n20 16 11\n22 21 19\n24 23 9\n26 16 12\n28 26 8\n30 29 16\n32 31 21\n34 33 25\n36 16 14\n38 6 4\n40 39 3\n42 4 3\n44 43 40\n46 40 15\n"
+ },
+ {
+  "cases": [
+   [
+    "00000101",
+    5,
+    0
+   ],
+   [
+    "10000101",
+    5,
+    0
+   ]
+  ],
+  "hidden": 5,
+  "total": 13,
+  "targets": 8,
+  "status": "SAT",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 4218,
+  "clauses": 55508,
+  "solver_stats": {
+   "restarts": 732,
+   "conflicts": 9389,
+   "decisions": 40842,
+   "propagations": 3624101
+  },
+  "seconds": 0.5193334019859321,
+  "peak_KiB": 67584,
+  "verified": {
+   "ands": 13,
+   "depth": 7,
+   "assignments": 64,
+   "mismatches": 0,
+   "first": null
+  },
+  "aag": "aag 19 6 0 8 13\n2\n4\n6\n8\n10\n12\n34\n36\n16\n27\n14\n22\n21\n38\n14 5 3\n16 14 7\n18 7 3\n20 19 15\n22 21 17\n24 22 11\n26 25 17\n28 17 12\n30 29 11\n32 31 8\n34 33 27\n36 35 27\n38 4 3\n"
+ },
+ {
+  "cases": [
+   [
+    "00000101",
+    5,
+    1
+   ]
+  ],
+  "hidden": 5,
+  "total": 19,
+  "targets": 14,
+  "status": "SAT",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 6768,
+  "clauses": 99051,
+  "solver_stats": {
+   "restarts": 2124,
+   "conflicts": 57515,
+   "decisions": 179988,
+   "propagations": 18142878
+  },
+  "seconds": 3.2331548210058827,
+  "peak_KiB": 89736,
+  "verified": {
+   "ands": 19,
+   "depth": 9,
+   "assignments": 64,
+   "mismatches": 0,
+   "first": null
+  },
+  "aag": "aag 25 6 0 14 19\n2\n4\n6\n8\n10\n12\n38\n18\n44\n32\n43\n30\n16\n47\n28\n27\n14\n48\n23\n50\n14 5 3\n16 14 7\n18 16 11\n20 7 3\n22 21 15\n24 23 11\n26 25 17\n28 27 19\n30 28 8\n32 31 27\n34 18 9\n36 35 12\n38 37 32\n40 27 13\n42 41 33\n44 43 39\n46 42 17\n48 23 17\n50 15 3\n"
+ },
+ {
+  "cases": [
+   [
+    "00000101",
+    6,
+    0
+   ],
+   [
+    "10000101",
+    6,
+    0
+   ]
+  ],
+  "hidden": 5,
+  "total": 17,
+  "targets": 12,
+  "status": "SAT",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 5886,
+  "clauses": 82201,
+  "solver_stats": {
+   "restarts": 2173,
+   "conflicts": 35259,
+   "decisions": 140675,
+   "propagations": 10793110
+  },
+  "seconds": 1.8436488890147302,
+  "peak_KiB": 78356,
+  "verified": {
+   "ands": 17,
+   "depth": 10,
+   "assignments": 64,
+   "mismatches": 0,
+   "first": null
+  },
+  "aag": "aag 23 6 0 12 17\n2\n4\n6\n8\n10\n12\n38\n42\n36\n34\n44\n22\n32\n26\n20\n46\n16\n18\n14 6 4\n16 15 3\n18 4 3\n20 19 3\n22 20 7\n24 23 10\n26 25 16\n28 22 11\n30 29 12\n32 30 26\n34 32 8\n36 35 26\n38 36 33\n40 10 8\n42 41 36\n44 43 26\n46 23 16\n"
+ },
+ {
+  "cases": [
+   [
+    "00000101",
+    6,
+    1
+   ]
+  ],
+  "hidden": 5,
+  "total": 18,
+  "targets": 13,
+  "status": "UNSAT",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 6312,
+  "clauses": 83032,
+  "solver_stats": {
+   "restarts": 7776,
+   "conflicts": 211510,
+   "decisions": 504053,
+   "propagations": 56370055
+  },
+  "seconds": 10.844566848012619,
+  "peak_KiB": 80720,
+  "higher": {
+   "hidden": 6,
+   "total": 19,
+   "targets": 13,
+   "status": "SAT",
+   "witness": null,
+   "cuts": true,
+   "subsetcuts": true,
+   "backend": "cadical195",
+   "limit": 300000,
+   "variables": 7005,
+   "clauses": 120308,
+   "solver_stats": {
+    "restarts": 10381,
+    "conflicts": 137430,
+    "decisions": 603322,
+    "propagations": 40684353
+   },
+   "seconds": 6.788752186985221,
+   "peak_KiB": 108644,
+   "verified": {
+    "ands": 19,
+    "depth": 10,
+    "assignments": 64,
+    "mismatches": 0,
+    "first": null
+   },
+   "aag": "aag 25 6 0 13 19\n2\n4\n6\n8\n10\n12\n39\n34\n46\n44\n42\n16\n49\n40\n30\n14\n50\n26\n22\n14 5 3\n16 14 7\n18 16 11\n20 18 13\n22 15 3\n24 22 6\n26 25 3\n28 17 10\n30 29 26\n32 19 12\n34 33 30\n36 34 9\n38 37 21\n40 35 30\n42 40 8\n44 43 30\n46 44 38\n48 45 17\n50 26 17\n"
+  }
+ },
+ {
+  "cases": [
+   [
+    "10000101",
+    0,
+    0
+   ]
+  ],
+  "hidden": 6,
+  "total": 17,
+  "targets": 11,
+  "status": "UNKNOWN",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 6063,
+  "clauses": 112787,
+  "solver_stats": {
+   "restarts": 13864,
+   "conflicts": 300000,
+   "decisions": 864714,
+   "propagations": 79417216
+  },
+  "seconds": 17.13745799701428,
+  "peak_KiB": 88288
+ },
+ {
+  "cases": [
+   [
+    "10000101",
+    1,
+    0
+   ]
+  ],
+  "hidden": 6,
+  "total": 16,
+  "targets": 10,
+  "status": "UNKNOWN",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 5628,
+  "clauses": 104500,
+  "solver_stats": {
+   "restarts": 13504,
+   "conflicts": 300000,
+   "decisions": 787579,
+   "propagations": 72025265
+  },
+  "seconds": 15.629143925994867,
+  "peak_KiB": 89736
+ },
+ {
+  "cases": [
+   [
+    "10000101",
+    2,
+    0
+   ]
+  ],
+  "hidden": 6,
+  "total": 16,
+  "targets": 10,
+  "status": "UNKNOWN",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 5628,
+  "clauses": 103380,
+  "solver_stats": {
+   "restarts": 14153,
+   "conflicts": 300000,
+   "decisions": 818392,
+   "propagations": 72620591
+  },
+  "seconds": 15.43555054598255,
+  "peak_KiB": 71276,
+  "extended": {
+   "hidden": 6,
+   "total": 16,
+   "targets": 10,
+   "status": "UNSAT",
+   "witness": null,
+   "cuts": true,
+   "subsetcuts": true,
+   "backend": "cadical195",
+   "limit": 1800000,
+   "variables": 5628,
+   "clauses": 86532,
+   "solver_stats": {
+    "restarts": 27828,
+    "conflicts": 742932,
+    "decisions": 1554636,
+    "propagations": 169221946
+   },
+   "seconds": 42.599541358009446,
+   "peak_KiB": 65772
+  }
+ },
+ {
+  "cases": [
+   [
+    "10000101",
+    3,
+    1
+   ]
+  ],
+  "hidden": 5,
+  "total": 16,
+  "targets": 11,
+  "status": "UNSAT",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 5400,
+  "clauses": 80444,
+  "solver_stats": {
+   "restarts": 7410,
+   "conflicts": 237903,
+   "decisions": 529391,
+   "propagations": 62404302
+  },
+  "seconds": 11.200400136003736,
+  "peak_KiB": 70096,
+  "higher": {
+   "hidden": 6,
+   "total": 17,
+   "targets": 11,
+   "status": "UNKNOWN",
+   "witness": null,
+   "cuts": true,
+   "subsetcuts": true,
+   "backend": "cadical195",
+   "limit": 300000,
+   "variables": 6067,
+   "clauses": 110881,
+   "solver_stats": {
+    "restarts": 13833,
+    "conflicts": 300001,
+    "decisions": 873649,
+    "propagations": 73949700
+   },
+   "seconds": 13.022347467020154,
+   "peak_KiB": 89736
+  },
+  "extended": {
+   "hidden": 6,
+   "total": 17,
+   "targets": 11,
+   "status": "UNSAT",
+   "witness": null,
+   "cuts": true,
+   "subsetcuts": true,
+   "backend": "cadical195",
+   "limit": 1800000,
+   "variables": 6067,
+   "clauses": 84053,
+   "solver_stats": {
+    "restarts": 55386,
+    "conflicts": 1453489,
+    "decisions": 2729779,
+    "propagations": 351906948
+   },
+   "seconds": 91.93253337798524,
+   "peak_KiB": 77108
+  }
+ },
+ {
+  "cases": [
+   [
+    "10000101",
+    5,
+    1
+   ]
+  ],
+  "hidden": 5,
+  "total": 18,
+  "targets": 13,
+  "status": "SAT",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 6295,
+  "clauses": 91851,
+  "solver_stats": {
+   "restarts": 2332,
+   "conflicts": 44310,
+   "decisions": 168895,
+   "propagations": 13457440
+  },
+  "seconds": 2.3100542780011892,
+  "peak_KiB": 89152,
+  "verified": {
+   "ands": 18,
+   "depth": 10,
+   "assignments": 64,
+   "mismatches": 0,
+   "first": null
+  },
+  "aag": "aag 24 6 0 13 18\n2\n4\n6\n8\n10\n12\n40\n18\n46\n34\n45\n32\n16\n30\n28\n14\n48\n24\n20\n14 5 3\n16 14 7\n18 16 11\n20 15 3\n22 20 6\n24 23 3\n26 17 10\n28 27 24\n30 28 19\n32 30 8\n34 33 28\n36 18 9\n38 37 12\n40 39 34\n42 39 28\n44 43 35\n46 45 41\n48 24 17\n"
+ },
+ {
+  "cases": [
+   [
+    "10000101",
+    6,
+    1
+   ]
+  ],
+  "hidden": 5,
+  "total": 17,
+  "targets": 12,
+  "status": "UNSAT",
+  "witness": null,
+  "cuts": true,
+  "subsetcuts": true,
+  "backend": "cadical195",
+  "limit": 300000,
+  "variables": 5856,
+  "clauses": 92801,
+  "solver_stats": {
+   "restarts": 7604,
+   "conflicts": 185630,
+   "decisions": 419710,
+   "propagations": 51342572
+  },
+  "seconds": 8.393784132000292,
+  "peak_KiB": 89152,
+  "higher": {
+   "hidden": 6,
+   "total": 18,
+   "targets": 12,
+   "status": "SAT",
+   "witness": null,
+   "cuts": true,
+   "subsetcuts": true,
+   "backend": "cadical195",
+   "limit": 300000,
+   "variables": 6532,
+   "clauses": 102773,
+   "solver_stats": {
+    "restarts": 2538,
+    "conflicts": 61151,
+    "decisions": 225369,
+    "propagations": 18422161
+   },
+   "seconds": 3.0489928900205996,
+   "peak_KiB": 88288,
+   "verified": {
+    "ands": 18,
+    "depth": 11,
+    "assignments": 64,
+    "mismatches": 0,
+    "first": null
+   },
+   "aag": "aag 24 6 0 12 18\n2\n4\n6\n8\n10\n12\n44\n42\n46\n40\n38\n16\n32\n29\n14\n22\n21\n48\n14 5 3\n16 14 7\n18 7 3\n20 19 15\n22 21 17\n24 21 11\n26 24 23\n28 25 17\n30 29 12\n32 30 27\n34 26 13\n36 35 8\n38 36 32\n40 39 29\n42 40 33\n44 42 37\n46 45 40\n48 4 3\n"
+  }
+ }
+]
