@@ -4,11 +4,32 @@ from concurrent.futures import ThreadPoolExecutor
 from check_residual import replay,ROOT,restrict,targets,inspect,Path
 from replay import cover
 
+def unique_single(rows,j,b):
+    # If x drives only outputs, every changing pair must be covered
+    # by a direct output. Exclude those requiring a hidden second pin.
+    halves=restrict(list(zip(*targets(rows))),j)
+    cols=list(zip(*halves[b]))
+    n=len(rows).bit_length()-2
+    inputs=[tuple((r>>i)&1 for r in range(len(rows)//2)) for i in range(n)]
+    allowed=[]
+    for k,col in enumerate(cols):
+        if len(set(col))==1:
+            allowed.append(k)
+        elif len({r[k] for r in halves[1-b]})==1:
+            others=inputs+[c for i,c in enumerate(cols) if i!=k]
+            if any(len({u^v for u,v in zip(col,c)})==1 for c in others):
+                allowed.append(k)
+    return any(u!=v and all(u[k]==v[k] for k in allowed) for u,v in zip(*halves))
+
 def visit(rows,node):
     if 'single' in node:
         j,b=node['single']
         assert b in (0,1)
-        inspect(rows,j)
+        try:
+            inspect(rows,j)
+        except ValueError:
+            assert unique_single(rows,j,b)
+            print('unique second pin',len(rows),j,b,flush=True)
         return 1+visit(restrict(rows,j)[b],node['child'])
     if 'children' in node:
         j=node['variable']

@@ -42,12 +42,28 @@ def split(n,rows,j,*,cofactor=False):
     mandatory=int(bool(changed & ~direct))
     # Keep only pairs on which every changing output changes both ways
     # across the retained set. Unchanged columns impose no constraint.
-    if cofactor in ('cover','pin'):
+    if cofactor in ('cover','pin','unique'):
+        # Without a hidden child, every changed pair needs a direct output.
+        # Charge disjoint sets of required direct pins on each branch.
+        charged=[0,0]
+        if cofactor=='unique':
+            for side,cols in enumerate(branches):
+                unique=0
+                masks=[]
+                for i,(a,b) in enumerate(zip(cols,branches[1-side])):
+                    if a not in (0,half) and b not in (0,half):continue
+                    if a in basis(n-1)[2] or any(l!=i and c in (a,half^a) for l,c in enumerate(cols)):
+                        unique|=a^b
+                    else:masks.append(a^b)
+                live=changed & ~unique
+                if live:
+                    charged[side]=1+int(all(live & ~m for m in masks))
+
         def uncovered(side):
             same,off=branches[side],branches[1-side]
             free=basis(n-1)[2]
             active=changed & ~direct
-            if cofactor=='pin':
+            if cofactor in ('pin','unique'):
                 active=changed
                 for i,(a,b) in enumerate(zip(same,off)):
                     if b in (0,half) or (a in (0,half) and
@@ -67,7 +83,9 @@ def split(n,rows,j,*,cofactor=False):
                     for k,v in enumerate(off)):
                     missing &= ~(a^b)
             return bool(missing)
-        return [normalize(n-1,b) for b in branches],mandatory,int(mandatory and all(map(uncovered,(0,1)))),count
+        double=(mandatory or max(charged)==2) and all(map(uncovered,(0,1)))
+        if cofactor=='unique':mandatory=tuple(bool(mandatory or x) for x in charged)
+        return [normalize(n-1,b) for b in branches],mandatory,int(double),count
     if cofactor=='polar':
         # If only one hidden child h exists, h is forced to zero
         # on one entire branch. On live pairs h must toggle.
