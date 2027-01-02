@@ -16,9 +16,9 @@ class Capture:
     def nof_clauses(self):return len(self.clauses)
     def solve(self):raise Encoded(self.clauses)
 
-def encode(t,k):
-    syn.N=6
-    syn.MASK,syn.X=tables(6)
+def encode(t,k,n=6):
+    syn.N=n
+    syn.MASK,syn.X=tables(n)
     syn.oracle=lambda:t
     log=io.StringIO()
     try:
@@ -47,10 +47,10 @@ def check(path,rows,tree,base):
     folder=ROOT/'twins'/path
     verify_files(t,folder,7,base)
 
-def verify_files(t,folder,need,base):
+def verify_files(t,folder,need,base,n=6):
     path=folder.name
     for k in range(need):
-        cnf=encode(t,k)
+        cnf=encode(t,k,n)
         assert gzip.decompress((folder/f'k{k}.cnf.gz').read_bytes())==cnf
         (base/'input').write_bytes(cnf)
         with gzip.open(folder/f'k{k}.trim.gz','rb') as src,(base/'proof').open('wb') as dst:

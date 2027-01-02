@@ -5,12 +5,12 @@ from frontier import ROOT,load,split
 from exact8 import synthesize as syn
 from aig import tables
 
-def generate(task, *, family="twins", limit=0):
+def generate(task, *, family="twins", limit=0, n=6):
     path,t,k=task
     out=ROOT/family/path
     out.mkdir(parents=True,exist_ok=True)
-    syn.N=6
-    syn.MASK,syn.X=tables(6)
+    syn.N=n
+    syn.MASK,syn.X=tables(n)
     syn.oracle=lambda:t
     with tempfile.TemporaryDirectory() as tmp,contextlib.chdir(tmp):
         work=Path('_private/drat')

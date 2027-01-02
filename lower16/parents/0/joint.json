@@ -1,0 +1,374 @@
+[
+ {
+  "first": 255,
+  "bound": 5,
+  "second": 81,
+  "survivors": 1
+ },
+ {
+  "first": 3855,
+  "bound": 5,
+  "second": 81,
+  "survivors": 0
+ },
+ {
+  "first": 4369,
+  "bound": 5,
+  "second": 72,
+  "survivors": 0
+ },
+ {
+  "first": 13107,
+  "bound": 5,
+  "second": 74,
+  "survivors": 0
+ },
+ {
+  "first": 17476,
+  "bound": 5,
+  "second": 72,
+  "survivors": 0
+ },
+ {
+  "first": 21845,
+  "bound": 4,
+  "second": 73,
+  "survivors": 6
+ },
+ {
+  "first": 43690,
+  "bound": 5,
+  "second": 75,
+  "survivors": 0
+ },
+ {
+  "first": 48059,
+  "bound": 5,
+  "second": 73,
+  "survivors": 0
+ },
+ {
+  "first": 52428,
+  "bound": 5,
+  "second": 74,
+  "survivors": 0
+ },
+ {
+  "first": 61166,
+  "bound": 5,
+  "second": 73,
+  "survivors": 0
+ },
+ {
+  "first": 61680,
+  "bound": 5,
+  "second": 81,
+  "survivors": 0
+ },
+ {
+  "first": 65280,
+  "bound": 4,
+  "second": 81,
+  "survivors": 1
+ },
+ {
+  "first": 983055,
+  "bound": 5,
+  "second": 81,
+  "survivors": 0
+ },
+ {
+  "first": 1114129,
+  "bound": 5,
+  "second": 72,
+  "survivors": 1
+ },
+ {
+  "first": 3342387,
+  "bound": 5,
+  "second": 74,
+  "survivors": 1
+ },
+ {
+  "first": 4456516,
+  "bound": 5,
+  "second": 72,
+  "survivors": 0
+ },
+ {
+  "first": 5570645,
+  "bound": 5,
+  "second": 73,
+  "survivors": 0
+ },
+ {
+  "first": 11141290,
+  "bound": 5,
+  "second": 75,
+  "survivors": 0
+ },
+ {
+  "first": 12255419,
+  "bound": 5,
+  "second": 73,
+  "survivors": 1
+ },
+ {
+  "first": 13369548,
+  "bound": 5,
+  "second": 74,
+  "survivors": 0
+ },
+ {
+  "first": 15597806,
+  "bound": 5,
+  "second": 73,
+  "survivors": 0
+ },
+ {
+  "first": 15728880,
+  "bound": 5,
+  "second": 81,
+  "survivors": 0
+ },
+ {
+  "first": 16711680,
+  "bound": 5,
+  "second": 81,
+  "survivors": 0
+ },
+ {
+  "first": 16777215,
+  "bound": 4,
+  "second": 81,
+  "survivors": 3
+ },
+ {
+  "first": 16843009,
+  "bound": 4,
+  "second": 72,
+  "survivors": 5
+ },
+ {
+  "first": 50529027,
+  "bound": 4,
+  "second": 74,
+  "survivors": 5
+ },
+ {
+  "first": 67372036,
+  "bound": 4,
+  "second": 79,
+  "survivors": 4
+ },
+ {
+  "first": 84215045,
+  "bound": 4,
+  "second": 80,
+  "survivors": 11
+ },
+ {
+  "first": 168430090,
+  "bound": 5,
+  "second": 75,
+  "survivors": 0
+ },
+ {
+  "first": 185273099,
+  "bound": 4,
+  "second": 73,
+  "survivors": 5
+ },
+ {
+  "first": 202116108,
+  "bound": 5,
+  "second": 74,
+  "survivors": 0
+ },
+ {
+  "first": 235802126,
+  "bound": 5,
+  "second": 73,
+  "survivors": 0
+ },
+ {
+  "first": 251662080,
+  "bound": 5,
+  "second": 81,
+  "survivors": 0
+ },
+ {
+  "first": 252641280,
+  "bound": 5,
+  "second": 81,
+  "survivors": 0
+ },
+ {
+  "first": 252706815,
+  "bound": 5,
+  "second": 81,
+  "survivors": 0
+ },
+ {
+  "first": 268374015,
+  "bound": 5,
+  "second": 81,
+  "survivors": 0
+ },
+ {
+  "first": 269488144,
+  "bound": 4,
+  "second": 72,
+  "survivors": 1
+ },
+ {
+  "first": 285217024,
+  "bound": 5,
+  "second": 72,
+  "survivors": 0
+ },
+ {
+  "first": 286326784,
+  "bound": 5,
+  "second": 72,
+  "survivors": 0
+ },
+ {
+  "first": 286392319,
+  "bound": 5,
+  "second": 73,
+  "survivors": 0
+ },
+ {
+  "first": 301928959,
+  "bound": 5,
+  "second": 73,
+  "survivors": 0
+ },
+ {
+  "first": 522133279,
+  "bound": 4,
+  "second": 81,
+  "survivors": 3
+ },
+ {
+  "first": 572662306,
+  "bound": 5,
+  "second": 74,
+  "survivors": 0
+ },
+ {
+  "first": 808464432,
+  "bound": 5,
+  "second": 74,
+  "survivors": 0
+ },
+ {
+  "first": 855651072,
+  "bound": 5,
+  "second": 74,
+  "survivors": 0
+ },
+ {
+  "first": 858980352,
+  "bound": 5,
+  "second": 74,
+  "survivors": 0
+ },
+ {
+  "first": 859045887,
+  "bound": 5,
+  "second": 74,
+  "survivors": 0
+ },
+ {
+  "first": 872363007,
+  "bound": 5,
+  "second": 74,
+  "survivors": 0
+ },
+ {
+  "first": 1061109567,
+  "bound": 4,
+  "second": 82,
+  "survivors": 3
+ },
+ {
+  "first": 1077952576,
+  "bound": 4,
+  "second": 80,
+  "survivors": 3
+ },
+ {
+  "first": 1140868096,
+  "bound": 5,
+  "second": 72,
+  "survivors": 0
+ },
+ {
+  "first": 1145307136,
+  "bound": 5,
+  "second": 72,
+  "survivors": 0
+ },
+ {
+  "first": 1145372671,
+  "bound": 5,
+  "second": 73,
+  "survivors": 0
+ },
+ {
+  "first": 1157580031,
+  "bound": 5,
+  "second": 73,
+  "survivors": 0
+ },
+ {
+  "first": 1330597711,
+  "bound": 5,
+  "second": 73,
+  "survivors": 0
+ },
+ {
+  "first": 1347440720,
+  "bound": 5,
+  "second": 73,
+  "survivors": 0
+ },
+ {
+  "first": 1426085120,
+  "bound": 5,
+  "second": 73,
+  "survivors": 0
+ },
+ {
+  "first": 1431633920,
+  "bound": 4,
+  "second": 73,
+  "survivors": 1
+ },
+ {
+  "first": 1431699455,
+  "bound": 5,
+  "second": 75,
+  "survivors": 0
+ },
+ {
+  "first": 1442797055,
+  "bound": 5,
+  "second": 75,
+  "survivors": 0
+ },
+ {
+  "first": 1600085855,
+  "bound": 5,
+  "second": 75,
+  "survivors": 0
+ },
+ {
+  "first": 2004318071,
+  "bound": 5,
+  "second": 74,
+  "survivors": 0
+ }
+]
